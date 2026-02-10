@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Monopolia Industry Data",
+  "description": "Schema for industry consolidation data files",
+  "definitions": {
+    "Entity": {
+      "type": "object",
+      "required": ["id", "name", "aliases", "active_range"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "aliases": { "type": "array", "items": { "type": "string" } },
+        "active_range": {
+          "type": "array",
+          "items": { "type": "integer" },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "color": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "Observation": {
+      "type": "object",
+      "required": ["entity_id", "year", "value", "metric"],
+      "properties": {
+        "entity_id": { "type": "string" },
+        "year": { "type": "integer" },
+        "value": { "type": "number" },
+        "metric": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "Event": {
+      "type": "object",
+      "required": ["id", "year", "type", "title", "description"],
+      "properties": {
+        "id": { "type": "string" },
+        "year": { "type": "integer" },
+        "type": { "type": "string", "enum": ["merger", "regulation", "shock", "other"] },
+        "title": { "type": "string" },
+        "description": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "Merger": {
+      "type": "object",
+      "required": ["event_id", "year", "acquirer_id", "target_id", "acquirer_name", "target_name"],
+      "properties": {
+        "event_id": { "type": "string" },
+        "year": { "type": "integer" },
+        "acquirer_id": { "type": "string" },
+        "target_id": { "type": "string" },
+        "acquirer_name": { "type": "string" },
+        "target_name": { "type": "string" },
+        "price": { "type": "string" },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

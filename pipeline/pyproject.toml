@@ -1,0 +1,14 @@
+[project]
+name = "monopolia-pipeline"
+version = "0.1.0"
+description = "Data pipelines for Monopolia"
+requires-python = ">=3.10"
+dependencies = [
+    "polars>=1.0",
+    "httpx>=0.27",
+    "pydantic>=2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

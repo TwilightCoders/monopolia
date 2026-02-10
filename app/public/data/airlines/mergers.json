@@ -1,0 +1,72 @@
+[
+  {
+    "event_id": "merger-aa-twa-2001",
+    "year": 2001,
+    "acquirer_id": "american",
+    "target_id": "twa",
+    "acquirer_name": "American Airlines",
+    "target_name": "Trans World Airlines",
+    "price": "$742M",
+    "notes": "TWA filed for bankruptcy three times. American acquired routes and assets."
+  },
+  {
+    "event_id": "merger-us-hp-2005",
+    "year": 2005,
+    "acquirer_id": "usairways",
+    "target_id": "america_west",
+    "acquirer_name": "US Airways",
+    "target_name": "America West Airlines",
+    "price": null,
+    "notes": "Technically America West acquired US Airways but kept the US Airways name."
+  },
+  {
+    "event_id": "merger-dl-nw-2008",
+    "year": 2008,
+    "acquirer_id": "delta",
+    "target_id": "northwest",
+    "acquirer_name": "Delta Air Lines",
+    "target_name": "Northwest Airlines",
+    "price": "$2.8B",
+    "notes": null
+  },
+  {
+    "event_id": "merger-ua-co-2010",
+    "year": 2010,
+    "acquirer_id": "united",
+    "target_id": "continental",
+    "acquirer_name": "United Airlines",
+    "target_name": "Continental Airlines",
+    "price": "$3.2B",
+    "notes": "Continental CEO Jeff Smisek led the combined airline initially."
+  },
+  {
+    "event_id": "merger-wn-fl-2011",
+    "year": 2011,
+    "acquirer_id": "southwest",
+    "target_id": "airtran",
+    "acquirer_name": "Southwest Airlines",
+    "target_name": "AirTran Airways",
+    "price": "$1.4B",
+    "notes": "Full integration completed by end of 2014."
+  },
+  {
+    "event_id": "merger-aa-us-2013",
+    "year": 2013,
+    "acquirer_id": "american",
+    "target_id": "usairways",
+    "acquirer_name": "American Airlines",
+    "target_name": "US Airways",
+    "price": "$17B (combined valuation)",
+    "notes": "DOJ antitrust suit settled with divestitures at key airports."
+  },
+  {
+    "event_id": "merger-as-vx-2016",
+    "year": 2016,
+    "acquirer_id": "alaska",
+    "target_id": "virgin_america",
+    "acquirer_name": "Alaska Airlines",
+    "target_name": "Virgin America",
+    "price": "$2.6B",
+    "notes": null
+  }
+]

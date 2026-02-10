@@ -1,0 +1,14 @@
+{
+  "industries": [
+    {
+      "id": "airlines",
+      "name": "Airlines",
+      "description": "U.S. domestic airline passenger market share, 1990-present. Source: BTS T-100 Domestic Market.",
+      "time_range": [
+        1990,
+        2024
+      ],
+      "entity_count": 15
+    }
+  ]
+}
