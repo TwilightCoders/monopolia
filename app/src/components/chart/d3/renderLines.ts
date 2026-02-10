@@ -1,6 +1,7 @@
 import * as d3 from "d3";
-import type { Entity, Observation, Merger } from "@/types/data";
-import { indexByEntity, interpolateValue } from "@/lib/interpolation";
+import type { Merger } from "@/types/data";
+import type { Entity } from "@/types/data";
+import { interpolateValue } from "@/lib/interpolation";
 
 export interface LinePoint {
   year: number;
@@ -16,15 +17,15 @@ export interface EntityLine {
 }
 
 /**
- * Build path data for all entities up to a given year.
- * Returns one EntityLine per visible entity.
+ * Build line data for visible entities at the given year.
+ * Takes a pre-computed entity index (Map<entityId, Map<year, value>>)
+ * to avoid recomputing it every frame.
  */
 export function buildLines(
   entities: Entity[],
-  observations: Observation[],
+  entityIndex: Map<string, Map<number, number>>,
   currentYear: number,
 ): EntityLine[] {
-  const entityIndex = indexByEntity(observations);
   const lines: EntityLine[] = [];
 
   for (const entity of entities) {
@@ -44,7 +45,7 @@ export function buildLines(
       }
     }
 
-    // Interpolate current fractional year
+    // Interpolate fractional year endpoint
     if (currentYear > lastYear && currentYear <= end + 1) {
       const val = interpolateValue(yearMap, currentYear);
       if (val != null) {
@@ -67,95 +68,74 @@ export function buildLines(
 }
 
 /**
- * Render entity lines into an SVG group using D3 enter/update/exit.
+ * Fast per-frame update: set path `d`, label positions, and opacity.
+ * Assumes path/text elements already exist from a structural setup pass.
+ * No enter/exit — just attribute updates.
  */
-export function renderLines(
+export function updateLines(
   g: d3.Selection<SVGGElement, unknown, null, undefined>,
   lines: EntityLine[],
+  lineGen: d3.Line<{ year: number; value: number }>,
   xScale: d3.ScaleLinear<number, number>,
   yScale: d3.ScaleLinear<number, number>,
   currentYear: number,
   mergers: Merger[],
   highlightedEntity: string | null,
 ): void {
-  const lineGen = d3
-    .line<LinePoint>()
-    .x((d) => xScale(d.year))
-    .y((d) => yScale(d.value))
-    .curve(d3.curveMonotoneX);
+  // Index lines by entity for O(1) lookup
+  const lineMap = new Map<string, EntityLine>();
+  for (const line of lines) {
+    lineMap.set(line.entityId, line);
+  }
 
-  // Check which entities are being merged at the current year
-  const mergingTargets = new Set(
-    mergers
-      .filter((m) => {
-        const diff = currentYear - m.year;
-        return diff >= 0 && diff < 1;
-      })
-      .map((m) => m.target_id),
-  );
+  // Merging targets for fade effect
+  const mergingTargets = new Map<string, number>();
+  for (const m of mergers) {
+    const diff = currentYear - m.year;
+    if (diff >= 0 && diff < 1) {
+      mergingTargets.set(m.target_id, diff);
+    }
+  }
 
-  const paths = g
-    .selectAll<SVGPathElement, EntityLine>("path.entity-line")
-    .data(lines, (d) => d.entityId);
+  // Update paths — direct attr set, no data join
+  g.selectAll<SVGPathElement, EntityLine>("path.entity-line").each(function (d) {
+    const el = d3.select(this);
+    const line = lineMap.get(d.entityId);
 
-  // Exit
-  paths.exit().remove();
+    if (!line || line.points.length === 0) {
+      el.attr("opacity", 0);
+      return;
+    }
 
-  // Enter + Update
-  const entered = paths
-    .enter()
-    .append("path")
-    .attr("class", "entity-line chart-line");
+    el.attr("d", lineGen(line.points));
 
-  entered
-    .merge(paths)
-    .attr("d", (d) => lineGen(d.points))
-    .attr("stroke", (d) => d.color)
-    .attr("fill", "none")
-    .attr("stroke-width", (d) =>
-      d.entityId === highlightedEntity ? 3.5 : 2,
-    )
-    .attr("opacity", (d) => {
-      if (mergingTargets.has(d.entityId)) {
-        const merger = mergers.find((m) => m.target_id === d.entityId)!;
-        const progress = currentYear - merger.year;
-        return Math.max(0.1, 1 - progress);
-      }
-      if (currentYear > d.activeRange[1]) {
-        const fade = currentYear - d.activeRange[1];
-        return Math.max(0, 1 - fade);
-      }
-      return 1;
-    });
+    // Opacity: merger fade, end-of-life fade, or full
+    const mergeProgress = mergingTargets.get(d.entityId);
+    if (mergeProgress != null) {
+      el.attr("opacity", Math.max(0.1, 1 - mergeProgress));
+    } else if (currentYear > d.activeRange[1]) {
+      el.attr("opacity", Math.max(0, 1 - (currentYear - d.activeRange[1])));
+    } else {
+      el.attr("opacity", 1);
+    }
 
-  // End-of-line labels
-  const labels = g
-    .selectAll<SVGTextElement, EntityLine>("text.line-label")
-    .data(lines.filter((l) => l.points.length > 0), (d) => d.entityId);
+    el.attr("stroke-width", d.entityId === highlightedEntity ? 3.5 : 2);
+  });
 
-  labels.exit().remove();
+  // Update labels
+  g.selectAll<SVGTextElement, EntityLine>("text.line-label").each(function (d) {
+    const el = d3.select(this);
+    const line = lineMap.get(d.entityId);
 
-  const enteredLabels = labels
-    .enter()
-    .append("text")
-    .attr("class", "line-label");
+    if (!line || line.points.length === 0 || currentYear > d.activeRange[1]) {
+      el.attr("opacity", 0);
+      return;
+    }
 
-  enteredLabels
-    .merge(labels)
-    .attr("x", (d) => {
-      const last = d.points[d.points.length - 1];
-      return xScale(last.year) + 6;
-    })
-    .attr("y", (d) => {
-      const last = d.points[d.points.length - 1];
-      return yScale(last.value) + 4;
-    })
-    .attr("fill", (d) => d.color)
-    .attr("font-size", "11px")
-    .attr("font-family", "Inter, system-ui, sans-serif")
-    .attr("opacity", (d) => {
-      if (currentYear > d.activeRange[1]) return 0;
-      return d.entityId === highlightedEntity ? 1 : 0.8;
-    })
-    .text((d) => d.name);
+    const last = line.points[line.points.length - 1];
+    el.attr("x", xScale(last.year) + 6)
+      .attr("y", yScale(last.value) + 4)
+      .attr("opacity", d.entityId === highlightedEntity ? 1 : 0.8)
+      .text(line.name);
+  });
 }

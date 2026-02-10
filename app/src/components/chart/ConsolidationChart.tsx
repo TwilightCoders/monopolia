@@ -1,14 +1,13 @@
-import { useRef, useEffect, useState, useCallback } from "react";
+import { useRef, useEffect, useState, useMemo } from "react";
 import * as d3 from "d3";
 import type { IndustryData } from "@/types/data";
 import { createXScale, createYScale, MARGINS } from "./d3/scales";
 import { renderXAxis, renderYAxis } from "./d3/axes";
-import { buildLines, renderLines } from "./d3/renderLines";
+import { buildLines, updateLines, type EntityLine } from "./d3/renderLines";
 import {
   getMergerAnnotations,
   renderMergerAnnotations,
 } from "./d3/mergeAnimation";
-import { setupHoverInteraction, type TooltipState } from "./d3/tooltip";
 import { indexByEntity, interpolateValue } from "@/lib/interpolation";
 import "@/styles/chart.css";
 
@@ -25,16 +24,36 @@ export default function ConsolidationChart({
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
+  const highlightRef = useRef<string | null>(null);
+  const tooltipRef = useRef<HTMLDivElement>(null);
   const [dimensions, setDimensions] = useState({ width: 800, height: 500 });
-  const [highlightedEntity, setHighlightedEntity] = useState<string | null>(
-    null,
+
+  // Memoize the entity index — only recompute when data changes
+  const entityIndex = useMemo(
+    () => indexByEntity(data.observations),
+    [data.observations],
   );
-  const [tooltip, setTooltip] = useState<TooltipState>({
-    entityId: null,
-    x: 0,
-    y: 0,
-    visible: false,
-  });
+
+  // Memoize scales — only recompute on resize or range change
+  const xScale = useMemo(
+    () => createXScale(timeRange, dimensions.width),
+    [timeRange, dimensions.width],
+  );
+  const yScale = useMemo(
+    () => createYScale(dimensions.height),
+    [dimensions.height],
+  );
+
+  // Pre-build the D3 line generator once per scale change
+  const lineGen = useMemo(
+    () =>
+      d3
+        .line<{ year: number; value: number }>()
+        .x((d) => xScale(d.year))
+        .y((d) => yScale(d.value))
+        .curve(d3.curveMonotoneX),
+    [xScale, yScale],
+  );
 
   // Observe container resize
   useEffect(() => {
@@ -51,55 +70,84 @@ export default function ConsolidationChart({
     return () => ro.disconnect();
   }, []);
 
-  // Set up hover interaction once
+  // Render axes only when scales change (resize / range change)
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg) return;
-
-    const svgSel = d3.select(svg);
-    const linesGroup = svgSel.select<SVGGElement>("g.lines");
-
-    setupHoverInteraction(svgSel, linesGroup, setHighlightedEntity, setTooltip);
-
-    return () => {
-      svgSel.on("mousemove", null).on("mouseleave", null);
-    };
-  }, [dimensions]);
-
-  // Render chart on every frame
-  const render = useCallback(() => {
-    const svg = svgRef.current;
-    if (!svg || !data) return;
-
-    const { width, height } = dimensions;
     const svgSel = d3.select(svg);
 
-    const xScale = createXScale(timeRange, width);
-    const yScale = createYScale(height);
-
-    // Axes
     renderXAxis(
       svgSel.select<SVGGElement>("g.x-axis"),
       xScale,
-      height,
+      dimensions.height,
       MARGINS,
     );
     renderYAxis(svgSel.select<SVGGElement>("g.y-axis"), yScale, MARGINS);
+  }, [xScale, yScale, dimensions.height]);
 
-    // Lines
-    const lines = buildLines(data.entities, data.observations, currentYear);
-    renderLines(
-      svgSel.select<SVGGElement>("g.lines"),
-      lines,
-      xScale,
-      yScale,
-      currentYear,
-      data.mergers,
-      highlightedEntity,
-    );
+  // Structural D3 setup: create/remove path elements when data changes
+  useEffect(() => {
+    const svg = svgRef.current;
+    if (!svg) return;
+    const g = d3.select(svg).select<SVGGElement>("g.lines");
+
+    // Build lines at max year to get the full entity set
+    const allLines = buildLines(data.entities, entityIndex, timeRange[1]);
+    const paths = g
+      .selectAll<SVGPathElement, EntityLine>("path.entity-line")
+      .data(allLines, (d) => d.entityId);
+
+    paths.exit().remove();
+
+    paths
+      .enter()
+      .append("path")
+      .attr("class", "entity-line chart-line")
+      .attr("fill", "none")
+      .attr("stroke", (d) => d.color)
+      .attr("stroke-width", 2);
+
+    // Labels
+    const labels = g
+      .selectAll<SVGTextElement, EntityLine>("text.line-label")
+      .data(allLines, (d) => d.entityId);
+
+    labels.exit().remove();
+
+    labels
+      .enter()
+      .append("text")
+      .attr("class", "line-label")
+      .attr("font-size", "11px")
+      .attr("font-family", "Inter, system-ui, sans-serif")
+      .attr("fill", (d) => d.color);
+  }, [data, entityIndex, timeRange]);
+
+  // Fast per-frame update: just update path d, positions, and opacity
+  useEffect(() => {
+    const svg = svgRef.current;
+    if (!svg) return;
+    const svgSel = d3.select(svg);
+
+    const lines = buildLines(data.entities, entityIndex, currentYear);
+    const linesG = svgSel.select<SVGGElement>("g.lines");
+
+    updateLines(linesG, lines, lineGen, xScale, yScale, currentYear, data.mergers, highlightRef.current);
+
+    // Year indicator
+    const yearX = xScale(currentYear);
+    svgSel
+      .select<SVGLineElement>("line.year-indicator")
+      .attr("x1", yearX)
+      .attr("x2", yearX)
+      .attr("y1", MARGINS.top)
+      .attr("y2", dimensions.height - MARGINS.bottom)
+      .attr("stroke", "var(--text-muted)")
+      .attr("stroke-width", 1)
+      .attr("stroke-dasharray", "4,4")
+      .attr("opacity", 0.5);
 
     // Merger annotations
-    const entityIndex = indexByEntity(data.observations);
     const entityValues = new Map<string, number>();
     for (const entity of data.entities) {
       const yearMap = entityIndex.get(entity.id);
@@ -109,46 +157,88 @@ export default function ConsolidationChart({
       }
     }
 
-    const annotations = getMergerAnnotations(
-      data.mergers,
-      currentYear,
-      xScale,
-      yScale,
-      entityValues,
-    );
     renderMergerAnnotations(
       svgSel.select<SVGGElement>("g.annotations"),
-      annotations,
+      getMergerAnnotations(data.mergers, currentYear, xScale, yScale, entityValues),
     );
+  }, [currentYear, data, entityIndex, lineGen, xScale, yScale, dimensions.height]);
 
-    // Year indicator line
-    const yearLine = svgSel.select<SVGLineElement>("line.year-indicator");
-    const yearX = xScale(currentYear);
-    yearLine
-      .attr("x1", yearX)
-      .attr("x2", yearX)
-      .attr("y1", MARGINS.top)
-      .attr("y2", height - MARGINS.bottom)
-      .attr("stroke", "var(--text-muted)")
-      .attr("stroke-width", 1)
-      .attr("stroke-dasharray", "4,4")
-      .attr("opacity", 0.5);
-  }, [data, currentYear, dimensions, highlightedEntity, timeRange]);
-
+  // Hover interaction — uses refs to avoid re-renders
   useEffect(() => {
-    render();
-  }, [render]);
+    const svg = svgRef.current;
+    if (!svg) return;
+    const svgSel = d3.select(svg);
+    const linesG = svgSel.select<SVGGElement>("g.lines");
+    const tip = tooltipRef.current;
 
-  // Find hovered entity for tooltip display
-  const hoveredEntity = tooltip.visible
-    ? data.entities.find((e) => e.id === tooltip.entityId)
-    : null;
-  const hoveredValue = hoveredEntity
-    ? interpolateValue(
-        indexByEntity(data.observations).get(hoveredEntity.id) ?? new Map(),
-        currentYear,
-      )
-    : null;
+    let rafId = 0;
+
+    svgSel.on("mousemove", (event: MouseEvent) => {
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        const [mx, my] = d3.pointer(event);
+        let closestId: string | null = null;
+        let closestDist = 30; // max detection radius
+
+        linesG
+          .selectAll<SVGPathElement, EntityLine>("path.entity-line")
+          .each(function (d) {
+            // Check just 8 samples instead of 20
+            const len = this.getTotalLength();
+            for (let i = 0; i <= 8; i++) {
+              const pt = this.getPointAtLength((i / 8) * len);
+              const dist = Math.hypot(pt.x - mx, pt.y - my);
+              if (dist < closestDist) {
+                closestDist = dist;
+                closestId = d.entityId;
+              }
+            }
+          });
+
+        // Update highlight via direct DOM, no React state
+        const prev = highlightRef.current;
+        if (prev !== closestId) {
+          highlightRef.current = closestId;
+          linesG
+            .selectAll<SVGPathElement, EntityLine>("path.entity-line")
+            .attr("stroke-width", (d) =>
+              d.entityId === closestId ? 3.5 : 2,
+            );
+        }
+
+        // Update tooltip via direct DOM
+        if (tip) {
+          if (closestId) {
+            const entity = data.entities.find((e) => e.id === closestId);
+            const yearMap = entityIndex.get(closestId);
+            const val = yearMap ? interpolateValue(yearMap, currentYear) : null;
+            tip.style.opacity = "1";
+            tip.style.left = `${event.offsetX + 12}px`;
+            tip.style.top = `${event.offsetY - 10}px`;
+            tip.innerHTML = entity
+              ? `<strong style="color:${entity.color}">${entity.name}</strong><br>${val != null ? `${val.toFixed(1)}% share (${Math.floor(currentYear)})` : ""}`
+              : "";
+          } else {
+            tip.style.opacity = "0";
+          }
+        }
+      });
+    });
+
+    svgSel.on("mouseleave", () => {
+      cancelAnimationFrame(rafId);
+      highlightRef.current = null;
+      linesG
+        .selectAll<SVGPathElement, EntityLine>("path.entity-line")
+        .attr("stroke-width", 2);
+      if (tip) tip.style.opacity = "0";
+    });
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      svgSel.on("mousemove", null).on("mouseleave", null);
+    };
+  }, [data, entityIndex, currentYear, dimensions]);
 
   return (
     <div ref={containerRef} className="chart-container">
@@ -159,25 +249,7 @@ export default function ConsolidationChart({
         <g className="lines" />
         <g className="annotations" />
       </svg>
-      {hoveredEntity && (
-        <div
-          className={`chart-tooltip ${tooltip.visible ? "visible" : ""}`}
-          style={{
-            left: tooltip.x + 12,
-            top: tooltip.y - 10,
-          }}
-        >
-          <strong style={{ color: hoveredEntity.color }}>
-            {hoveredEntity.name}
-          </strong>
-          <br />
-          {hoveredValue != null && (
-            <span>
-              {hoveredValue.toFixed(1)}% share ({Math.floor(currentYear)})
-            </span>
-          )}
-        </div>
-      )}
+      <div ref={tooltipRef} className="chart-tooltip" />
     </div>
   );
 }
