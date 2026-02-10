@@ -1,0 +1,37 @@
+:root {
+  /* Background */
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --bg-surface: #1a1a25;
+
+  /* Text */
+  --text-primary: #e8e8ed;
+  --text-secondary: #9898a8;
+  --text-muted: #5a5a6e;
+
+  /* Accents */
+  --accent-amber: #f0a030;
+  --accent-blue: #3090f0;
+  --accent-red: #e04040;
+  --accent-green: #30c060;
+
+  /* Chrome */
+  --border: #2a2a38;
+  --border-hover: #3a3a4a;
+
+  /* Typography */
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Chart */
+  --chart-line-width: 2px;
+  --chart-line-hover-width: 3.5px;
+}

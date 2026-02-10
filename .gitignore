@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Override global gitignore rules that conflict with this project
+!types/
+
+# Pipeline
+pipeline/output/raw/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
