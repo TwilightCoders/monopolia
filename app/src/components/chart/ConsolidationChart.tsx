@@ -3,12 +3,7 @@ import * as d3 from "d3";
 import type { IndustryData } from "@/types/data";
 import { createXScale, createYScale, MARGINS } from "./d3/scales";
 import { renderXAxis, renderYAxis } from "./d3/axes";
-import { buildLines, updateLines, type EntityLine } from "./d3/renderLines";
-import {
-  getMergerAnnotations,
-  renderMergerAnnotations,
-} from "./d3/mergeAnimation";
-import { indexByEntity, interpolateValue } from "@/lib/interpolation";
+import { prepareFrames, quantize } from "@/lib/prepareFrames";
 import "@/styles/chart.css";
 
 interface Props {
@@ -24,17 +19,11 @@ export default function ConsolidationChart({
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
-  const highlightRef = useRef<string | null>(null);
   const tooltipRef = useRef<HTMLDivElement>(null);
+  const highlightRef = useRef<string | null>(null);
   const [dimensions, setDimensions] = useState({ width: 800, height: 500 });
 
-  // Memoize the entity index — only recompute when data changes
-  const entityIndex = useMemo(
-    () => indexByEntity(data.observations),
-    [data.observations],
-  );
-
-  // Memoize scales — only recompute on resize or range change
+  // Memoize scales
   const xScale = useMemo(
     () => createXScale(timeRange, dimensions.width),
     [timeRange, dimensions.width],
@@ -44,38 +33,38 @@ export default function ConsolidationChart({
     [dimensions.height],
   );
 
-  // Pre-build the D3 line generator once per scale change
-  const lineGen = useMemo(
+  // Pre-compute ALL frames at load time (or on resize).
+  // This is the only expensive computation — runs once.
+  const frames = useMemo(
     () =>
-      d3
-        .line<{ year: number; value: number }>()
-        .x((d) => xScale(d.year))
-        .y((d) => yScale(d.value))
-        .curve(d3.curveMonotoneX),
-    [xScale, yScale],
+      prepareFrames(
+        data.entities,
+        data.observations,
+        data.mergers,
+        timeRange,
+        xScale,
+        yScale,
+      ),
+    [data, timeRange, xScale, yScale],
   );
 
   // Observe container resize
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
-
     const ro = new ResizeObserver((entries) => {
       const { width, height } = entries[0].contentRect;
-      if (width > 0 && height > 0) {
-        setDimensions({ width, height });
-      }
+      if (width > 0 && height > 0) setDimensions({ width, height });
     });
     ro.observe(container);
     return () => ro.disconnect();
   }, []);
 
-  // Render axes only when scales change (resize / range change)
+  // Render axes (only on scale change)
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg) return;
     const svgSel = d3.select(svg);
-
     renderXAxis(
       svgSel.select<SVGGElement>("g.x-axis"),
       xScale,
@@ -85,61 +74,82 @@ export default function ConsolidationChart({
     renderYAxis(svgSel.select<SVGGElement>("g.y-axis"), yScale, MARGINS);
   }, [xScale, yScale, dimensions.height]);
 
-  // Structural D3 setup: create/remove path elements when data changes
+  // Structural setup: create DOM elements once per dataset
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg) return;
-    const g = d3.select(svg).select<SVGGElement>("g.lines");
+    const linesG = d3.select(svg).select<SVGGElement>("g.lines");
+    const annoG = d3.select(svg).select<SVGGElement>("g.annotations");
 
-    // Build lines at max year to get the full entity set
-    const allLines = buildLines(data.entities, entityIndex, timeRange[1]);
-    const paths = g
-      .selectAll<SVGPathElement, EntityLine>("path.entity-line")
-      .data(allLines, (d) => d.entityId);
+    // Clear old elements
+    linesG.selectAll("*").remove();
+    annoG.selectAll("*").remove();
 
-    paths.exit().remove();
+    // Create a path + label for every entity that exists in the dataset
+    for (const entity of data.entities) {
+      linesG
+        .append("path")
+        .attr("class", "entity-line chart-line")
+        .attr("data-entity", entity.id)
+        .attr("fill", "none")
+        .attr("stroke", entity.color ?? "#888")
+        .attr("stroke-width", 2);
 
-    paths
-      .enter()
-      .append("path")
-      .attr("class", "entity-line chart-line")
-      .attr("fill", "none")
-      .attr("stroke", (d) => d.color)
-      .attr("stroke-width", 2);
+      linesG
+        .append("text")
+        .attr("class", "line-label")
+        .attr("data-entity", entity.id)
+        .attr("font-size", "11px")
+        .attr("font-family", "Inter, system-ui, sans-serif")
+        .attr("fill", entity.color ?? "#888");
+    }
+  }, [data]);
 
-    // Labels
-    const labels = g
-      .selectAll<SVGTextElement, EntityLine>("text.line-label")
-      .data(allLines, (d) => d.entityId);
-
-    labels.exit().remove();
-
-    labels
-      .enter()
-      .append("text")
-      .attr("class", "line-label")
-      .attr("font-size", "11px")
-      .attr("font-family", "Inter, system-ui, sans-serif")
-      .attr("fill", (d) => d.color);
-  }, [data, entityIndex, timeRange]);
-
-  // Fast per-frame update: just update path d, positions, and opacity
+  // Per-frame: pure lookup + DOM attribute writes. No computation.
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg) return;
+
+    const frame = frames.get(quantize(currentYear));
+    if (!frame) return;
+
     const svgSel = d3.select(svg);
-
-    const lines = buildLines(data.entities, entityIndex, currentYear);
     const linesG = svgSel.select<SVGGElement>("g.lines");
 
-    updateLines(linesG, lines, lineGen, xScale, yScale, currentYear, data.mergers, highlightRef.current);
+    // Update each entity path + label from pre-computed frame
+    for (const entity of data.entities) {
+      const ef = frame.entities.get(entity.id);
+      const path = linesG.select<SVGPathElement>(
+        `path[data-entity="${entity.id}"]`,
+      );
+      const label = linesG.select<SVGTextElement>(
+        `text[data-entity="${entity.id}"]`,
+      );
+
+      if (!ef || !ef.pathD) {
+        path.attr("opacity", 0);
+        label.attr("opacity", 0);
+        continue;
+      }
+
+      const highlighted = entity.id === highlightRef.current;
+      path
+        .attr("d", ef.pathD)
+        .attr("opacity", ef.opacity)
+        .attr("stroke-width", highlighted ? 3.5 : 2);
+
+      label
+        .attr("x", ef.labelX)
+        .attr("y", ef.labelY)
+        .attr("opacity", ef.labelOpacity)
+        .text(ef.labelText);
+    }
 
     // Year indicator
-    const yearX = xScale(currentYear);
     svgSel
       .select<SVGLineElement>("line.year-indicator")
-      .attr("x1", yearX)
-      .attr("x2", yearX)
+      .attr("x1", frame.yearX)
+      .attr("x2", frame.yearX)
       .attr("y1", MARGINS.top)
       .attr("y2", dimensions.height - MARGINS.bottom)
       .attr("stroke", "var(--text-muted)")
@@ -148,29 +158,55 @@ export default function ConsolidationChart({
       .attr("opacity", 0.5);
 
     // Merger annotations
-    const entityValues = new Map<string, number>();
-    for (const entity of data.entities) {
-      const yearMap = entityIndex.get(entity.id);
-      if (yearMap) {
-        const val = interpolateValue(yearMap, currentYear);
-        if (val != null) entityValues.set(entity.id, val);
-      }
-    }
+    const annoG = svgSel.select<SVGGElement>("g.annotations");
+    const labels = annoG
+      .selectAll<SVGTextElement, (typeof frame.annotations)[0]>(
+        "text.merger-label",
+      )
+      .data(frame.annotations, (d) => d.text);
+    labels.exit().remove();
+    labels
+      .enter()
+      .append("text")
+      .attr("class", "merger-label")
+      .attr("text-anchor", "middle")
+      .attr("font-size", "10px")
+      .attr("font-family", "Inter, system-ui, sans-serif")
+      .attr("fill", "var(--accent-amber)")
+      .merge(labels)
+      .attr("x", (d) => d.x)
+      .attr("y", (d) => d.y)
+      .attr("opacity", (d) => d.opacity)
+      .text((d) => d.text);
 
-    renderMergerAnnotations(
-      svgSel.select<SVGGElement>("g.annotations"),
-      getMergerAnnotations(data.mergers, currentYear, xScale, yScale, entityValues),
-    );
-  }, [currentYear, data, entityIndex, lineGen, xScale, yScale, dimensions.height]);
+    const markers = annoG
+      .selectAll<SVGLineElement, (typeof frame.annotations)[0]>(
+        "line.merger-marker",
+      )
+      .data(frame.annotations, (d) => d.text);
+    markers.exit().remove();
+    markers
+      .enter()
+      .append("line")
+      .attr("class", "merger-marker")
+      .attr("stroke", "var(--accent-amber)")
+      .attr("stroke-width", 1)
+      .attr("stroke-dasharray", "3,3")
+      .merge(markers)
+      .attr("x1", (d) => d.x)
+      .attr("x2", (d) => d.x)
+      .attr("y1", (d) => d.y + 6)
+      .attr("y2", (d) => d.markerY2)
+      .attr("opacity", (d) => d.opacity * 0.5);
+  }, [currentYear, frames, data, dimensions.height]);
 
-  // Hover interaction — uses refs to avoid re-renders
+  // Hover — direct DOM, no React state, rAF-throttled
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg) return;
     const svgSel = d3.select(svg);
     const linesG = svgSel.select<SVGGElement>("g.lines");
     const tip = tooltipRef.current;
-
     let rafId = 0;
 
     svgSel.on("mousemove", (event: MouseEvent) => {
@@ -178,46 +214,49 @@ export default function ConsolidationChart({
       rafId = requestAnimationFrame(() => {
         const [mx, my] = d3.pointer(event);
         let closestId: string | null = null;
-        let closestDist = 30; // max detection radius
+        let closestDist = 30;
 
-        linesG
-          .selectAll<SVGPathElement, EntityLine>("path.entity-line")
-          .each(function (d) {
-            // Check just 8 samples instead of 20
+        linesG.selectAll<SVGPathElement, unknown>("path.entity-line").each(
+          function () {
+            const id = this.getAttribute("data-entity");
+            if (!id || this.getAttribute("opacity") === "0") return;
             const len = this.getTotalLength();
-            for (let i = 0; i <= 8; i++) {
-              const pt = this.getPointAtLength((i / 8) * len);
+            if (len === 0) return;
+            for (let i = 0; i <= 6; i++) {
+              const pt = this.getPointAtLength((i / 6) * len);
               const dist = Math.hypot(pt.x - mx, pt.y - my);
               if (dist < closestDist) {
                 closestDist = dist;
-                closestId = d.entityId;
+                closestId = id;
               }
             }
-          });
+          },
+        );
 
-        // Update highlight via direct DOM, no React state
         const prev = highlightRef.current;
         if (prev !== closestId) {
           highlightRef.current = closestId;
           linesG
-            .selectAll<SVGPathElement, EntityLine>("path.entity-line")
-            .attr("stroke-width", (d) =>
-              d.entityId === closestId ? 3.5 : 2,
-            );
+            .selectAll<SVGPathElement, unknown>("path.entity-line")
+            .attr("stroke-width", function () {
+              return this.getAttribute("data-entity") === closestId ? 3.5 : 2;
+            });
         }
 
-        // Update tooltip via direct DOM
         if (tip) {
           if (closestId) {
             const entity = data.entities.find((e) => e.id === closestId);
-            const yearMap = entityIndex.get(closestId);
-            const val = yearMap ? interpolateValue(yearMap, currentYear) : null;
+            const frame = frames.get(quantize(currentYear));
+            const ef = frame?.entities.get(closestId);
             tip.style.opacity = "1";
             tip.style.left = `${event.offsetX + 12}px`;
             tip.style.top = `${event.offsetY - 10}px`;
-            tip.innerHTML = entity
-              ? `<strong style="color:${entity.color}">${entity.name}</strong><br>${val != null ? `${val.toFixed(1)}% share (${Math.floor(currentYear)})` : ""}`
-              : "";
+            if (entity && ef) {
+              // Read the value from the pre-computed label position
+              // (reverse yScale to get value)
+              const val = yScale.invert(ef.labelY - 4);
+              tip.innerHTML = `<strong style="color:${entity.color}">${entity.name}</strong><br>${val.toFixed(1)}% share (${Math.floor(currentYear)})`;
+            }
           } else {
             tip.style.opacity = "0";
           }
@@ -229,7 +268,7 @@ export default function ConsolidationChart({
       cancelAnimationFrame(rafId);
       highlightRef.current = null;
       linesG
-        .selectAll<SVGPathElement, EntityLine>("path.entity-line")
+        .selectAll<SVGPathElement, unknown>("path.entity-line")
         .attr("stroke-width", 2);
       if (tip) tip.style.opacity = "0";
     });
@@ -238,7 +277,7 @@ export default function ConsolidationChart({
       cancelAnimationFrame(rafId);
       svgSel.on("mousemove", null).on("mouseleave", null);
     };
-  }, [data, entityIndex, currentYear, dimensions]);
+  }, [data, frames, currentYear, yScale, dimensions]);
 
   return (
     <div ref={containerRef} className="chart-container">
