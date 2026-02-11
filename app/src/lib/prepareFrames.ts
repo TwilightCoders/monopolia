@@ -108,6 +108,63 @@ export function prepareChartData(
   };
 }
 
+// ── Path helper: smooth curves with sharp vertical jumps at mergers ─────
+
+function buildPathWithJumps(
+  points: { year: number; value: number }[],
+  mergerYears: Set<number>,
+  lineGen: d3.Line<{ year: number; value: number }>,
+  xScale: d3.ScaleLinear<number, number>,
+  yScale: d3.ScaleLinear<number, number>,
+  yearMap: Map<number, number>,
+): string {
+  const segments: { year: number; value: number }[][] = [];
+  let seg: { year: number; value: number }[] = [];
+
+  for (const pt of points) {
+    if (mergerYears.has(pt.year)) {
+      // Close segment at the merger x-position using the pre-merger value
+      const preVal = yearMap.get(pt.year - 1) ?? yearMap.get(pt.year - 2);
+      if (preVal != null && seg.length > 0) {
+        seg.push({ year: pt.year, value: preVal });
+      }
+      if (seg.length > 0) segments.push(seg);
+      // New segment starts at the post-merger observation
+      seg = [pt];
+    } else {
+      seg.push(pt);
+    }
+  }
+  if (seg.length > 0) segments.push(seg);
+
+  let d = "";
+  for (const s of segments) {
+    if (s.length === 0) continue;
+
+    if (s.length === 1) {
+      const p = s[0];
+      d += d
+        ? `L${xScale(p.year)},${yScale(p.value)}`
+        : `M${xScale(p.year)},${yScale(p.value)}`;
+      continue;
+    }
+
+    const segD = lineGen(s) ?? "";
+    if (!d) {
+      d = segD;
+    } else {
+      // Vertical line to the start of this segment
+      const first = s[0];
+      d += `L${xScale(first.year)},${yScale(first.value)}`;
+      // Append the curve, stripping the leading M command
+      const rest = segD.replace(/^M[\d.,\-+eE\s]+/, "");
+      if (rest) d += rest;
+    }
+  }
+
+  return d;
+}
+
 // ── Per-frame computation (called at any arbitrary year) ────────────────
 
 export function computeFrame(year: number, cd: ChartData): Frame {
@@ -182,7 +239,24 @@ export function computeFrame(year: number, cd: ChartData): Frame {
 
     if (points.length === 0) continue;
 
-    const pathD = lineGen(points) ?? "";
+    // Acquirer lines get sharp vertical jumps at merger years;
+    // all other entities get a single smooth curve.
+    let pathD: string;
+    const acqMergerList = mergersByAcquirer.get(entity.id);
+    if (acqMergerList && acqMergerList.length > 0) {
+      const visibleMergerYears = new Set<number>();
+      const lastYear = Math.min(Math.floor(year), entity.active_range[1]);
+      for (const am of acqMergerList) {
+        if (am.year >= start && am.year <= lastYear) {
+          visibleMergerYears.add(am.year);
+        }
+      }
+      pathD = visibleMergerYears.size > 0
+        ? buildPathWithJumps(points, visibleMergerYears, lineGen, xScale, yScale, yearMap!)
+        : lineGen(points) ?? "";
+    } else {
+      pathD = lineGen(points) ?? "";
+    }
 
     // Opacity
     let opacity = 1;
