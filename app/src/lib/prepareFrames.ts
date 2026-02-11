@@ -1,10 +1,10 @@
 /**
- * Pre-compute every visual frame at load time.
+ * Chart data preparation and per-frame computation.
  *
- * On data load (or resize), we compute the SVG path `d` string, opacity,
- * and label position for every entity at every 0.25-year step across the
- * full time range. The slider then becomes a pure DOM attribute lookup —
- * zero interpolation, zero allocation per frame.
+ * Static data (entity index, line generator, merger lookups) is computed
+ * once at load/resize via prepareChartData(). The visual frame for any
+ * arbitrary year is computed on-demand via computeFrame() — no quantization,
+ * no pre-computed frame table, just continuous rendering.
  */
 
 import * as d3 from "d3";
@@ -30,31 +30,44 @@ export interface AnnotationFrame {
   opacity: number;
 }
 
+export interface ConnectorFrame {
+  x: number;
+  y1: number;
+  y2: number;
+  opacity: number;
+  color: string;
+}
+
 export interface Frame {
   entities: Map<string, EntityFrame>;
   annotations: AnnotationFrame[];
+  connectors: ConnectorFrame[];
   yearX: number;
 }
 
-// ── Configuration ───────────────────────────────────────────────────────
+// ── Static chart data (computed once at load / resize) ──────────────────
 
-const STEP = 0.25; // year resolution
-
-export function quantize(year: number): number {
-  return Math.round(year / STEP) * STEP;
+export interface ChartData {
+  entities: Entity[];
+  mergers: Merger[];
+  entityIndex: Map<string, Map<number, number>>;
+  lineGen: d3.Line<{ year: number; value: number }>;
+  mergersByTarget: Map<string, Merger>;
+  mergersByAcquirer: Map<string, Merger[]>;
+  colorById: Map<string, string>;
+  xScale: d3.ScaleLinear<number, number>;
+  yScale: d3.ScaleLinear<number, number>;
 }
 
-// ── Preparation ─────────────────────────────────────────────────────────
+const MERGE_DURATION = 1.5;
 
-export function prepareFrames(
+export function prepareChartData(
   entities: Entity[],
   observations: Observation[],
   mergers: Merger[],
-  timeRange: [number, number],
   xScale: d3.ScaleLinear<number, number>,
   yScale: d3.ScaleLinear<number, number>,
-): Map<number, Frame> {
-  // Build entity index once
+): ChartData {
   const entityIndex = new Map<string, Map<number, number>>();
   for (const obs of observations) {
     if (!entityIndex.has(obs.entity_id)) {
@@ -63,125 +76,219 @@ export function prepareFrames(
     entityIndex.get(obs.entity_id)!.set(obs.year, obs.value);
   }
 
-  // Build line generator once
   const lineGen = d3
     .line<{ year: number; value: number }>()
     .x((d) => xScale(d.year))
     .y((d) => yScale(d.value))
     .curve(d3.curveMonotoneX);
 
-  // Pre-index mergers by target for O(1) lookup
   const mergersByTarget = new Map<string, Merger>();
+  const mergersByAcquirer = new Map<string, Merger[]>();
   for (const m of mergers) {
     mergersByTarget.set(m.target_id, m);
+    if (!mergersByAcquirer.has(m.acquirer_id)) {
+      mergersByAcquirer.set(m.acquirer_id, []);
+    }
+    mergersByAcquirer.get(m.acquirer_id)!.push(m);
   }
 
-  const frames = new Map<number, Frame>();
-  const [minYear, maxYear] = timeRange;
+  const colorById = new Map<string, string>();
+  for (const e of entities) colorById.set(e.id, e.color ?? "#888");
 
-  for (let y = minYear; y <= maxYear + STEP; y += STEP) {
-    const year = Math.round(y * 100) / 100; // avoid float drift
-    const entityFrames = new Map<string, EntityFrame>();
+  return {
+    entities,
+    mergers,
+    entityIndex,
+    lineGen,
+    mergersByTarget,
+    mergersByAcquirer,
+    colorById,
+    xScale,
+    yScale,
+  };
+}
 
-    for (const entity of entities) {
-      const yearMap = entityIndex.get(entity.id);
-      if (!yearMap) continue;
+// ── Per-frame computation (called at any arbitrary year) ────────────────
 
-      const [start, end] = entity.active_range;
-      if (year < start) continue;
+export function computeFrame(year: number, cd: ChartData): Frame {
+  const {
+    entities, mergers, entityIndex, lineGen,
+    mergersByTarget, mergersByAcquirer, colorById,
+    xScale, yScale,
+  } = cd;
 
-      // Build points array
-      const points: { year: number; value: number }[] = [];
-      const lastYear = Math.min(Math.floor(year), end);
+  const entityFrames = new Map<string, EntityFrame>();
 
-      for (let py = start; py <= lastYear; py++) {
-        const val = yearMap.get(py);
-        if (val != null) points.push({ year: py, value: val });
-      }
+  for (const entity of entities) {
+    const yearMap = entityIndex.get(entity.id);
+    if (!yearMap) continue;
 
-      // Fractional endpoint
-      if (year > lastYear && year <= end + 1) {
-        const floor = Math.floor(year);
-        const ceil = Math.ceil(year);
-        const fv = yearMap.get(floor);
-        const cv = yearMap.get(ceil);
-        if (fv != null && cv != null) {
-          const t = year - floor;
-          points.push({ year, value: fv + (cv - fv) * t });
-        } else if (fv != null) {
-          points.push({ year, value: fv });
-        }
-      }
+    const [start, end] = entity.active_range;
+    if (year < start) continue;
 
-      if (points.length === 0) continue;
+    // Build points array
+    const points: { year: number; value: number }[] = [];
+    const lastYear = Math.min(Math.floor(year), end);
 
-      // Path string
-      const pathD = lineGen(points) ?? "";
-
-      // Opacity
-      let opacity = 1;
-      const merger = mergersByTarget.get(entity.id);
-      if (merger) {
-        const diff = year - merger.year;
-        if (diff >= 0 && diff < 1) {
-          opacity = Math.max(0.1, 1 - diff);
-        } else if (diff >= 1) {
-          opacity = 0;
-        }
-      }
-      if (year > end) {
-        opacity = Math.max(0, 1 - (year - end));
-      }
-
-      // Label position (end of line)
-      const last = points[points.length - 1];
-      const labelX = xScale(last.year) + 6;
-      const labelY = yScale(last.value) + 4;
-      const labelOpacity = year > end ? 0 : 0.8;
-
-      entityFrames.set(entity.id, {
-        pathD,
-        opacity,
-        strokeWidth: 2,
-        labelX,
-        labelY,
-        labelText: entity.name,
-        labelOpacity,
-      });
+    for (let py = start; py <= lastYear; py++) {
+      const val = yearMap.get(py);
+      if (val != null) points.push({ year: py, value: val });
     }
 
-    // Merger annotations
-    const annotations: AnnotationFrame[] = [];
-    for (const merger of mergers) {
-      const elapsed = year - merger.year;
-      if (elapsed < 0 || elapsed > 2) continue;
+    // Merge state
+    const merger = mergersByTarget.get(entity.id);
+    const mergeElapsed = merger ? year - merger.year : -1;
+    const inMergeTransition = merger != null
+      && mergeElapsed > 0
+      && mergeElapsed < MERGE_DURATION;
 
-      // Find acquirer value at this year
-      const acquirerMap = entityIndex.get(merger.acquirer_id);
-      if (!acquirerMap) continue;
+    // Fractional endpoint (normal growth within active range)
+    if (!inMergeTransition && year > lastYear && year <= end + 1) {
       const floor = Math.floor(year);
-      const val = acquirerMap.get(floor);
-      if (val == null) continue;
-
-      const aOpacity = Math.max(0, 1 - elapsed / 2);
-      const ax = xScale(merger.year);
-      const ay = yScale(val) - 12;
-
-      annotations.push({
-        x: ax,
-        y: ay,
-        markerY2: ay + 40,
-        text: `${merger.target_name} \u2192 ${merger.acquirer_name}`,
-        opacity: aOpacity,
-      });
+      const ceil = Math.ceil(year);
+      const fv = yearMap.get(floor);
+      const cv = yearMap.get(ceil);
+      if (fv != null && cv != null) {
+        points.push({ year, value: fv + (cv - fv) * (year - floor) });
+      } else if (fv != null) {
+        points.push({ year, value: fv });
+      }
     }
 
-    frames.set(year, {
-      entities: entityFrames,
-      annotations,
-      yearX: xScale(year),
+    // Merge convergence: extend target line toward acquirer
+    if (inMergeTransition && merger) {
+      const progress = mergeElapsed / MERGE_DURATION;
+      const eased = 1 - (1 - progress) * (1 - progress);
+
+      const targetVal = yearMap.get(merger.year);
+      const acquirerMap = entityIndex.get(merger.acquirer_id);
+      let acquirerVal: number | undefined;
+      if (acquirerMap) {
+        const f = Math.floor(year);
+        const c = Math.ceil(year);
+        const fv = acquirerMap.get(f);
+        const cv = acquirerMap.get(c);
+        if (fv != null && cv != null) {
+          acquirerVal = fv + (cv - fv) * (year - f);
+        } else if (fv != null) {
+          acquirerVal = fv;
+        }
+      }
+
+      if (targetVal != null && acquirerVal != null) {
+        points.push({ year, value: targetVal + (acquirerVal - targetVal) * eased });
+      }
+    }
+
+    if (points.length === 0) continue;
+
+    const pathD = lineGen(points) ?? "";
+
+    // Opacity
+    let opacity = 1;
+    if (inMergeTransition) {
+      opacity = 1 - mergeElapsed / MERGE_DURATION * 0.5;
+    } else if (merger && mergeElapsed >= MERGE_DURATION) {
+      opacity = 0.5;
+    } else if (year > end) {
+      opacity = Math.max(0, 1 - (year - end));
+    }
+
+    // Acquirer stroke-width pulse
+    let strokeWidth = 2;
+    const acqMergers = mergersByAcquirer.get(entity.id);
+    if (acqMergers) {
+      for (const am of acqMergers) {
+        const ae = year - am.year;
+        if (ae >= 0 && ae < MERGE_DURATION) {
+          strokeWidth = Math.max(
+            strokeWidth,
+            2 + 1.5 * Math.max(0, 1 - ae / (MERGE_DURATION * 0.5)),
+          );
+          break;
+        }
+      }
+    }
+
+    // Label
+    const last = points[points.length - 1];
+    const labelX = xScale(last.year) + 6;
+    const labelY = yScale(last.value) + 4;
+    let labelOpacity = 0.8;
+    if (inMergeTransition) {
+      labelOpacity = opacity;
+    } else if (merger && mergeElapsed >= MERGE_DURATION) {
+      labelOpacity = 0.35;
+    } else if (year > end) {
+      labelOpacity = 0;
+    }
+
+    entityFrames.set(entity.id, {
+      pathD,
+      opacity,
+      strokeWidth,
+      labelX,
+      labelY,
+      labelText: entity.name,
+      labelOpacity,
     });
   }
 
-  return frames;
+  // Merger annotations
+  const annotations: AnnotationFrame[] = [];
+  for (const m of mergers) {
+    const elapsed = year - m.year;
+    if (elapsed < 0 || elapsed > 2) continue;
+
+    const acquirerMap = entityIndex.get(m.acquirer_id);
+    if (!acquirerMap) continue;
+    const val = acquirerMap.get(Math.floor(year));
+    if (val == null) continue;
+
+    annotations.push({
+      x: xScale(m.year),
+      y: yScale(val) - 12,
+      markerY2: yScale(val) - 12 + 40,
+      text: `${m.target_name} \u2192 ${m.acquirer_name}`,
+      opacity: Math.max(0, 1 - elapsed / 2),
+    });
+  }
+
+  // Merger connectors
+  const connectors: ConnectorFrame[] = [];
+  for (const m of mergers) {
+    if (year < m.year) continue;
+
+    const targetMap = entityIndex.get(m.target_id);
+    const acquirerMap = entityIndex.get(m.acquirer_id);
+    if (!targetMap || !acquirerMap) continue;
+
+    let targetVal: number | undefined;
+    for (let yr = m.year; yr >= m.year - 3; yr--) {
+      targetVal = targetMap.get(yr);
+      if (targetVal != null) break;
+    }
+    let acquirerVal: number | undefined;
+    for (let yr = m.year; yr >= m.year - 3; yr--) {
+      acquirerVal = acquirerMap.get(yr);
+      if (acquirerVal != null) break;
+    }
+    if (targetVal == null || acquirerVal == null) continue;
+
+    const elapsed = year - m.year;
+    connectors.push({
+      x: xScale(m.year),
+      y1: yScale(targetVal),
+      y2: yScale(acquirerVal),
+      opacity: Math.min(0.6, elapsed / (MERGE_DURATION * 0.5) * 0.6),
+      color: colorById.get(m.target_id) ?? "#888",
+    });
+  }
+
+  return {
+    entities: entityFrames,
+    annotations,
+    connectors,
+    yearX: xScale(year),
+  };
 }
