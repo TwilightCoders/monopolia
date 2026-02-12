@@ -1,0 +1,92 @@
+[
+  {
+    "event_id": "merger-tyson-ibp-2001",
+    "year": 2001,
+    "acquirer_id": "tyson",
+    "target_id": "ibp",
+    "acquirer_name": "Tyson Foods",
+    "target_name": "IBP",
+    "price": "$3.2B",
+    "notes": "Tyson acquired IBP (Iowa Beef Processors), the nation's largest beef processor, creating a dominant multi-protein company."
+  },
+  {
+    "event_id": "merger-swift-conagra-2002",
+    "year": 2002,
+    "acquirer_id": "swift",
+    "target_id": "conagra",
+    "acquirer_name": "Swift & Company",
+    "target_name": "ConAgra (beef business)",
+    "price": "$1.4B",
+    "notes": "ConAgra sold its beef and pork processing operations (formerly Monfort) to Swift & Company, exiting the meatpacking business."
+  },
+  {
+    "event_id": "merger-smithfield-farmland-2003",
+    "year": 2003,
+    "acquirer_id": "smithfield",
+    "target_id": "farmland",
+    "acquirer_name": "Smithfield Foods",
+    "target_name": "Farmland Foods",
+    "price": null,
+    "notes": "Smithfield acquired Farmland Foods assets out of Farmland Industries' bankruptcy, cementing its dominance in pork processing."
+  },
+  {
+    "event_id": "merger-jbs-swift-2007",
+    "year": 2007,
+    "acquirer_id": "jbs",
+    "target_id": "swift",
+    "acquirer_name": "JBS S.A.",
+    "target_name": "Swift & Company",
+    "price": "$1.4B",
+    "notes": "Brazilian-based JBS entered the U.S. market by acquiring Swift & Company, instantly becoming a top-tier American beef processor."
+  },
+  {
+    "event_id": "merger-jbs-pilgrims-2009",
+    "year": 2009,
+    "acquirer_id": "jbs",
+    "target_id": "pilgrims",
+    "acquirer_name": "JBS S.A.",
+    "target_name": "Pilgrim's Pride",
+    "price": "$2.8B",
+    "notes": "JBS acquired majority stake in Pilgrim's Pride out of bankruptcy, adding poultry to its U.S. beef and pork operations."
+  },
+  {
+    "event_id": "merger-whgroup-smithfield-2013",
+    "year": 2013,
+    "acquirer_id": "smithfield",
+    "target_id": null,
+    "acquirer_name": "WH Group (Shuanghui International)",
+    "target_name": "Smithfield Foods",
+    "price": "$4.7B",
+    "notes": "China's Shuanghui International (later WH Group) acquired Smithfield Foods, the largest foreign acquisition of a U.S. company by a Chinese firm."
+  },
+  {
+    "event_id": "merger-tyson-hillshire-2014",
+    "year": 2014,
+    "acquirer_id": "tyson",
+    "target_id": null,
+    "acquirer_name": "Tyson Foods",
+    "target_name": "Hillshire Brands",
+    "price": "$7.7B",
+    "notes": "Tyson acquired Hillshire Brands (Jimmy Dean, Ball Park, Sara Lee), expanding prepared foods and processed meats."
+  },
+  {
+    "event_id": "merger-marfrig-nationalbeef-2018",
+    "year": 2018,
+    "acquirer_id": "national_beef",
+    "target_id": null,
+    "acquirer_name": "Marfrig Global Foods",
+    "target_name": "National Beef",
+    "price": "$969M",
+    "notes": "Brazil's Marfrig acquired controlling stake in National Beef, the fourth-largest U.S. beef processor."
+  },
+  {
+    "event_id": "merger-cargill-sanderson-2022",
+    "year": 2022,
+    "acquirer_id": "cargill",
+    "target_id": "sanderson",
+    "acquirer_name": "Cargill & Continental Grain",
+    "target_name": "Sanderson Farms",
+    "price": "$4.5B",
+    "notes": "Cargill and Continental Grain jointly acquired Sanderson Farms, merging it with Continental's Wayne Farms to create a major poultry processor."
+  }
+]

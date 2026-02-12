@@ -1,0 +1,169 @@
+[
+  {
+    "id": "tyson",
+    "name": "Tyson Foods",
+    "aliases": [
+      "TSN",
+      "Tyson Foods Inc."
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#e04040"
+  },
+  {
+    "id": "jbs",
+    "name": "JBS USA",
+    "aliases": [
+      "JBS S.A.",
+      "JBS USA Holdings"
+    ],
+    "active_range": [
+      2007,
+      2024
+    ],
+    "color": "#3090f0"
+  },
+  {
+    "id": "cargill",
+    "name": "Cargill Meat Solutions",
+    "aliases": [
+      "Cargill",
+      "Excel Corporation",
+      "Excel Fresh Meats"
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#30c060"
+  },
+  {
+    "id": "smithfield",
+    "name": "Smithfield Foods",
+    "aliases": [
+      "SFD",
+      "Smithfield Foods Inc."
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#f0a030"
+  },
+  {
+    "id": "national_beef",
+    "name": "National Beef",
+    "aliases": [
+      "National Beef Packing Co."
+    ],
+    "active_range": [
+      1992,
+      2024
+    ],
+    "color": "#c070e0"
+  },
+  {
+    "id": "ibp",
+    "name": "IBP",
+    "aliases": [
+      "Iowa Beef Processors",
+      "IBP Inc."
+    ],
+    "active_range": [
+      1990,
+      2001
+    ],
+    "color": "#e07070"
+  },
+  {
+    "id": "conagra",
+    "name": "ConAgra",
+    "aliases": [
+      "ConAgra Brands",
+      "ConAgra Foods",
+      "Monfort"
+    ],
+    "active_range": [
+      1990,
+      2002
+    ],
+    "color": "#70b0e0"
+  },
+  {
+    "id": "swift",
+    "name": "Swift & Company",
+    "aliases": [
+      "Swift Foods",
+      "Swift Beef"
+    ],
+    "active_range": [
+      1990,
+      2007
+    ],
+    "color": "#e0c050"
+  },
+  {
+    "id": "pilgrims",
+    "name": "Pilgrim's Pride",
+    "aliases": [
+      "PPC",
+      "Pilgrim's Pride Corporation"
+    ],
+    "active_range": [
+      1990,
+      2009
+    ],
+    "color": "#80d0d0"
+  },
+  {
+    "id": "hormel",
+    "name": "Hormel Foods",
+    "aliases": [
+      "HRL",
+      "Hormel Foods Corporation"
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#d040a0"
+  },
+  {
+    "id": "sanderson",
+    "name": "Sanderson Farms",
+    "aliases": [
+      "SAFM",
+      "Sanderson Farms Inc."
+    ],
+    "active_range": [
+      1990,
+      2022
+    ],
+    "color": "#40b080"
+  },
+  {
+    "id": "farmland",
+    "name": "Farmland National Beef",
+    "aliases": [
+      "Farmland Foods",
+      "Farmland Industries"
+    ],
+    "active_range": [
+      1990,
+      2003
+    ],
+    "color": "#e09050"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#606080"
+  }
+]

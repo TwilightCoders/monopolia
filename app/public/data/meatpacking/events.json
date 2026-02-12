@@ -1,0 +1,135 @@
+[
+  {
+    "id": "regulation-usda-streamline-1990",
+    "year": 1990,
+    "type": "regulation",
+    "title": "Era of USDA deregulation",
+    "description": "Through the 1980s-90s, USDA shifted toward industry self-regulation and reduced inspection frequency, favoring large-scale processors over small operators."
+  },
+  {
+    "id": "shock-ecoli-jackinbox-1993",
+    "year": 1993,
+    "type": "shock",
+    "title": "Jack in the Box E. coli outbreak",
+    "description": "An E. coli O157:H7 outbreak linked to Jack in the Box kills 4 children and sickens 700+. Traced to contaminated beef patties, triggering national food safety reforms."
+  },
+  {
+    "id": "regulation-haccp-1996",
+    "year": 1996,
+    "type": "regulation",
+    "title": "HACCP regulation enacted",
+    "description": "USDA mandates Hazard Analysis and Critical Control Points (HACCP) for meat and poultry plants. Compliance costs accelerate consolidation as small plants close."
+  },
+  {
+    "id": "merger-tyson-ibp-2001",
+    "year": 2001,
+    "type": "merger",
+    "title": "Tyson acquires IBP",
+    "description": "Tyson Foods acquires IBP (Iowa Beef Processors) for $3.2B after a contentious legal battle, creating the world's largest meat company."
+  },
+  {
+    "id": "merger-swift-conagra-2002",
+    "year": 2002,
+    "type": "merger",
+    "title": "ConAgra exits meatpacking",
+    "description": "ConAgra sells its beef and pork processing operations to Swift & Company for $1.4B, concentrating the industry further."
+  },
+  {
+    "id": "shock-bse-madcow-2003",
+    "year": 2003,
+    "type": "shock",
+    "title": "First U.S. mad cow case",
+    "description": "BSE (mad cow disease) detected in a Washington state dairy cow. Over 50 countries ban U.S. beef imports. Smaller packers struggle; large firms absorb the losses."
+  },
+  {
+    "id": "merger-smithfield-farmland-2003",
+    "year": 2003,
+    "type": "merger",
+    "title": "Smithfield acquires Farmland",
+    "description": "Smithfield Foods acquires Farmland Foods processing assets from bankrupt Farmland Industries, solidifying pork dominance."
+  },
+  {
+    "id": "merger-jbs-swift-2007",
+    "year": 2007,
+    "type": "merger",
+    "title": "JBS acquires Swift",
+    "description": "Brazil's JBS S.A. acquires Swift & Company for $1.4B, marking the first major foreign takeover of a U.S. beef processor."
+  },
+  {
+    "id": "merger-jbs-pilgrims-2009",
+    "year": 2009,
+    "type": "merger",
+    "title": "JBS acquires Pilgrim's Pride",
+    "description": "JBS acquires majority control of Pilgrim's Pride out of Chapter 11 bankruptcy for $2.8B, becoming a multi-protein powerhouse."
+  },
+  {
+    "id": "shock-horsemeat-2013",
+    "year": 2013,
+    "type": "shock",
+    "title": "Global horsemeat scandal",
+    "description": "Horsemeat contamination discovered in European beef products. While U.S. impact was limited, it intensified scrutiny of supply chain opacity in consolidated meat processing."
+  },
+  {
+    "id": "merger-whgroup-smithfield-2013",
+    "year": 2013,
+    "type": "merger",
+    "title": "WH Group acquires Smithfield",
+    "description": "China's Shuanghui International (later WH Group) acquires Smithfield Foods for $4.7B, the largest Chinese acquisition of a U.S. company at the time."
+  },
+  {
+    "id": "merger-tyson-hillshire-2014",
+    "year": 2014,
+    "type": "merger",
+    "title": "Tyson acquires Hillshire Brands",
+    "description": "Tyson Foods acquires Hillshire Brands (Jimmy Dean, Ball Park) for $7.7B in a bidding war with Pilgrim's Pride, expanding its prepared foods portfolio."
+  },
+  {
+    "id": "merger-marfrig-nationalbeef-2018",
+    "year": 2018,
+    "type": "merger",
+    "title": "Marfrig acquires National Beef",
+    "description": "Brazil's Marfrig Global Foods acquires a controlling stake in National Beef Packing Co. for $969M, giving another Brazilian firm a major U.S. foothold."
+  },
+  {
+    "id": "shock-covid-meatpacking-2020",
+    "year": 2020,
+    "type": "shock",
+    "title": "COVID-19 meatpacking crisis",
+    "description": "COVID-19 tears through meatpacking plants. Over 59,000 workers infected, 269 die. Major plants shut down, beef prices spike 25%, and supply chains buckle. Trump invokes Defense Production Act to keep plants open."
+  },
+  {
+    "id": "regulation-biden-competition-2021",
+    "year": 2021,
+    "type": "regulation",
+    "title": "Biden competition executive order",
+    "description": "President Biden signs executive order targeting meatpacking consolidation, allocating $1B to support independent processors and directing USDA to strengthen Packers and Stockyards Act enforcement."
+  },
+  {
+    "id": "regulation-price-fixing-2021",
+    "year": 2021,
+    "type": "regulation",
+    "title": "Poultry price-fixing indictments",
+    "description": "DOJ indicts senior poultry industry executives for price-fixing conspiracy. Pilgrim's Pride (JBS subsidiary) pleads guilty and pays $107M fine."
+  },
+  {
+    "id": "merger-cargill-sanderson-2022",
+    "year": 2022,
+    "type": "merger",
+    "title": "Cargill acquires Sanderson Farms",
+    "description": "Cargill and Continental Grain jointly acquire Sanderson Farms for $4.5B, merging it with Wayne Farms to create the third-largest U.S. poultry company."
+  },
+  {
+    "id": "regulation-cattlemen-antitrust-2022",
+    "year": 2022,
+    "type": "regulation",
+    "title": "Cattle market transparency reforms",
+    "description": "Congress passes the Cattle Price Discovery and Transparency Act, requiring minimum levels of cash trade to combat alleged packer manipulation of cattle markets."
+  },
+  {
+    "id": "regulation-beef-pricefixing-2024",
+    "year": 2024,
+    "type": "regulation",
+    "title": "Beef price-fixing settlement",
+    "description": "JBS, Tyson, Cargill, and National Beef settle class-action beef price-fixing lawsuits with ranchers for over $225M combined, without admitting wrongdoing."
+  }
+]

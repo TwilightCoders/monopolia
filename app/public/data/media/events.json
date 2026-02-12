@@ -1,0 +1,121 @@
+[
+  {
+    "id": "regulation-paramount-consent-1995",
+    "year": 1995,
+    "type": "regulation",
+    "title": "Post-Paramount consent decree era",
+    "description": "The 1948 Paramount consent decrees forced studios to divest theater chains. By 1995, vertical integration was creeping back through home video and pay-TV deals."
+  },
+  {
+    "id": "merger-disney-pixar-2006",
+    "year": 2006,
+    "type": "merger",
+    "title": "Disney acquires Pixar",
+    "description": "Disney acquires Pixar Animation Studios for $7.4B. Pixar's leadership, including John Lasseter, takes over Disney Animation."
+  },
+  {
+    "id": "merger-warner-newline-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "Warner Bros. absorbs New Line Cinema",
+    "description": "Warner Bros. folds New Line Cinema into its operations as a subsidiary label, ending New Line's semi-independent status."
+  },
+  {
+    "id": "merger-disney-marvel-2009",
+    "year": 2009,
+    "type": "merger",
+    "title": "Disney acquires Marvel",
+    "description": "Disney acquires Marvel Entertainment for $4B, gaining the Marvel Cinematic Universe which would become the highest-grossing franchise in history."
+  },
+  {
+    "id": "merger-disney-miramax-2010",
+    "year": 2010,
+    "type": "merger",
+    "title": "Disney sells Miramax",
+    "description": "Disney sells Miramax to Filmyard Holdings for $660M, ending the indie label's 17-year run under the Disney umbrella."
+  },
+  {
+    "id": "merger-comcast-nbcu-2011",
+    "year": 2011,
+    "type": "merger",
+    "title": "Comcast acquires NBCUniversal",
+    "description": "Comcast acquires majority control of NBCUniversal from GE for $30B, combining the largest U.S. cable operator with a major studio."
+  },
+  {
+    "id": "merger-disney-lucasfilm-2012",
+    "year": 2012,
+    "type": "merger",
+    "title": "Disney acquires Lucasfilm",
+    "description": "Disney acquires Lucasfilm from George Lucas for $4.05B, gaining the Star Wars and Indiana Jones franchises."
+  },
+  {
+    "id": "shock-streaming-2013",
+    "year": 2013,
+    "type": "shock",
+    "title": "Rise of streaming originals",
+    "description": "Netflix releases House of Cards and Orange Is the New Black, launching the streaming original content era that would reshape Hollywood economics."
+  },
+  {
+    "id": "merger-dreamworks-universal-2016",
+    "year": 2016,
+    "type": "merger",
+    "title": "Universal acquires DreamWorks Animation",
+    "description": "Comcast/NBCUniversal acquires DreamWorks Animation for $3.8B, adding Shrek and How to Train Your Dragon to its animation portfolio."
+  },
+  {
+    "id": "merger-att-timewarner-2018",
+    "year": 2018,
+    "type": "merger",
+    "title": "AT&T acquires Time Warner",
+    "description": "AT&T completes $85.4B acquisition of Time Warner after DOJ antitrust challenge fails. Combines telecom giant with Warner Bros., HBO, and CNN."
+  },
+  {
+    "id": "merger-disney-fox-2019",
+    "year": 2019,
+    "type": "merger",
+    "title": "Disney acquires 21st Century Fox",
+    "description": "Disney completes $71.3B acquisition of 21st Century Fox entertainment assets. Disney's box office share surges to 33%, raising concentration concerns."
+  },
+  {
+    "id": "shock-disneyplus-2019",
+    "year": 2019,
+    "type": "shock",
+    "title": "Disney+ launches",
+    "description": "Disney launches Disney+ streaming service, pulling content from Netflix and accelerating the industry shift from theatrical to direct-to-consumer."
+  },
+  {
+    "id": "shock-covid-2020",
+    "year": 2020,
+    "type": "shock",
+    "title": "COVID-19 theater closures",
+    "description": "Pandemic shutters theaters worldwide. U.S./Canada box office plunges from $11.4B (2019) to $2.1B. Studios experiment with simultaneous streaming releases."
+  },
+  {
+    "id": "regulation-paramount-decrees-2020",
+    "year": 2020,
+    "type": "regulation",
+    "title": "Paramount consent decrees terminated",
+    "description": "DOJ terminates the 1948 Paramount consent decrees, allowing studios to once again own theater chains and engage in block booking."
+  },
+  {
+    "id": "merger-amazon-mgm-2022",
+    "year": 2022,
+    "type": "merger",
+    "title": "Amazon acquires MGM",
+    "description": "Amazon completes $8.5B acquisition of MGM, gaining a 4,000-title library for Prime Video including James Bond franchise co-ownership."
+  },
+  {
+    "id": "merger-warner-discovery-2022",
+    "year": 2022,
+    "type": "merger",
+    "title": "Warner Bros. Discovery formed",
+    "description": "AT&T spins off WarnerMedia and merges it with Discovery Inc. New company carries $43B in debt and aggressively cuts content spending."
+  },
+  {
+    "id": "shock-streaming-wars-2023",
+    "year": 2023,
+    "type": "shock",
+    "title": "Streaming profitability crisis",
+    "description": "Studios slash streaming budgets after years of losses. Combined Hollywood strikes halt production for months, shrinking the release pipeline."
+  }
+]

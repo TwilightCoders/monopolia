@@ -1,0 +1,213 @@
+[
+  {
+    "id": "union_pacific",
+    "name": "Union Pacific Railroad",
+    "aliases": [
+      "UP",
+      "Union Pacific Corporation"
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#e04040"
+  },
+  {
+    "id": "bnsf",
+    "name": "BNSF Railway",
+    "aliases": [
+      "Burlington Northern Santa Fe",
+      "BNSF Railway Company"
+    ],
+    "active_range": [
+      1995,
+      2024
+    ],
+    "color": "#f08030"
+  },
+  {
+    "id": "burlington_northern",
+    "name": "Burlington Northern Railroad",
+    "aliases": [
+      "BN",
+      "Burlington Northern Inc."
+    ],
+    "active_range": [
+      1990,
+      1995
+    ],
+    "color": "#40a040"
+  },
+  {
+    "id": "santa_fe",
+    "name": "Atchison, Topeka & Santa Fe Railway",
+    "aliases": [
+      "ATSF",
+      "Santa Fe Railway",
+      "Santa Fe"
+    ],
+    "active_range": [
+      1990,
+      1995
+    ],
+    "color": "#3090d0"
+  },
+  {
+    "id": "southern_pacific",
+    "name": "Southern Pacific Transportation",
+    "aliases": [
+      "SP",
+      "Southern Pacific Railroad",
+      "Southern Pacific Lines"
+    ],
+    "active_range": [
+      1990,
+      1996
+    ],
+    "color": "#c05050"
+  },
+  {
+    "id": "chicago_north_western",
+    "name": "Chicago & North Western Railway",
+    "aliases": [
+      "CNW",
+      "C&NW",
+      "Chicago and North Western"
+    ],
+    "active_range": [
+      1990,
+      1995
+    ],
+    "color": "#e0c040"
+  },
+  {
+    "id": "csx",
+    "name": "CSX Transportation",
+    "aliases": [
+      "CSX",
+      "CSX Corp."
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#3060d0"
+  },
+  {
+    "id": "norfolk_southern",
+    "name": "Norfolk Southern Railway",
+    "aliases": [
+      "NS",
+      "Norfolk Southern Corporation"
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#808080"
+  },
+  {
+    "id": "conrail",
+    "name": "Consolidated Rail Corporation",
+    "aliases": [
+      "Conrail",
+      "CR"
+    ],
+    "active_range": [
+      1990,
+      1999
+    ],
+    "color": "#5080c0"
+  },
+  {
+    "id": "illinois_central",
+    "name": "Illinois Central Railroad",
+    "aliases": [
+      "IC",
+      "Illinois Central Gulf"
+    ],
+    "active_range": [
+      1990,
+      1998
+    ],
+    "color": "#50b060"
+  },
+  {
+    "id": "canadian_national",
+    "name": "Canadian National Railway (U.S.)",
+    "aliases": [
+      "CN",
+      "Grand Trunk Western",
+      "Canadian National"
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#d06020"
+  },
+  {
+    "id": "soo_line",
+    "name": "Soo Line Railroad",
+    "aliases": [
+      "SOO",
+      "Soo Line Corporation",
+      "Canadian Pacific U.S."
+    ],
+    "active_range": [
+      1990,
+      2023
+    ],
+    "color": "#c040c0"
+  },
+  {
+    "id": "cpkc",
+    "name": "CPKC (Canadian Pacific Kansas City)",
+    "aliases": [
+      "CPKC",
+      "Canadian Pacific Kansas City Limited"
+    ],
+    "active_range": [
+      2023,
+      2024
+    ],
+    "color": "#c040c0"
+  },
+  {
+    "id": "kansas_city_southern",
+    "name": "Kansas City Southern Railway",
+    "aliases": [
+      "KCS",
+      "Kansas City Southern"
+    ],
+    "active_range": [
+      1990,
+      2023
+    ],
+    "color": "#20a0a0"
+  },
+  {
+    "id": "denver_rio_grande",
+    "name": "Denver & Rio Grande Western Railroad",
+    "aliases": [
+      "DRGW",
+      "Rio Grande",
+      "D&RGW"
+    ],
+    "active_range": [
+      1990,
+      1996
+    ],
+    "color": "#b09040"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#606080"
+  }
+]

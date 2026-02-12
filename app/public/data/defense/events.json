@@ -1,0 +1,107 @@
+[
+  {
+    "id": "policy-cold-war-end-1990",
+    "year": 1990,
+    "type": "regulation",
+    "title": "Post-Cold War drawdown begins",
+    "description": "The fall of the Berlin Wall (1989) and Soviet collapse trigger steep defense budget cuts. Procurement spending drops 67% from 1985 peak by 1997."
+  },
+  {
+    "id": "policy-last-supper-1993",
+    "year": 1993,
+    "type": "regulation",
+    "title": "The \"Last Supper\" consolidation directive",
+    "description": "Deputy SecDef William Perry hosts dinner with defense CEOs and tells them the Pentagon can no longer sustain so many contractors. Industry must consolidate or die. DoD will approve mergers and help fund restructuring costs."
+  },
+  {
+    "id": "merger-northrop-grumman-1994",
+    "year": 1994,
+    "type": "merger",
+    "title": "Northrop acquires Grumman",
+    "description": "Northrop Corporation acquires Grumman Corporation for $2.1B to form Northrop Grumman, combining stealth bomber and naval aircraft expertise."
+  },
+  {
+    "id": "merger-lockheed-martin-1995",
+    "year": 1995,
+    "type": "merger",
+    "title": "Lockheed merges with Martin Marietta",
+    "description": "Lockheed and Martin Marietta merge in a $10B deal to create Lockheed Martin, instantly the world's largest defense company."
+  },
+  {
+    "id": "merger-lmt-loral-1996",
+    "year": 1996,
+    "type": "merger",
+    "title": "Lockheed Martin acquires Loral",
+    "description": "Lockheed Martin acquires Loral Corporation's defense electronics business for $9.1B, further consolidating electronic warfare and C4I capabilities."
+  },
+  {
+    "id": "merger-boeing-mdc-1997",
+    "year": 1997,
+    "type": "merger",
+    "title": "Boeing acquires McDonnell Douglas",
+    "description": "Boeing merges with McDonnell Douglas for $13B, combining commercial and military aircraft dominance. Gains F/A-18, AH-64, and C-17 programs."
+  },
+  {
+    "id": "merger-raytheon-hughes-1997",
+    "year": 1997,
+    "type": "merger",
+    "title": "Raytheon acquires Hughes Aircraft",
+    "description": "Raytheon acquires Hughes Aircraft defense operations from GM for $9.5B, becoming the dominant missile and radar systems integrator."
+  },
+  {
+    "id": "policy-lmt-ng-blocked-1998",
+    "year": 1998,
+    "type": "regulation",
+    "title": "Lockheed Martin-Northrop Grumman merger blocked",
+    "description": "DoJ blocks the proposed $11.6B Lockheed Martin acquisition of Northrop Grumman, signaling that consolidation has reached its limit. The \"merger wave\" era effectively ends."
+  },
+  {
+    "id": "shock-911-2001",
+    "year": 2001,
+    "type": "shock",
+    "title": "September 11 attacks",
+    "description": "9/11 triggers massive defense spending increases. The War on Terror drives the defense budget from $300B to over $700B annually by 2010. All major contractors benefit."
+  },
+  {
+    "id": "merger-ng-trw-2002",
+    "year": 2002,
+    "type": "merger",
+    "title": "Northrop Grumman acquires TRW",
+    "description": "Northrop Grumman acquires TRW for $7.8B, gaining space systems and advanced electronics capabilities. Becomes the third-largest defense contractor."
+  },
+  {
+    "id": "policy-sequestration-2013",
+    "year": 2013,
+    "type": "regulation",
+    "title": "Sequestration and Budget Control Act",
+    "description": "Automatic budget cuts under sequestration reduce defense spending by $37B in FY2013. Across-the-board cuts squeeze contractor revenues and force program delays."
+  },
+  {
+    "id": "policy-f35-ramp-2015",
+    "year": 2015,
+    "type": "regulation",
+    "title": "F-35 production ramps up",
+    "description": "F-35 Joint Strike Fighter enters full-rate production, cementing Lockheed Martin's dominance as the largest single defense program in history (~$1.7T lifecycle cost)."
+  },
+  {
+    "id": "merger-l3-harris-2019",
+    "year": 2019,
+    "type": "merger",
+    "title": "L3 Technologies merges with Harris",
+    "description": "L3 Technologies and Harris Corporation merge in a $15.6B deal to form L3Harris Technologies, the sixth-largest U.S. defense firm specializing in communications and ISR."
+  },
+  {
+    "id": "merger-utx-raytheon-2020",
+    "year": 2020,
+    "type": "merger",
+    "title": "United Technologies merges with Raytheon",
+    "description": "United Technologies spins off commercial units (Otis, Carrier) and merges its Pratt & Whitney and Collins Aerospace divisions with Raytheon to form RTX Corporation."
+  },
+  {
+    "id": "policy-budget-surge-2022",
+    "year": 2022,
+    "type": "regulation",
+    "title": "Ukraine war defense spending surge",
+    "description": "Russia's invasion of Ukraine drives bipartisan support for defense budget increases. FY2023 NDAA authorizes $858B, the largest defense budget in history at the time."
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "regulation-staggers-act",
+    "year": 1990,
+    "type": "regulation",
+    "title": "Post-Staggers Rail Act era",
+    "description": "The Staggers Rail Act of 1980 deregulated freight rail pricing and allowed railroads to abandon unprofitable lines. By 1990, the industry had restructured from 40+ Class I carriers to roughly a dozen, setting the stage for the mega-merger era."
+  },
+  {
+    "id": "merger-bn-atsf-1995",
+    "year": 1995,
+    "type": "merger",
+    "title": "Burlington Northern + Santa Fe form BNSF",
+    "description": "Burlington Northern Railroad and Atchison, Topeka & Santa Fe Railway merge to create BNSF Railway, the largest U.S. railroad by route miles. The combination united BN's coal and grain franchise with Santa Fe's intermodal network."
+  },
+  {
+    "id": "merger-up-cnw-1995",
+    "year": 1995,
+    "type": "merger",
+    "title": "Union Pacific absorbs Chicago & North Western",
+    "description": "Union Pacific acquires Chicago & North Western Railway for $1.1B, gaining direct access to Chicago and eliminating a longtime connection partner."
+  },
+  {
+    "id": "merger-up-sp-1996",
+    "year": 1996,
+    "type": "merger",
+    "title": "Union Pacific acquires Southern Pacific",
+    "description": "Union Pacific acquires Southern Pacific Transportation (including Denver & Rio Grande Western) for $3.9B, creating a railroad stretching from coast to coast with dominant presence across the Western U.S."
+  },
+  {
+    "id": "shock-up-sp-meltdown",
+    "year": 1997,
+    "type": "shock",
+    "title": "UP-SP integration crisis",
+    "description": "Union Pacific's integration of Southern Pacific causes catastrophic service meltdowns across the Western U.S. Congestion in Houston and other major terminals backed up trains for hundreds of miles. The STB intervened with emergency access orders allowing BNSF to operate over UP lines."
+  },
+  {
+    "id": "merger-cn-ic-1998",
+    "year": 1998,
+    "type": "merger",
+    "title": "Canadian National acquires Illinois Central",
+    "description": "Canadian National Railway acquires Illinois Central Railroad for $2.4B, creating the first railroad connecting Canada to the Gulf of Mexico via Chicago and the Mississippi Valley."
+  },
+  {
+    "id": "merger-conrail-split-1999",
+    "year": 1999,
+    "type": "merger",
+    "title": "CSX and Norfolk Southern split Conrail",
+    "description": "CSX Transportation and Norfolk Southern Railway jointly acquire Consolidated Rail Corporation for $10.3B and divide its assets. The deal ended Conrail's 23-year existence as the government-created successor to Penn Central and other bankrupt Northeastern railroads."
+  },
+  {
+    "id": "regulation-stb-moratorium-2001",
+    "year": 2001,
+    "type": "regulation",
+    "title": "STB moratorium on major rail mergers",
+    "description": "The Surface Transportation Board imposes a 15-month moratorium on Class I railroad mergers, citing Conrail integration difficulties and the UP-SP service crisis. New rules require mergers to demonstrate enhanced competition, effectively ending the mega-merger era."
+  },
+  {
+    "id": "merger-brk-bnsf-2010",
+    "year": 2010,
+    "type": "merger",
+    "title": "Berkshire Hathaway acquires BNSF",
+    "description": "Warren Buffett's Berkshire Hathaway acquires BNSF Railway for $44B, calling it 'an all-in wager on the economic future of the United States.' BNSF continues to operate independently as a wholly-owned subsidiary."
+  },
+  {
+    "id": "industry-psr-revolution",
+    "year": 2017,
+    "type": "regulation",
+    "title": "Precision Scheduled Railroading revolution",
+    "description": "Precision Scheduled Railroading (PSR), pioneered by Hunter Harrison at CN and then CSX, transforms the industry. PSR emphasizes running longer trains on fixed schedules, reducing assets, and cutting workforce. CSX adopts it in 2017 under Harrison, followed by UP and NS."
+  },
+  {
+    "id": "shock-east-palestine",
+    "year": 2023,
+    "type": "shock",
+    "title": "East Palestine, Ohio derailment",
+    "description": "A Norfolk Southern freight train derails in East Palestine, Ohio, releasing hazardous chemicals and triggering a massive controlled burn. The disaster intensifies scrutiny of railroad safety, staffing cuts under PSR, and regulatory oversight of the concentrated rail industry."
+  },
+  {
+    "id": "merger-cp-kcs-2023",
+    "year": 2023,
+    "type": "merger",
+    "title": "Canadian Pacific + Kansas City Southern form CPKC",
+    "description": "Canadian Pacific acquires Kansas City Southern for $31B and rebrands as CPKC (Canadian Pacific Kansas City). The first Class I merger approved since the 2001 STB moratorium, creating the only single-line railroad linking Canada, the U.S., and Mexico."
+  }
+]

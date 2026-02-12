@@ -23,8 +23,8 @@
     },
     {
       "id": "tech",
-      "name": "Tech / Social Media",
-      "description": "U.S. social media time-spent share, 2004-2024. Sources: eMarketer, Comscore, company reports.",
+      "name": "Social Media",
+      "description": "U.S. social media attention share (% of time spent), 2004-2024. Note: users often use multiple platforms, so this reflects share of attention rather than exclusive market share. Sources: eMarketer, Comscore, company reports.",
       "time_range": [2004, 2024],
       "entity_count": 12
     },
@@ -41,6 +41,55 @@
       "description": "U.S. grocery sales market share, 1995-2024. Sources: USDA ERS, FMI, company annual reports.",
       "time_range": [1995, 2024],
       "entity_count": 14
+    },
+    {
+      "id": "media",
+      "name": "Film Studios",
+      "description": "U.S./Canada box office revenue share, 1995-2024. Sources: Box Office Mojo, The Numbers, MPAA/MPA Theatrical Market Statistics.",
+      "time_range": [1995, 2024],
+      "entity_count": 12
+    },
+    {
+      "id": "meatpacking",
+      "name": "Meatpacking",
+      "description": "U.S. meat processing market share by revenue, 1990-2024. Sources: USDA Packers and Stockyards, USDA ERS, company annual reports, industry estimates.",
+      "time_range": [1990, 2024],
+      "entity_count": 13
+    },
+    {
+      "id": "defense",
+      "name": "Defense/Aerospace",
+      "description": "U.S. defense contract revenue share, 1990-2024. The legendary \"Last Supper\" consolidation: dozens of Cold War contractors collapsed into five primes. Sources: DoD FPDS, SIPRI, company annual reports.",
+      "time_range": [1990, 2024],
+      "entity_count": 21
+    },
+    {
+      "id": "health_insurance",
+      "name": "Health Insurance",
+      "description": "U.S. health insurance enrollment market share, 2000-2024. Sources: CMS, NAIC, Kaiser Family Foundation, company annual reports.",
+      "time_range": [2000, 2024],
+      "entity_count": 15
+    },
+    {
+      "id": "beer",
+      "name": "Beer/Brewing",
+      "description": "U.S. beer sales market share by volume, 1990-2024. Sources: Beer Institute, NBWA, Brewers Association, company annual reports.",
+      "time_range": [1990, 2024],
+      "entity_count": 14
+    },
+    {
+      "id": "agchem",
+      "name": "Seed & Agrochemicals",
+      "description": "Global crop protection and seed market share by revenue, 1996-2024. From a dozen players to four mega-firms. Sources: Phillips McDougall, AgbioInvestor, company annual reports.",
+      "time_range": [1996, 2024],
+      "entity_count": 15
+    },
+    {
+      "id": "railroads",
+      "name": "Railroads",
+      "description": "U.S. Class I freight railroad revenue share, 1990-2024. Sources: STB, AAR, company annual reports.",
+      "time_range": [1990, 2024],
+      "entity_count": 16
     }
   ]
 }

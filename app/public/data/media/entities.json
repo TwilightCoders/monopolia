@@ -1,0 +1,164 @@
+[
+  {
+    "id": "disney",
+    "name": "Walt Disney Studios",
+    "aliases": [
+      "Disney",
+      "BV",
+      "Buena Vista"
+    ],
+    "active_range": [
+      1995,
+      2024
+    ],
+    "color": "#3070d0"
+  },
+  {
+    "id": "warner",
+    "name": "Warner Bros.",
+    "aliases": [
+      "Warner Bros. Pictures",
+      "WB",
+      "Warner Bros. Discovery"
+    ],
+    "active_range": [
+      1995,
+      2024
+    ],
+    "color": "#e04040"
+  },
+  {
+    "id": "universal",
+    "name": "Universal Pictures",
+    "aliases": [
+      "Universal",
+      "NBCUniversal",
+      "Comcast"
+    ],
+    "active_range": [
+      1995,
+      2024
+    ],
+    "color": "#30c060"
+  },
+  {
+    "id": "fox",
+    "name": "20th Century Fox",
+    "aliases": [
+      "Fox",
+      "Twentieth Century Fox",
+      "21st Century Fox"
+    ],
+    "active_range": [
+      1995,
+      2019
+    ],
+    "color": "#e0c040"
+  },
+  {
+    "id": "paramount",
+    "name": "Paramount Pictures",
+    "aliases": [
+      "Paramount",
+      "Viacom",
+      "Paramount Global"
+    ],
+    "active_range": [
+      1995,
+      2024
+    ],
+    "color": "#c070e0"
+  },
+  {
+    "id": "sony",
+    "name": "Sony Pictures",
+    "aliases": [
+      "Sony",
+      "Columbia Pictures",
+      "TriStar",
+      "Sony/Columbia"
+    ],
+    "active_range": [
+      1995,
+      2024
+    ],
+    "color": "#f0a030"
+  },
+  {
+    "id": "lionsgate",
+    "name": "Lionsgate",
+    "aliases": [
+      "Lionsgate Films",
+      "Lions Gate Entertainment",
+      "LGF"
+    ],
+    "active_range": [
+      1997,
+      2024
+    ],
+    "color": "#e07070"
+  },
+  {
+    "id": "newline",
+    "name": "New Line Cinema",
+    "aliases": [
+      "New Line",
+      "NLC"
+    ],
+    "active_range": [
+      1995,
+      2008
+    ],
+    "color": "#70b0e0"
+  },
+  {
+    "id": "mgm",
+    "name": "MGM",
+    "aliases": [
+      "Metro-Goldwyn-Mayer",
+      "United Artists"
+    ],
+    "active_range": [
+      1995,
+      2022
+    ],
+    "color": "#e0e040"
+  },
+  {
+    "id": "dreamworks",
+    "name": "DreamWorks",
+    "aliases": [
+      "DreamWorks Pictures",
+      "DreamWorks SKG",
+      "DreamWorks Animation"
+    ],
+    "active_range": [
+      1997,
+      2016
+    ],
+    "color": "#80d0d0"
+  },
+  {
+    "id": "miramax",
+    "name": "Miramax",
+    "aliases": [
+      "Miramax Films",
+      "Dimension Films"
+    ],
+    "active_range": [
+      1995,
+      2010
+    ],
+    "color": "#d040a0"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [
+      1995,
+      2024
+    ],
+    "color": "#606080"
+  }
+]

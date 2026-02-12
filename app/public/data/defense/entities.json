@@ -1,0 +1,149 @@
+[
+  {
+    "id": "lockheed",
+    "name": "Lockheed Corporation",
+    "aliases": ["Lockheed Corp"],
+    "active_range": [1990, 1995],
+    "color": "#2060c0"
+  },
+  {
+    "id": "martin_marietta",
+    "name": "Martin Marietta",
+    "aliases": ["Martin Marietta Corp"],
+    "active_range": [1990, 1995],
+    "color": "#5090d0"
+  },
+  {
+    "id": "lockheed_martin",
+    "name": "Lockheed Martin",
+    "aliases": ["LMT", "Lockheed Martin Corp"],
+    "active_range": [1995, 2024],
+    "color": "#1050b0"
+  },
+  {
+    "id": "boeing",
+    "name": "Boeing",
+    "aliases": ["BA", "Boeing Co"],
+    "active_range": [1990, 2024],
+    "color": "#e04040"
+  },
+  {
+    "id": "mcdonnell_douglas",
+    "name": "McDonnell Douglas",
+    "aliases": ["MDC", "McDonnell Douglas Corp"],
+    "active_range": [1990, 1997],
+    "color": "#e08080"
+  },
+  {
+    "id": "northrop",
+    "name": "Northrop Corporation",
+    "aliases": ["Northrop Corp"],
+    "active_range": [1990, 1994],
+    "color": "#c0a020"
+  },
+  {
+    "id": "grumman",
+    "name": "Grumman Corporation",
+    "aliases": ["Grumman Corp"],
+    "active_range": [1990, 1994],
+    "color": "#e0c050"
+  },
+  {
+    "id": "northrop_grumman",
+    "name": "Northrop Grumman",
+    "aliases": ["NOC", "Northrop Grumman Corp"],
+    "active_range": [1994, 2024],
+    "color": "#b09010"
+  },
+  {
+    "id": "raytheon",
+    "name": "Raytheon",
+    "aliases": ["RTN", "Raytheon Co"],
+    "active_range": [1990, 2020],
+    "color": "#30a060"
+  },
+  {
+    "id": "rtx",
+    "name": "RTX Corporation",
+    "aliases": ["RTX", "Raytheon Technologies"],
+    "active_range": [2020, 2024],
+    "color": "#208050"
+  },
+  {
+    "id": "general_dynamics",
+    "name": "General Dynamics",
+    "aliases": ["GD", "General Dynamics Corp"],
+    "active_range": [1990, 2024],
+    "color": "#c050c0"
+  },
+  {
+    "id": "united_technologies",
+    "name": "United Technologies",
+    "aliases": ["UTX", "United Technologies Corp"],
+    "active_range": [1990, 2020],
+    "color": "#40b0b0"
+  },
+  {
+    "id": "hughes_aircraft",
+    "name": "Hughes Aircraft",
+    "aliases": ["Hughes Aircraft Co"],
+    "active_range": [1990, 1997],
+    "color": "#70c070"
+  },
+  {
+    "id": "loral",
+    "name": "Loral Corporation",
+    "aliases": ["Loral Corp"],
+    "active_range": [1990, 1996],
+    "color": "#a0d0f0"
+  },
+  {
+    "id": "ge_defense",
+    "name": "GE Aerospace/Defense",
+    "aliases": ["General Electric Defense"],
+    "active_range": [1990, 1997],
+    "color": "#f0a030"
+  },
+  {
+    "id": "bae_systems",
+    "name": "BAE Systems (U.S.)",
+    "aliases": ["BAE", "BAE Systems Inc"],
+    "active_range": [1999, 2024],
+    "color": "#d06030"
+  },
+  {
+    "id": "l3",
+    "name": "L3 Technologies",
+    "aliases": ["LLL", "L-3 Communications"],
+    "active_range": [1997, 2019],
+    "color": "#8060d0"
+  },
+  {
+    "id": "harris",
+    "name": "Harris Corporation",
+    "aliases": ["HRS", "Harris Corp"],
+    "active_range": [1990, 2019],
+    "color": "#b080e0"
+  },
+  {
+    "id": "l3harris",
+    "name": "L3Harris Technologies",
+    "aliases": ["LHX", "L3Harris"],
+    "active_range": [2019, 2024],
+    "color": "#7040c0"
+  },
+  {
+    "id": "trw",
+    "name": "TRW Inc.",
+    "aliases": ["TRW"],
+    "active_range": [1990, 2002],
+    "color": "#d0d040"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [1990, 2024],
+    "color": "#606080"
+  }
+]

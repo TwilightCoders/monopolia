@@ -1,0 +1,107 @@
+[
+  {
+    "id": "monsanto",
+    "name": "Monsanto",
+    "aliases": ["MON", "Monsanto Company"],
+    "active_range": [1996, 2018],
+    "color": "#e04040"
+  },
+  {
+    "id": "bayer",
+    "name": "Bayer CropScience",
+    "aliases": ["Bayer AG", "Bayer Crop Science"],
+    "active_range": [1996, 2024],
+    "color": "#3090f0"
+  },
+  {
+    "id": "dupont",
+    "name": "DuPont",
+    "aliases": ["DuPont Agricultural", "E.I. du Pont de Nemours"],
+    "active_range": [1996, 2017],
+    "color": "#f0a030"
+  },
+  {
+    "id": "dow",
+    "name": "Dow AgroSciences",
+    "aliases": ["Dow Chemical", "Dow AgroSciences LLC"],
+    "active_range": [1996, 2017],
+    "color": "#e07070"
+  },
+  {
+    "id": "corteva",
+    "name": "Corteva Agriscience",
+    "aliases": ["DowDuPont Agriculture Division"],
+    "active_range": [2018, 2024],
+    "color": "#30c060"
+  },
+  {
+    "id": "novartis_ag",
+    "name": "Novartis Agribusiness",
+    "aliases": ["Ciba-Geigy Agchem", "Novartis Crop Protection"],
+    "active_range": [1996, 1999],
+    "color": "#c070e0"
+  },
+  {
+    "id": "zeneca_ag",
+    "name": "Zeneca Agrochemicals",
+    "aliases": ["ICI Agrochemicals", "AstraZeneca Agchem"],
+    "active_range": [1996, 1999],
+    "color": "#e0c050"
+  },
+  {
+    "id": "syngenta",
+    "name": "Syngenta",
+    "aliases": ["Syngenta AG", "Syngenta Crop Protection"],
+    "active_range": [2000, 2017],
+    "color": "#50b0a0"
+  },
+  {
+    "id": "syngenta_group",
+    "name": "Syngenta Group",
+    "aliases": ["ChemChina Syngenta", "Sinochem Syngenta"],
+    "active_range": [2018, 2024],
+    "color": "#209080"
+  },
+  {
+    "id": "aventis_cs",
+    "name": "Aventis CropScience",
+    "aliases": ["AgrEvo", "Hoechst-Schering AgrEvo"],
+    "active_range": [1996, 2002],
+    "color": "#d040a0"
+  },
+  {
+    "id": "basf",
+    "name": "BASF Agricultural Solutions",
+    "aliases": ["BASF SE", "BASF Crop Protection"],
+    "active_range": [1996, 2024],
+    "color": "#5050e0"
+  },
+  {
+    "id": "pioneer",
+    "name": "Pioneer Hi-Bred",
+    "aliases": ["Pioneer Hi-Bred International"],
+    "active_range": [1996, 1999],
+    "color": "#e09050"
+  },
+  {
+    "id": "nufarm",
+    "name": "Nufarm",
+    "aliases": ["Nufarm Limited"],
+    "active_range": [1996, 2024],
+    "color": "#80d0d0"
+  },
+  {
+    "id": "fmc",
+    "name": "FMC Corporation",
+    "aliases": ["FMC Agricultural Solutions"],
+    "active_range": [1996, 2024],
+    "color": "#b0a030"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [1996, 2024],
+    "color": "#606080"
+  }
+]

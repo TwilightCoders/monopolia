@@ -1,0 +1,62 @@
+[
+  {
+    "event_id": "merger-inbev-ab-2008",
+    "year": 2008,
+    "acquirer_id": "ab_inbev",
+    "target_id": "anheuser_busch",
+    "acquirer_name": "InBev",
+    "target_name": "Anheuser-Busch",
+    "price": "$52B",
+    "notes": "Belgian-Brazilian InBev acquires iconic American brewer, creating the world's largest beer company."
+  },
+  {
+    "event_id": "merger-miller-coors-2008",
+    "year": 2008,
+    "acquirer_id": "millercoors",
+    "target_id": "miller",
+    "acquirer_name": "MillerCoors JV",
+    "target_name": "Miller Brewing",
+    "price": null,
+    "notes": "SABMiller and Molson Coors form MillerCoors joint venture to compete with AB InBev in the U.S. market."
+  },
+  {
+    "event_id": "merger-millercoors-coors-2008",
+    "year": 2008,
+    "acquirer_id": "millercoors",
+    "target_id": "coors",
+    "acquirer_name": "MillerCoors JV",
+    "target_name": "Coors Brewing",
+    "price": null,
+    "notes": "Coors Brewing folded into the MillerCoors joint venture alongside Miller Brewing."
+  },
+  {
+    "event_id": "merger-constellation-modelo-2013",
+    "year": 2013,
+    "acquirer_id": "constellation",
+    "target_id": null,
+    "acquirer_name": "Constellation Brands",
+    "target_name": "Grupo Modelo (U.S. rights)",
+    "price": "$5.3B",
+    "notes": "DOJ required AB InBev to divest Modelo's U.S. business as condition of the 2012 Grupo Modelo acquisition. Constellation Brands acquires full U.S. rights to Corona, Modelo, and Pacifico."
+  },
+  {
+    "event_id": "merger-abinbev-sabmiller-2016",
+    "year": 2016,
+    "acquirer_id": "ab_inbev",
+    "target_id": null,
+    "acquirer_name": "AB InBev",
+    "target_name": "SABMiller",
+    "price": "$107B",
+    "notes": "Largest beer deal in history. AB InBev acquires SABMiller globally. Antitrust conditions require divestiture of MillerCoors stake to Molson Coors."
+  },
+  {
+    "event_id": "merger-molson-millercoors-2016",
+    "year": 2016,
+    "acquirer_id": "molson_coors",
+    "target_id": "millercoors",
+    "acquirer_name": "Molson Coors",
+    "target_name": "MillerCoors",
+    "price": "$12B",
+    "notes": "Molson Coors acquires full ownership of MillerCoors from AB InBev as part of the SABMiller deal antitrust requirements."
+  }
+]

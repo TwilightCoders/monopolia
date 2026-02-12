@@ -1,0 +1,82 @@
+[
+  {
+    "event_id": "merger-northrop-grumman-1994",
+    "year": 1994,
+    "acquirer_id": "northrop",
+    "target_id": "grumman",
+    "acquirer_name": "Northrop Corporation",
+    "target_name": "Grumman Corporation",
+    "price": "$2.1B",
+    "notes": "Northrop acquires Grumman to form Northrop Grumman. Combined strengths in stealth and naval aviation."
+  },
+  {
+    "event_id": "merger-lockheed-martin-1995",
+    "year": 1995,
+    "acquirer_id": "lockheed",
+    "target_id": "martin_marietta",
+    "acquirer_name": "Lockheed Corporation",
+    "target_name": "Martin Marietta",
+    "price": "$10B",
+    "notes": "Merger of equals creates Lockheed Martin, the world's largest defense contractor. Combined F-16, F-22, and missile programs."
+  },
+  {
+    "event_id": "merger-lmt-loral-1996",
+    "year": 1996,
+    "acquirer_id": "lockheed_martin",
+    "target_id": "loral",
+    "acquirer_name": "Lockheed Martin",
+    "target_name": "Loral Corporation",
+    "price": "$9.1B",
+    "notes": "Lockheed Martin acquires Loral's defense electronics and systems integration businesses."
+  },
+  {
+    "event_id": "merger-boeing-mdc-1997",
+    "year": 1997,
+    "acquirer_id": "boeing",
+    "target_id": "mcdonnell_douglas",
+    "acquirer_name": "Boeing",
+    "target_name": "McDonnell Douglas",
+    "price": "$13B",
+    "notes": "Boeing absorbs McDonnell Douglas, gaining the F/A-18, AH-64 Apache, and C-17 programs. Creates dominant military aircraft maker."
+  },
+  {
+    "event_id": "merger-raytheon-hughes-1997",
+    "year": 1997,
+    "acquirer_id": "raytheon",
+    "target_id": "hughes_aircraft",
+    "acquirer_name": "Raytheon",
+    "target_name": "Hughes Aircraft",
+    "price": "$9.5B",
+    "notes": "Raytheon acquires Hughes Aircraft defense operations from General Motors. Creates dominant missile and radar company."
+  },
+  {
+    "event_id": "merger-ng-trw-2002",
+    "year": 2002,
+    "acquirer_id": "northrop_grumman",
+    "target_id": "trw",
+    "acquirer_name": "Northrop Grumman",
+    "target_name": "TRW Inc.",
+    "price": "$7.8B",
+    "notes": "Northrop Grumman acquires TRW, gaining space and defense electronics capabilities including satellite systems."
+  },
+  {
+    "event_id": "merger-l3-harris-2019",
+    "year": 2019,
+    "acquirer_id": "l3",
+    "target_id": "harris",
+    "acquirer_name": "L3 Technologies",
+    "target_name": "Harris Corporation",
+    "price": "$15.6B",
+    "notes": "Merger of equals creates L3Harris Technologies, the sixth-largest U.S. defense contractor focused on C4ISR and communications."
+  },
+  {
+    "event_id": "merger-utx-raytheon-2020",
+    "year": 2020,
+    "acquirer_id": "raytheon",
+    "target_id": "united_technologies",
+    "acquirer_name": "Raytheon",
+    "target_name": "United Technologies (defense units)",
+    "price": "$135B (combined entity)",
+    "notes": "United Technologies spins off Otis and Carrier, then merges defense/aerospace units with Raytheon to form RTX Corporation (Raytheon Technologies)."
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "tech-gmo-commercialization-1996",
+    "year": 1996,
+    "type": "technology",
+    "title": "GMO commercialization begins",
+    "description": "Monsanto introduces Roundup Ready soybeans and Bt corn. Commercial planting of genetically modified crops begins in the US, launching a new era of seed-chemical bundling."
+  },
+  {
+    "id": "merger-dupont-pioneer-1999",
+    "year": 1999,
+    "type": "merger",
+    "title": "DuPont acquires Pioneer Hi-Bred",
+    "description": "DuPont acquires Pioneer Hi-Bred International for $7.7B, gaining the world's largest seed company and transforming into a seed-and-chemicals giant."
+  },
+  {
+    "id": "merger-syngenta-formation-2000",
+    "year": 2000,
+    "type": "merger",
+    "title": "Syngenta formed from Novartis + Zeneca",
+    "description": "Novartis and AstraZeneca spin off their agrochemical and seed divisions to create Syngenta, the world's largest crop protection company at the time."
+  },
+  {
+    "id": "regulation-eu-gmo-moratorium-1999",
+    "year": 1999,
+    "type": "regulation",
+    "title": "EU GMO moratorium begins",
+    "description": "The European Union imposes a de facto moratorium on new GMO approvals, splitting the global market. European farmers largely blocked from planting GM crops."
+  },
+  {
+    "id": "merger-bayer-aventis-2002",
+    "year": 2002,
+    "type": "merger",
+    "title": "Bayer acquires Aventis CropScience",
+    "description": "Bayer acquires Aventis CropScience for $6.6B, roughly doubling its agricultural division and entering the crop protection top tier."
+  },
+  {
+    "id": "tech-roundup-ready-dominance-2005",
+    "year": 2005,
+    "type": "technology",
+    "title": "Roundup Ready dominance era",
+    "description": "Over 85% of US soybeans and 60% of corn are now Roundup Ready. Monsanto's seed-trait licensing model captures value across the entire supply chain."
+  },
+  {
+    "id": "regulation-eu-gmo-framework-2003",
+    "year": 2003,
+    "type": "regulation",
+    "title": "EU GMO regulatory framework tightens",
+    "description": "EU adopts strict traceability and labeling regulations for GMOs (EC 1829/2003 and 1830/2003), effectively maintaining barriers to GM crop adoption in Europe."
+  },
+  {
+    "id": "market-glyphosate-patent-cliff-2000",
+    "year": 2000,
+    "type": "regulation",
+    "title": "Glyphosate patent expires",
+    "description": "Monsanto's patent on glyphosate (Roundup) expires, opening the door to generic competition. Monsanto pivots strategy toward patented seed traits and trait-chemical bundles."
+  },
+  {
+    "id": "market-seed-trait-stacking-2008",
+    "year": 2008,
+    "type": "technology",
+    "title": "Trait stacking accelerates",
+    "description": "SmartStax corn with 8 stacked GM traits launched by Monsanto and Dow. Bundled seed-trait-chemical packages further concentrate market power among the Big Six."
+  },
+  {
+    "id": "market-big-six-dominance-2013",
+    "year": 2013,
+    "type": "market",
+    "title": "Big Six control 75% of market",
+    "description": "Monsanto, Syngenta, DuPont, Dow, Bayer, and BASF collectively control approximately 75% of the global crop protection market and 63% of the commercial seed market."
+  },
+  {
+    "id": "tech-crispr-revolution-2014",
+    "year": 2014,
+    "type": "technology",
+    "title": "CRISPR gene editing revolution",
+    "description": "CRISPR-Cas9 gene editing technology rapidly adopted for crop improvement. Major agchem firms invest heavily, seeing it as the next generation beyond traditional GMOs."
+  },
+  {
+    "id": "merger-chemchina-syngenta-2017",
+    "year": 2017,
+    "type": "merger",
+    "title": "ChemChina acquires Syngenta",
+    "description": "China National Chemical Corporation completes the $43B acquisition of Syngenta, the largest-ever Chinese overseas acquisition, bringing a major Western ag firm under Chinese state ownership."
+  },
+  {
+    "id": "merger-dow-dupont-2017",
+    "year": 2017,
+    "type": "merger",
+    "title": "Dow and DuPont merge",
+    "description": "Dow Chemical and DuPont complete their $130B merger of equals, forming DowDuPont. The agriculture division will become Corteva Agriscience after a planned three-way split."
+  },
+  {
+    "id": "merger-bayer-monsanto-2018",
+    "year": 2018,
+    "type": "merger",
+    "title": "Bayer acquires Monsanto",
+    "description": "Bayer completes the $63B acquisition of Monsanto, creating the world's largest seed and agrochemical company. The Monsanto name is retired. Regulators require $9B in asset divestitures to BASF."
+  },
+  {
+    "id": "merger-basf-bayer-divest-2018",
+    "year": 2018,
+    "type": "merger",
+    "title": "BASF acquires Bayer divested assets",
+    "description": "As a condition of EU/US antitrust approval for the Bayer-Monsanto deal, BASF acquires $9B in divested Bayer seed and herbicide businesses including Liberty herbicide and LibertyLink traits."
+  },
+  {
+    "id": "shock-glyphosate-lawsuits-2018",
+    "year": 2018,
+    "type": "shock",
+    "title": "Glyphosate cancer lawsuits begin",
+    "description": "Dewayne Johnson wins $289M verdict against Monsanto, claiming Roundup caused his cancer. Bayer ultimately faces 100,000+ lawsuits and agrees to ~$11B in settlements, wiping out much of the acquisition's value."
+  },
+  {
+    "id": "merger-corteva-spinoff-2019",
+    "year": 2019,
+    "type": "merger",
+    "title": "Corteva spins off from DowDuPont",
+    "description": "Corteva Agriscience officially spins off from DowDuPont as an independent publicly traded company, completing the three-way breakup. The Big Six become the Big Four."
+  },
+  {
+    "id": "market-big-four-2020",
+    "year": 2020,
+    "type": "market",
+    "title": "Big Four dominate global agriculture",
+    "description": "Bayer, Corteva, Syngenta Group, and BASF now control over 60% of the global commercial seed market and over 70% of crop protection chemicals. The consolidation from 12+ players to 4 is essentially complete."
+  },
+  {
+    "id": "regulation-eu-farm-to-fork-2020",
+    "year": 2020,
+    "type": "regulation",
+    "title": "EU Farm to Fork Strategy",
+    "description": "The EU announces its Farm to Fork Strategy targeting 50% reduction in pesticide use by 2030, creating regulatory pressure that could reshape the agrochemical market."
+  },
+  {
+    "id": "market-syngenta-group-consolidation-2021",
+    "year": 2021,
+    "type": "market",
+    "title": "Syngenta Group consolidation",
+    "description": "Sinochem and ChemChina merge under Sinochem Holdings, consolidating Syngenta, ADAMA, and Chinese seed operations into Syngenta Group, the world's largest crop protection firm by sales."
+  },
+  {
+    "id": "tech-biological-shift-2023",
+    "year": 2023,
+    "type": "technology",
+    "title": "Biologicals and precision ag surge",
+    "description": "Biological crop protection products and precision agriculture platforms grow rapidly, with all Big Four investing heavily. The shift toward biologicals could eventually disrupt chemical-dependent business models."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "event_id": "merger-disney-pixar-2006",
+    "year": 2006,
+    "acquirer_id": "disney",
+    "target_id": null,
+    "acquirer_name": "Walt Disney Studios",
+    "target_name": "Pixar Animation Studios",
+    "price": "$7.4B",
+    "notes": "Disney acquires Pixar, reuniting Steve Jobs with Disney. Pixar leadership takes over Disney Animation."
+  },
+  {
+    "event_id": "merger-warner-newline-2008",
+    "year": 2008,
+    "acquirer_id": "warner",
+    "target_id": "newline",
+    "acquirer_name": "Warner Bros.",
+    "target_name": "New Line Cinema",
+    "price": null,
+    "notes": "Warner Bros. absorbs New Line Cinema as a subsidiary label. New Line had been semi-independent since 1994 under Time Warner."
+  },
+  {
+    "event_id": "merger-disney-marvel-2009",
+    "year": 2009,
+    "acquirer_id": "disney",
+    "target_id": null,
+    "acquirer_name": "Walt Disney Studios",
+    "target_name": "Marvel Entertainment",
+    "price": "$4B",
+    "notes": "Disney acquires Marvel Entertainment, gaining rights to Iron Man, Avengers, and the MCU franchise."
+  },
+  {
+    "event_id": "merger-disney-miramax-2010",
+    "year": 2010,
+    "acquirer_id": null,
+    "target_id": "miramax",
+    "acquirer_name": "Filmyard Holdings",
+    "target_name": "Miramax",
+    "price": "$660M",
+    "notes": "Disney sells Miramax to investment group Filmyard Holdings. Miramax had been a Disney subsidiary since 1993."
+  },
+  {
+    "event_id": "merger-comcast-nbcu-2011",
+    "year": 2011,
+    "acquirer_id": "universal",
+    "target_id": null,
+    "acquirer_name": "Comcast",
+    "target_name": "NBCUniversal",
+    "price": "$30B",
+    "notes": "Comcast acquires majority stake in NBCUniversal from GE, gaining control of Universal Pictures."
+  },
+  {
+    "event_id": "merger-disney-lucasfilm-2012",
+    "year": 2012,
+    "acquirer_id": "disney",
+    "target_id": null,
+    "acquirer_name": "Walt Disney Studios",
+    "target_name": "Lucasfilm",
+    "price": "$4.05B",
+    "notes": "Disney acquires Lucasfilm from George Lucas, gaining Star Wars and Indiana Jones franchises."
+  },
+  {
+    "event_id": "merger-dreamworks-universal-2016",
+    "year": 2016,
+    "acquirer_id": "universal",
+    "target_id": "dreamworks",
+    "acquirer_name": "NBCUniversal",
+    "target_name": "DreamWorks Animation",
+    "price": "$3.8B",
+    "notes": "Comcast/NBCUniversal acquires DreamWorks Animation. DreamWorks live-action had previously been distributed via various studios."
+  },
+  {
+    "event_id": "merger-att-timewarner-2018",
+    "year": 2018,
+    "acquirer_id": "warner",
+    "target_id": null,
+    "acquirer_name": "AT&T",
+    "target_name": "Time Warner",
+    "price": "$85.4B",
+    "notes": "AT&T acquires Time Warner (parent of Warner Bros.) after DOJ antitrust challenge fails in court."
+  },
+  {
+    "event_id": "merger-disney-fox-2019",
+    "year": 2019,
+    "acquirer_id": "disney",
+    "target_id": "fox",
+    "acquirer_name": "Walt Disney Studios",
+    "target_name": "21st Century Fox",
+    "price": "$71.3B",
+    "notes": "Disney acquires 21st Century Fox's entertainment assets including film studio, FX, and National Geographic."
+  },
+  {
+    "event_id": "merger-amazon-mgm-2022",
+    "year": 2022,
+    "acquirer_id": null,
+    "target_id": "mgm",
+    "acquirer_name": "Amazon",
+    "target_name": "MGM",
+    "price": "$8.5B",
+    "notes": "Amazon acquires MGM, gaining a 4,000-title film library and franchises including James Bond and Rocky."
+  },
+  {
+    "event_id": "merger-warner-discovery-2022",
+    "year": 2022,
+    "acquirer_id": "warner",
+    "target_id": null,
+    "acquirer_name": "Warner Bros.",
+    "target_name": "Discovery Inc.",
+    "price": null,
+    "notes": "AT&T spins off WarnerMedia and merges it with Discovery to form Warner Bros. Discovery."
+  }
+]

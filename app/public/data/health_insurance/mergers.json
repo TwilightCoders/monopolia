@@ -1,0 +1,52 @@
+[
+  {
+    "event_id": "merger-anthem-wellpoint-2004",
+    "year": 2004,
+    "acquirer_id": "anthem",
+    "target_id": "wellpoint",
+    "acquirer_name": "Anthem Inc.",
+    "target_name": "WellPoint Health Networks",
+    "price": "$16.4B",
+    "notes": "Anthem Inc. merged with WellPoint Health Networks. Combined company initially took the WellPoint name, later rebranded to Anthem (2014), then Elevance Health (2022)."
+  },
+  {
+    "event_id": "merger-unitedhealth-pacificare-2005",
+    "year": 2005,
+    "acquirer_id": "unitedhealth",
+    "target_id": "pacificare",
+    "acquirer_name": "UnitedHealth Group",
+    "target_name": "PacifiCare Health Systems",
+    "price": "$9.2B",
+    "notes": "Added 3.2 million members, expanding UnitedHealth's presence in the western U.S. and Medicare Advantage markets."
+  },
+  {
+    "event_id": "merger-centene-healthnet-2016",
+    "year": 2016,
+    "acquirer_id": "centene",
+    "target_id": "health_net",
+    "acquirer_name": "Centene Corporation",
+    "target_name": "Health Net",
+    "price": "$6.3B",
+    "notes": "Expanded Centene's managed care footprint into California and the western U.S., adding Medicaid and Medicare membership."
+  },
+  {
+    "event_id": "merger-cvs-aetna-2018",
+    "year": 2018,
+    "acquirer_id": "cvs_aetna",
+    "target_id": "aetna",
+    "acquirer_name": "CVS Health",
+    "target_name": "Aetna",
+    "price": "$69B",
+    "notes": "Landmark vertical integration combining the nation's largest pharmacy chain with the third-largest health insurer. Created integrated health services company."
+  },
+  {
+    "event_id": "merger-centene-wellcare-2020",
+    "year": 2020,
+    "acquirer_id": "centene",
+    "target_id": "wellcare",
+    "acquirer_name": "Centene Corporation",
+    "target_name": "WellCare Health Plans",
+    "price": "$17.3B",
+    "notes": "Created the largest Medicaid managed care company in the U.S. with over 22 million members. Significantly expanded Medicare Advantage book."
+  }
+]

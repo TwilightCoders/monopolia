@@ -1,0 +1,72 @@
+[
+  {
+    "event_id": "merger-dupont-pioneer-1999",
+    "year": 1999,
+    "acquirer_id": "dupont",
+    "target_id": "pioneer",
+    "acquirer_name": "DuPont",
+    "target_name": "Pioneer Hi-Bred",
+    "price": "$7.7B",
+    "notes": "DuPont acquired the world's largest seed company, making it a dominant force in seeds alongside its existing crop protection business."
+  },
+  {
+    "event_id": "merger-syngenta-formation-2000",
+    "year": 2000,
+    "acquirer_id": "syngenta",
+    "target_id": "novartis_ag",
+    "acquirer_name": "Syngenta",
+    "target_name": "Novartis Agribusiness + Zeneca Agrochemicals",
+    "price": null,
+    "notes": "Novartis and AstraZeneca spun off their agrochemical and seed divisions to form Syngenta, instantly creating the world's largest crop protection company."
+  },
+  {
+    "event_id": "merger-bayer-aventis-2002",
+    "year": 2002,
+    "acquirer_id": "bayer",
+    "target_id": "aventis_cs",
+    "acquirer_name": "Bayer",
+    "target_name": "Aventis CropScience",
+    "price": "$6.6B",
+    "notes": "Bayer acquired Aventis CropScience (formerly AgrEvo) to become a major player in crop protection, roughly doubling its agricultural division."
+  },
+  {
+    "event_id": "merger-chemchina-syngenta-2017",
+    "year": 2017,
+    "acquirer_id": "syngenta_group",
+    "target_id": "syngenta",
+    "acquirer_name": "ChemChina",
+    "target_name": "Syngenta",
+    "price": "$43B",
+    "notes": "China National Chemical Corporation (ChemChina) completed the largest-ever Chinese overseas acquisition. Syngenta later became part of Syngenta Group under Sinochem."
+  },
+  {
+    "event_id": "merger-dow-dupont-2017",
+    "year": 2017,
+    "acquirer_id": "corteva",
+    "target_id": "dupont",
+    "acquirer_name": "DowDuPont",
+    "target_name": "Dow Chemical + DuPont",
+    "price": "$130B (combined)",
+    "notes": "Dow Chemical and DuPont merged into DowDuPont, then planned to split into three companies. The agriculture division became Corteva Agriscience in 2019."
+  },
+  {
+    "event_id": "merger-bayer-monsanto-2018",
+    "year": 2018,
+    "acquirer_id": "bayer",
+    "target_id": "monsanto",
+    "acquirer_name": "Bayer",
+    "target_name": "Monsanto",
+    "price": "$63B",
+    "notes": "The largest all-cash acquisition in history at the time. Bayer retired the Monsanto name but inherited massive glyphosate litigation liability. Regulators required Bayer to divest $9B in assets to BASF."
+  },
+  {
+    "event_id": "merger-basf-bayer-divest-2018",
+    "year": 2018,
+    "acquirer_id": "basf",
+    "target_id": "bayer",
+    "acquirer_name": "BASF",
+    "target_name": "Bayer (divested assets)",
+    "price": "$9B",
+    "notes": "As a regulatory condition of the Bayer-Monsanto merger, BASF acquired Bayer's seed and herbicide businesses including Liberty herbicide, LibertyLink trait, and select seed assets."
+  }
+]

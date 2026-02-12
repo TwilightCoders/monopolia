@@ -1,0 +1,100 @@
+[
+  {
+    "id": "anheuser_busch",
+    "name": "Anheuser-Busch",
+    "aliases": ["AB", "Bud", "Budweiser"],
+    "active_range": [1990, 2008],
+    "color": "#e04040"
+  },
+  {
+    "id": "ab_inbev",
+    "name": "AB InBev",
+    "aliases": ["Anheuser-Busch InBev", "ABI"],
+    "active_range": [2009, 2024],
+    "color": "#c02020"
+  },
+  {
+    "id": "miller",
+    "name": "Miller Brewing",
+    "aliases": ["Miller", "SABMiller US"],
+    "active_range": [1990, 2008],
+    "color": "#3090f0"
+  },
+  {
+    "id": "coors",
+    "name": "Coors Brewing",
+    "aliases": ["Coors", "Adolph Coors"],
+    "active_range": [1990, 2008],
+    "color": "#f0a030"
+  },
+  {
+    "id": "millercoors",
+    "name": "MillerCoors",
+    "aliases": ["Miller Coors JV"],
+    "active_range": [2009, 2016],
+    "color": "#2878d0"
+  },
+  {
+    "id": "molson_coors",
+    "name": "Molson Coors",
+    "aliases": ["Molson Coors Beverage Co.", "TAP"],
+    "active_range": [2017, 2024],
+    "color": "#1860b0"
+  },
+  {
+    "id": "pabst",
+    "name": "Pabst Brewing",
+    "aliases": ["PBR", "Pabst Blue Ribbon"],
+    "active_range": [1990, 2024],
+    "color": "#c070e0"
+  },
+  {
+    "id": "boston_beer",
+    "name": "Boston Beer Company",
+    "aliases": ["Sam Adams", "Samuel Adams"],
+    "active_range": [1990, 2024],
+    "color": "#30c060"
+  },
+  {
+    "id": "yuengling",
+    "name": "D.G. Yuengling & Son",
+    "aliases": ["Yuengling"],
+    "active_range": [1990, 2024],
+    "color": "#e09050"
+  },
+  {
+    "id": "constellation",
+    "name": "Constellation Brands",
+    "aliases": ["Corona US", "Modelo US"],
+    "active_range": [2013, 2024],
+    "color": "#e0c050"
+  },
+  {
+    "id": "sierra_nevada",
+    "name": "Sierra Nevada Brewing",
+    "aliases": ["Sierra Nevada"],
+    "active_range": [1990, 2024],
+    "color": "#40b080"
+  },
+  {
+    "id": "craft_brewers",
+    "name": "Craft Brewers (Aggregate)",
+    "aliases": ["Independent Craft", "Microbreweries"],
+    "active_range": [1990, 2024],
+    "color": "#20a0a0"
+  },
+  {
+    "id": "imports",
+    "name": "Other Imports",
+    "aliases": ["Heineken", "Guinness", "Import Brands"],
+    "active_range": [1990, 2024],
+    "color": "#5050e0"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [1990, 2024],
+    "color": "#606080"
+  }
+]

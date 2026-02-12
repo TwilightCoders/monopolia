@@ -1,0 +1,93 @@
+[
+  {
+    "id": "merger-anthem-wellpoint-2004",
+    "year": 2004,
+    "type": "merger",
+    "title": "Anthem merges with WellPoint",
+    "description": "Anthem Inc. and WellPoint Health Networks merge in a $16.4B deal, creating the largest Blue Cross Blue Shield licensee in the country."
+  },
+  {
+    "id": "merger-unitedhealth-pacificare-2005",
+    "year": 2005,
+    "type": "merger",
+    "title": "UnitedHealth acquires PacifiCare",
+    "description": "UnitedHealth Group acquires PacifiCare Health Systems for $9.2B, adding 3.2 million members and expanding its Medicare Advantage presence."
+  },
+  {
+    "id": "merger-unitedhealth-sierra-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "UnitedHealth acquires Sierra Health",
+    "description": "UnitedHealth Group acquires Sierra Health Services for $2.6B, gaining dominant position in Nevada's health insurance market."
+  },
+  {
+    "id": "regulation-aca-signed-2010",
+    "year": 2010,
+    "type": "regulation",
+    "title": "Affordable Care Act signed into law",
+    "description": "President Obama signs the ACA, the most sweeping health care reform since Medicare. Mandates coverage, bans pre-existing condition exclusions, and creates state insurance exchanges."
+  },
+  {
+    "id": "regulation-aca-exchanges-2014",
+    "year": 2014,
+    "type": "regulation",
+    "title": "ACA exchanges and Medicaid expansion launch",
+    "description": "Healthcare.gov marketplaces open. 31 states expand Medicaid, creating massive new enrollment in managed care plans. Centene, Molina, and WellCare see rapid growth."
+  },
+  {
+    "id": "merger-centene-healthnet-2016",
+    "year": 2016,
+    "type": "merger",
+    "title": "Centene acquires Health Net",
+    "description": "Centene Corporation acquires Health Net for $6.3B, expanding its Medicaid managed care footprint into California and the western U.S."
+  },
+  {
+    "id": "regulation-blocked-mergers-2017",
+    "year": 2017,
+    "type": "regulation",
+    "title": "DOJ blocks two mega-mergers",
+    "description": "Federal courts block both the Anthem-Cigna ($54B) and Aetna-Humana ($37B) mergers on antitrust grounds, preserving the 'Big 5' competitive structure."
+  },
+  {
+    "id": "merger-cvs-aetna-2018",
+    "year": 2018,
+    "type": "merger",
+    "title": "CVS Health acquires Aetna",
+    "description": "CVS Health completes its $69B acquisition of Aetna, creating a vertically integrated health services giant combining pharmacy, insurance, and retail clinics."
+  },
+  {
+    "id": "merger-cigna-express-scripts-2018",
+    "year": 2018,
+    "type": "merger",
+    "title": "Cigna merges with Express Scripts",
+    "description": "Cigna completes its $67B merger with Express Scripts, the largest pharmacy benefit manager, following the vertical integration trend in health care."
+  },
+  {
+    "id": "shock-covid-2020",
+    "year": 2020,
+    "type": "shock",
+    "title": "COVID-19 pandemic",
+    "description": "Pandemic causes deferred medical care. Health insurers see record profits as claims drop while premiums continue. Medicaid enrollment surges by 20+ million."
+  },
+  {
+    "id": "merger-centene-wellcare-2020",
+    "year": 2020,
+    "type": "merger",
+    "title": "Centene acquires WellCare",
+    "description": "Centene completes its $17.3B acquisition of WellCare, becoming the largest Medicaid managed care insurer in the U.S. with over 22 million members."
+  },
+  {
+    "id": "regulation-unitedhealth-change-2022",
+    "year": 2022,
+    "type": "regulation",
+    "title": "UnitedHealth acquires Change Healthcare",
+    "description": "UnitedHealth completes controversial $7.8B acquisition of Change Healthcare despite DOJ antitrust challenge, expanding its dominance in health care data and claims processing."
+  },
+  {
+    "id": "regulation-medicaid-unwinding-2023",
+    "year": 2023,
+    "type": "regulation",
+    "title": "Medicaid continuous enrollment ends",
+    "description": "Post-COVID Medicaid continuous enrollment requirement expires. States begin redeterminations, disenrolling millions and impacting Centene, Molina, and other Medicaid-focused insurers."
+  }
+]

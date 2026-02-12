@@ -1,0 +1,195 @@
+[
+  {
+    "id": "unitedhealth",
+    "name": "UnitedHealth Group",
+    "aliases": [
+      "UNH",
+      "United Healthcare",
+      "UnitedHealthcare"
+    ],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#e04040"
+  },
+  {
+    "id": "wellpoint",
+    "name": "WellPoint",
+    "aliases": [
+      "WellPoint Health Networks",
+      "WellPoint Inc."
+    ],
+    "active_range": [
+      2000,
+      2004
+    ],
+    "color": "#c070e0"
+  },
+  {
+    "id": "anthem",
+    "name": "Anthem / Elevance Health",
+    "aliases": [
+      "Anthem Inc.",
+      "Elevance Health",
+      "ELV",
+      "Blue Cross Blue Shield"
+    ],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#3090f0"
+  },
+  {
+    "id": "aetna",
+    "name": "Aetna",
+    "aliases": [
+      "AET",
+      "Aetna Inc."
+    ],
+    "active_range": [
+      2000,
+      2018
+    ],
+    "color": "#c050a0"
+  },
+  {
+    "id": "cigna",
+    "name": "Cigna",
+    "aliases": [
+      "CI",
+      "Cigna Group",
+      "The Cigna Group"
+    ],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#f0a030"
+  },
+  {
+    "id": "humana",
+    "name": "Humana",
+    "aliases": [
+      "HUM",
+      "Humana Inc."
+    ],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#30c060"
+  },
+  {
+    "id": "cvs_aetna",
+    "name": "CVS Health / Aetna",
+    "aliases": [
+      "CVS",
+      "CVS Health Corp."
+    ],
+    "active_range": [
+      2019,
+      2024
+    ],
+    "color": "#c050a0"
+  },
+  {
+    "id": "centene",
+    "name": "Centene",
+    "aliases": [
+      "CNC",
+      "Centene Corporation"
+    ],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#e09050"
+  },
+  {
+    "id": "health_net",
+    "name": "Health Net",
+    "aliases": [
+      "Health Net Inc."
+    ],
+    "active_range": [
+      2000,
+      2016
+    ],
+    "color": "#80d0d0"
+  },
+  {
+    "id": "wellcare",
+    "name": "WellCare",
+    "aliases": [
+      "WCG",
+      "WellCare Health Plans"
+    ],
+    "active_range": [
+      2002,
+      2020
+    ],
+    "color": "#70b0e0"
+  },
+  {
+    "id": "molina",
+    "name": "Molina Healthcare",
+    "aliases": [
+      "MOH",
+      "Molina Healthcare Inc."
+    ],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#5050e0"
+  },
+  {
+    "id": "kaiser",
+    "name": "Kaiser Permanente",
+    "aliases": [
+      "Kaiser Foundation Health Plans"
+    ],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#20a0a0"
+  },
+  {
+    "id": "hcsc",
+    "name": "HCSC",
+    "aliases": [
+      "Health Care Service Corporation",
+      "Blue Cross Blue Shield of Illinois"
+    ],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#e0c050"
+  },
+  {
+    "id": "pacificare",
+    "name": "PacifiCare Health Systems",
+    "aliases": [
+      "PacifiCare"
+    ],
+    "active_range": [
+      2000,
+      2005
+    ],
+    "color": "#d040a0"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#606080"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "event_id": "merger-bn-atsf-1995",
+    "year": 1995,
+    "acquirer_id": "bnsf",
+    "target_id": "burlington_northern",
+    "acquirer_name": "BNSF Railway",
+    "target_name": "Burlington Northern Railroad",
+    "price": null,
+    "notes": "Burlington Northern and Atchison, Topeka & Santa Fe merged to form Burlington Northern Santa Fe (BNSF). The combined railroad became the largest freight railroad in the U.S. by route miles."
+  },
+  {
+    "event_id": "merger-bn-atsf-sf-1995",
+    "year": 1995,
+    "acquirer_id": "bnsf",
+    "target_id": "santa_fe",
+    "acquirer_name": "BNSF Railway",
+    "target_name": "Atchison, Topeka & Santa Fe Railway",
+    "price": null,
+    "notes": "Santa Fe's premium intermodal franchise combined with Burlington Northern's coal and grain networks."
+  },
+  {
+    "event_id": "merger-up-cnw-1995",
+    "year": 1995,
+    "acquirer_id": "union_pacific",
+    "target_id": "chicago_north_western",
+    "acquirer_name": "Union Pacific Railroad",
+    "target_name": "Chicago & North Western Railway",
+    "price": "$1.1B",
+    "notes": "UP absorbed C&NW to gain direct access to Chicago. C&NW had been a UP connection partner for decades."
+  },
+  {
+    "event_id": "merger-up-sp-1996",
+    "year": 1996,
+    "acquirer_id": "union_pacific",
+    "target_id": "southern_pacific",
+    "acquirer_name": "Union Pacific Railroad",
+    "target_name": "Southern Pacific Transportation",
+    "price": "$3.9B",
+    "notes": "UP acquired SP and its subsidiary Denver & Rio Grande Western, creating the largest U.S. railroad. The integration caused massive service meltdowns in 1997-1998."
+  },
+  {
+    "event_id": "merger-up-drgw-1996",
+    "year": 1996,
+    "acquirer_id": "union_pacific",
+    "target_id": "denver_rio_grande",
+    "acquirer_name": "Union Pacific Railroad",
+    "target_name": "Denver & Rio Grande Western Railroad",
+    "price": null,
+    "notes": "D&RGW was a Southern Pacific subsidiary and was absorbed into UP as part of the SP merger."
+  },
+  {
+    "event_id": "merger-cn-ic-1998",
+    "year": 1998,
+    "acquirer_id": "canadian_national",
+    "target_id": "illinois_central",
+    "acquirer_name": "Canadian National Railway",
+    "target_name": "Illinois Central Railroad",
+    "price": "$2.4B",
+    "notes": "CN acquired IC to create the first railroad spanning Canada to the Gulf of Mexico. This gave CN a major north-south U.S. corridor through Chicago to New Orleans."
+  },
+  {
+    "event_id": "merger-csx-conrail-1999",
+    "year": 1999,
+    "acquirer_id": "csx",
+    "target_id": "conrail",
+    "acquirer_name": "CSX Transportation",
+    "target_name": "Consolidated Rail Corporation",
+    "price": "$10.3B (combined with NS)",
+    "notes": "CSX and Norfolk Southern jointly acquired Conrail and split its assets. CSX received roughly 42% of Conrail's routes, primarily lines south of the former New York Central main line."
+  },
+  {
+    "event_id": "merger-ns-conrail-1999",
+    "year": 1999,
+    "acquirer_id": "norfolk_southern",
+    "target_id": "conrail",
+    "acquirer_name": "Norfolk Southern Railway",
+    "target_name": "Consolidated Rail Corporation",
+    "price": "$10.3B (combined with CSX)",
+    "notes": "Norfolk Southern received roughly 58% of Conrail's routes, including the former Pennsylvania Railroad main line and most Northeast corridors."
+  },
+  {
+    "event_id": "merger-brk-bnsf-2010",
+    "year": 2010,
+    "acquirer_id": "bnsf",
+    "target_id": "bnsf",
+    "acquirer_name": "Berkshire Hathaway",
+    "target_name": "BNSF Railway",
+    "price": "$44B",
+    "notes": "Warren Buffett's Berkshire Hathaway acquired the remaining 77.4% of BNSF it did not already own. Financial acquisition only - BNSF continued operating independently as a wholly-owned subsidiary."
+  },
+  {
+    "event_id": "merger-cp-kcs-2023",
+    "year": 2023,
+    "acquirer_id": "cpkc",
+    "target_id": "kansas_city_southern",
+    "acquirer_name": "Canadian Pacific Kansas City",
+    "target_name": "Kansas City Southern Railway",
+    "price": "$31B",
+    "notes": "Canadian Pacific acquired Kansas City Southern and rebranded as CPKC. The first single-line railroad connecting Canada, the U.S., and Mexico. STB approved the merger in March 2023."
+  },
+  {
+    "event_id": "merger-cpkc-soo-2023",
+    "year": 2023,
+    "acquirer_id": "cpkc",
+    "target_id": "soo_line",
+    "acquirer_name": "Canadian Pacific Kansas City",
+    "target_name": "Soo Line Railroad",
+    "price": null,
+    "notes": "Soo Line (CP's U.S. subsidiary since 1990) was folded into the new CPKC structure alongside Kansas City Southern."
+  }
+]

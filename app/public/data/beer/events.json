@@ -1,0 +1,107 @@
+[
+  {
+    "id": "merger-inbev-ab-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "InBev acquires Anheuser-Busch",
+    "description": "Belgian-Brazilian InBev acquires Anheuser-Busch for $52B, creating AB InBev — the world's largest beer company. Ends 150+ years of American family ownership."
+  },
+  {
+    "id": "merger-miller-coors-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "Miller and Coors form MillerCoors JV",
+    "description": "SABMiller and Molson Coors combine their U.S. operations into the MillerCoors joint venture, creating a stronger #2 competitor to the newly formed AB InBev."
+  },
+  {
+    "id": "merger-millercoors-coors-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "Coors Brewing joins MillerCoors JV",
+    "description": "Coors Brewing Company folds into the MillerCoors joint venture alongside Miller Brewing, combining their U.S. beer operations under one entity."
+  },
+  {
+    "id": "merger-constellation-modelo-2013",
+    "year": 2013,
+    "type": "merger",
+    "title": "Constellation Brands gets Modelo U.S. rights",
+    "description": "As a condition of AB InBev's acquisition of Grupo Modelo, the DOJ requires divestiture of Modelo's entire U.S. beer business. Constellation Brands pays $5.3B for U.S. rights to Corona, Modelo Especial, and Pacifico."
+  },
+  {
+    "id": "merger-abinbev-sabmiller-2016",
+    "year": 2016,
+    "type": "merger",
+    "title": "AB InBev acquires SABMiller",
+    "description": "AB InBev completes the $107B acquisition of SABMiller, the largest beer deal in history. Antitrust regulators require divestiture of the MillerCoors stake to Molson Coors."
+  },
+  {
+    "id": "merger-molson-millercoors-2016",
+    "year": 2016,
+    "type": "merger",
+    "title": "Molson Coors acquires full MillerCoors",
+    "description": "Molson Coors pays $12B to acquire SABMiller's 58% stake in MillerCoors, gaining full ownership of Miller brands in the U.S. and becoming the country's second-largest brewer."
+  },
+  {
+    "id": "regulation-craft-brewers-definition-1990",
+    "year": 1990,
+    "type": "regulation",
+    "title": "Craft beer movement takes root",
+    "description": "By 1990, there are roughly 270 craft breweries in the U.S., up from fewer than 10 in 1980. The microbrewery revolution begins reshaping American beer culture."
+  },
+  {
+    "id": "regulation-sabmiller-forms-2002",
+    "year": 2002,
+    "type": "regulation",
+    "title": "SAB acquires Miller Brewing",
+    "description": "South African Breweries acquires Miller Brewing Company from Philip Morris for $5.6B, forming SABMiller and bringing Miller under international ownership."
+  },
+  {
+    "id": "shock-craft-shakeout-1997",
+    "year": 1997,
+    "type": "shock",
+    "title": "Craft beer shakeout",
+    "description": "After rapid 1990s expansion, the craft beer segment experiences its first contraction. Dozens of undercapitalized microbreweries close, but survivors emerge stronger."
+  },
+  {
+    "id": "regulation-doj-modelo-review-2012",
+    "year": 2012,
+    "type": "regulation",
+    "title": "DOJ blocks AB InBev-Modelo deal",
+    "description": "The Department of Justice files suit to block AB InBev's acquisition of Grupo Modelo, arguing it would substantially lessen competition in the U.S. beer market. The case is settled in 2013 with the Constellation Brands divestiture."
+  },
+  {
+    "id": "regulation-craft-3000-2014",
+    "year": 2014,
+    "type": "regulation",
+    "title": "U.S. surpasses 3,000 craft breweries",
+    "description": "The U.S. craft brewery count exceeds 3,000 for the first time since the pre-Prohibition era, fueled by loosened state regulations and consumer demand for variety."
+  },
+  {
+    "id": "shock-abinbev-craft-acquisitions-2015",
+    "year": 2015,
+    "type": "shock",
+    "title": "AB InBev's craft acquisition spree",
+    "description": "AB InBev accelerates its strategy of acquiring craft breweries including Elysian, Golden Road, and others. The Brewers Association updates its definition of 'independent' craft brewer in response."
+  },
+  {
+    "id": "shock-covid-2020",
+    "year": 2020,
+    "type": "shock",
+    "title": "COVID-19 devastates on-premise sales",
+    "description": "Bars and restaurants close nationwide. On-premise beer sales collapse, but off-premise retail surges. Craft breweries dependent on taproom sales are hit hardest. Hard seltzer and RTD cocktails accelerate."
+  },
+  {
+    "id": "shock-bud-light-2023",
+    "year": 2023,
+    "type": "shock",
+    "title": "Bud Light controversy and sales collapse",
+    "description": "A social media marketing partnership sparks a consumer boycott of Bud Light. AB InBev's flagship brand loses its #1 U.S. beer position to Modelo Especial (Constellation Brands) for the first time in decades."
+  },
+  {
+    "id": "regulation-craft-9000-2023",
+    "year": 2023,
+    "type": "regulation",
+    "title": "U.S. surpasses 9,700 craft breweries",
+    "description": "Despite COVID headwinds and market maturation, the U.S. craft brewery count reaches an all-time high. However, growth slows and closures rise as the segment matures."
+  }
+]
