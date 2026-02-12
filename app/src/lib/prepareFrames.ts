@@ -217,7 +217,13 @@ export function computeFrame(year: number, cd: ChartData): Frame {
       const progress = mergeElapsed / MERGE_DURATION;
       const eased = 1 - (1 - progress) * (1 - progress);
 
-      const targetVal = yearMap.get(merger.year);
+      let targetVal = yearMap.get(merger.year);
+      if (targetVal == null) {
+        for (let y = merger.year - 1; y >= merger.year - 3; y--) {
+          targetVal = yearMap.get(y);
+          if (targetVal != null) break;
+        }
+      }
       const acquirerMap = entityIndex.get(merger.acquirer_id);
       let acquirerVal: number | undefined;
       if (acquirerMap) {
@@ -258,14 +264,14 @@ export function computeFrame(year: number, cd: ChartData): Frame {
       pathD = lineGen(points) ?? "";
     }
 
-    // Opacity
+    // Opacity — dead/merged entities stay visible at reduced opacity
     let opacity = 1;
     if (inMergeTransition) {
       opacity = 1 - mergeElapsed / MERGE_DURATION * 0.5;
     } else if (merger && mergeElapsed >= MERGE_DURATION) {
       opacity = 0.5;
     } else if (year > end) {
-      opacity = Math.max(0, 1 - (year - end));
+      opacity = Math.max(0.15, 1 - (year - end));
     }
 
     // Acquirer stroke-width pulse
@@ -294,7 +300,7 @@ export function computeFrame(year: number, cd: ChartData): Frame {
     } else if (merger && mergeElapsed >= MERGE_DURATION) {
       labelOpacity = 0.35;
     } else if (year > end) {
-      labelOpacity = 0;
+      labelOpacity = Math.max(0.15, 1 - (year - end));
     }
 
     entityFrames.set(entity.id, {

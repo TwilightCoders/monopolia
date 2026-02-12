@@ -26,9 +26,10 @@ export function createXScale(
 
 export function createYScale(
   height: number,
+  maxY = 30,
 ): d3.ScaleLinear<number, number> {
   return d3
     .scaleLinear()
-    .domain([0, 30]) // 0-30% share for readability; clamp if needed
+    .domain([0, maxY])
     .range([height - MARGINS.bottom, MARGINS.top]);
 }
