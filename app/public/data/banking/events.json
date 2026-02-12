@@ -1,0 +1,156 @@
+[
+  {
+    "id": "regulation-riegle-neal-1994",
+    "year": 1994,
+    "type": "regulation",
+    "title": "Riegle-Neal Act",
+    "description": "The Riegle-Neal Interstate Banking and Branching Efficiency Act removes barriers to interstate banking, enabling nationwide bank consolidation."
+  },
+  {
+    "id": "merger-chemical-chase-1996",
+    "year": 1996,
+    "type": "merger",
+    "title": "Chemical Bank merges with Chase Manhattan",
+    "description": "Chemical Banking Corporation merges with Chase Manhattan Corporation. The combined bank adopts the Chase Manhattan name, becoming the largest U.S. bank."
+  },
+  {
+    "id": "merger-nationsbank-bofa-1998",
+    "year": 1998,
+    "type": "merger",
+    "title": "NationsBank acquires Bank of America",
+    "description": "NationsBank acquires BankAmerica Corporation. The combined entity keeps the Bank of America name, becoming the first coast-to-coast U.S. bank."
+  },
+  {
+    "id": "merger-citicorp-travelers-1998",
+    "year": 1998,
+    "type": "merger",
+    "title": "Citicorp and Travelers merge into Citigroup",
+    "description": "Citicorp and Travelers Group merge to form Citigroup, creating the world's largest financial services company at the time."
+  },
+  {
+    "id": "merger-norwest-wellsfargo-1998",
+    "year": 1998,
+    "type": "merger",
+    "title": "Norwest acquires Wells Fargo",
+    "description": "Norwest Corporation acquires Wells Fargo & Company but keeps the better-known Wells Fargo name for the combined entity."
+  },
+  {
+    "id": "regulation-glass-steagall-repeal-1999",
+    "year": 1999,
+    "type": "regulation",
+    "title": "Glass-Steagall repeal",
+    "description": "The Gramm-Leach-Bliley Act repeals key provisions of Glass-Steagall, allowing commercial banks, investment banks, and insurance companies to consolidate."
+  },
+  {
+    "id": "merger-jpmorgan-chase-2000",
+    "year": 2000,
+    "type": "merger",
+    "title": "J.P. Morgan merges with Chase Manhattan",
+    "description": "J.P. Morgan & Co. merges with Chase Manhattan Corporation to form JPMorgan Chase & Co., combining commercial and investment banking."
+  },
+  {
+    "id": "merger-firstunion-wachovia-2001",
+    "year": 2001,
+    "type": "merger",
+    "title": "First Union merges with Wachovia",
+    "description": "First Union Corporation merges with the old Wachovia Corporation, keeping the Wachovia name. The combined bank becomes the fourth-largest in the U.S."
+  },
+  {
+    "id": "merger-bofa-fleetboston-2004",
+    "year": 2004,
+    "type": "merger",
+    "title": "Bank of America acquires FleetBoston",
+    "description": "Bank of America acquires FleetBoston Financial for $47 billion, gaining a major presence in the Northeast."
+  },
+  {
+    "id": "merger-jpmorgan-bankone-2004",
+    "year": 2004,
+    "type": "merger",
+    "title": "JPMorgan Chase acquires Bank One",
+    "description": "JPMorgan Chase acquires Bank One Corporation for $58 billion, adding major retail banking and credit card operations."
+  },
+  {
+    "id": "merger-bny-mellon-2007",
+    "year": 2007,
+    "type": "merger",
+    "title": "Bank of New York merges with Mellon Financial",
+    "description": "The Bank of New York Company merges with Mellon Financial Corporation to form The Bank of New York Mellon, creating a global leader in investment management and securities services."
+  },
+  {
+    "id": "merger-jpmorgan-bear-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "JPMorgan Chase acquires Bear Stearns",
+    "description": "JPMorgan Chase acquires failing investment bank Bear Stearns for $1.2 billion in a Fed-brokered emergency deal as the financial crisis begins."
+  },
+  {
+    "id": "merger-jpmorgan-wamu-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "JPMorgan Chase acquires Washington Mutual",
+    "description": "After the largest bank failure in U.S. history, the FDIC seizes Washington Mutual and sells its banking operations to JPMorgan Chase for $1.9 billion."
+  },
+  {
+    "id": "merger-wellsfargo-wachovia-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "Wells Fargo acquires Wachovia",
+    "description": "Wells Fargo acquires Wachovia Corporation for $15.1 billion, outbidding Citigroup. The deal makes Wells Fargo the fourth-largest U.S. bank by assets."
+  },
+  {
+    "id": "merger-bofa-countrywide-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "Bank of America acquires Countrywide",
+    "description": "Bank of America acquires struggling mortgage lender Countrywide Financial for $4 billion, inheriting massive mortgage liabilities."
+  },
+  {
+    "id": "merger-bofa-merrill-2008",
+    "year": 2008,
+    "type": "merger",
+    "title": "Bank of America acquires Merrill Lynch",
+    "description": "Bank of America acquires Merrill Lynch for $50 billion during the financial crisis, adding major investment banking and wealth management capabilities."
+  },
+  {
+    "id": "regulation-bank-holding-2008",
+    "year": 2008,
+    "type": "regulation",
+    "title": "Goldman Sachs and Morgan Stanley become bank holding companies",
+    "description": "The Federal Reserve approves Goldman Sachs and Morgan Stanley to become bank holding companies, ending the era of major independent investment banks on Wall Street and bringing them under stricter Fed regulation."
+  },
+  {
+    "id": "shock-financial-crisis-2008",
+    "year": 2008,
+    "type": "shock",
+    "title": "2008 Financial Crisis",
+    "description": "The global financial crisis triggers the largest wave of bank consolidation in U.S. history. Major banks are rescued or absorbed by larger rivals."
+  },
+  {
+    "id": "regulation-dodd-frank-2010",
+    "year": 2010,
+    "type": "regulation",
+    "title": "Dodd-Frank Act",
+    "description": "The Dodd-Frank Wall Street Reform and Consumer Protection Act imposes new regulations on large banks, limits proprietary trading, and creates the CFPB."
+  },
+  {
+    "id": "merger-bbt-suntrust-2019",
+    "year": 2019,
+    "type": "merger",
+    "title": "BB&T and SunTrust merge to form Truist",
+    "description": "BB&T Corporation and SunTrust Banks merge in a $66 billion deal of equals to form Truist Financial Corporation, the sixth-largest U.S. bank by assets."
+  },
+  {
+    "id": "merger-pnc-bbva-2021",
+    "year": 2021,
+    "type": "merger",
+    "title": "PNC acquires BBVA USA",
+    "description": "PNC Financial Services acquires BBVA USA for $11.6 billion, expanding PNC's footprint to become the fifth-largest U.S. bank by assets."
+  },
+  {
+    "id": "shock-svb-signature-2023",
+    "year": 2023,
+    "type": "shock",
+    "title": "SVB and Signature Bank failures",
+    "description": "Silicon Valley Bank and Signature Bank fail in rapid succession, triggering concerns about regional bank stability and deposit flight to larger institutions."
+  }
+]

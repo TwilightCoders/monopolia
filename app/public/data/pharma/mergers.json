@@ -1,0 +1,72 @@
+[
+  {
+    "event_id": "merger-gsk-formation-2000",
+    "year": 2000,
+    "acquirer_id": "gsk",
+    "target_id": "gsk",
+    "acquirer_name": "Glaxo Wellcome",
+    "target_name": "SmithKline Beecham",
+    "price": "$75B (combined)",
+    "notes": "Merger of equals. Both predecessor companies rolled into new GlaxoSmithKline entity."
+  },
+  {
+    "event_id": "merger-pfizer-warner-2000",
+    "year": 2000,
+    "acquirer_id": "pfizer",
+    "target_id": "pfizer",
+    "acquirer_name": "Pfizer",
+    "target_name": "Warner-Lambert",
+    "price": "$90B",
+    "notes": "Pfizer outbid American Home Products. Gained Lipitor, which became the best-selling drug in history."
+  },
+  {
+    "event_id": "merger-pfizer-wyeth-2009",
+    "year": 2009,
+    "acquirer_id": "pfizer",
+    "target_id": "wyeth",
+    "acquirer_name": "Pfizer",
+    "target_name": "Wyeth",
+    "price": "$68B",
+    "notes": "Largest pharma deal at the time. Added Prevnar vaccine and biologics capabilities."
+  },
+  {
+    "event_id": "merger-roche-genentech-2009",
+    "year": 2009,
+    "acquirer_id": "roche",
+    "target_id": "roche",
+    "acquirer_name": "Roche",
+    "target_name": "Genentech",
+    "price": "$46.8B",
+    "notes": "Roche acquired the 44% of Genentech it did not already own."
+  },
+  {
+    "event_id": "merger-merck-schering-2009",
+    "year": 2009,
+    "acquirer_id": "merck",
+    "target_id": "schering_plough",
+    "acquirer_name": "Merck & Co.",
+    "target_name": "Schering-Plough",
+    "price": "$41B",
+    "notes": "Reverse merger structure: Schering-Plough technically acquired Merck but took the Merck name."
+  },
+  {
+    "event_id": "merger-bms-celgene-2019",
+    "year": 2019,
+    "acquirer_id": "bms",
+    "target_id": "celgene",
+    "acquirer_name": "Bristol-Myers Squibb",
+    "target_name": "Celgene",
+    "price": "$74B",
+    "notes": "Largest pharma deal of 2019. Combined Opdivo with Revlimid to build oncology powerhouse."
+  },
+  {
+    "event_id": "merger-abbvie-allergan-2020",
+    "year": 2020,
+    "acquirer_id": "abbvie",
+    "target_id": "allergan",
+    "acquirer_name": "AbbVie",
+    "target_name": "Allergan",
+    "price": "$63B",
+    "notes": "Strategic diversification ahead of Humira patent expiration. Added Botox, Vraylar, and eye care portfolio."
+  }
+]

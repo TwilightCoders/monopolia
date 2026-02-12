@@ -1,0 +1,93 @@
+[
+  {
+    "id": "merger-gsk-formation-2000",
+    "year": 2000,
+    "type": "merger",
+    "title": "GlaxoSmithKline formed",
+    "description": "Glaxo Wellcome and SmithKline Beecham merge to form GlaxoSmithKline, creating the world's largest drugmaker at the time."
+  },
+  {
+    "id": "merger-pfizer-warner-2000",
+    "year": 2000,
+    "type": "merger",
+    "title": "Pfizer acquires Warner-Lambert",
+    "description": "Pfizer acquires Warner-Lambert for $90B, gaining blockbuster cholesterol drug Lipitor."
+  },
+  {
+    "id": "merger-pfizer-wyeth-2009",
+    "year": 2009,
+    "type": "merger",
+    "title": "Pfizer acquires Wyeth",
+    "description": "Pfizer acquires Wyeth for $68B, diversifying into vaccines, biologics, and consumer health."
+  },
+  {
+    "id": "merger-roche-genentech-2009",
+    "year": 2009,
+    "type": "merger",
+    "title": "Roche acquires Genentech",
+    "description": "Roche completes acquisition of the remaining 44% of Genentech for $46.8B, fully integrating the biotech pioneer."
+  },
+  {
+    "id": "merger-merck-schering-2009",
+    "year": 2009,
+    "type": "merger",
+    "title": "Merck acquires Schering-Plough",
+    "description": "Merck acquires Schering-Plough for $41B, gaining immunology and infectious disease portfolios."
+  },
+  {
+    "id": "event-abbvie-spinoff-2013",
+    "year": 2013,
+    "type": "other",
+    "title": "AbbVie spins off from Abbott",
+    "description": "Abbott Laboratories splits into two companies. AbbVie takes the pharmaceutical business including blockbuster Humira."
+  },
+  {
+    "id": "merger-bms-celgene-2019",
+    "year": 2019,
+    "type": "merger",
+    "title": "Bristol-Myers Squibb acquires Celgene",
+    "description": "BMS acquires Celgene for $74B, gaining cancer drug Revlimid and a deep oncology pipeline."
+  },
+  {
+    "id": "merger-abbvie-allergan-2020",
+    "year": 2020,
+    "type": "merger",
+    "title": "AbbVie acquires Allergan",
+    "description": "AbbVie acquires Allergan for $63B, adding Botox and eye care to diversify beyond Humira."
+  },
+  {
+    "id": "regulation-medicare-part-d-2006",
+    "year": 2006,
+    "type": "regulation",
+    "title": "Medicare Part D launches",
+    "description": "Medicare prescription drug benefit goes into effect, dramatically expanding drug coverage for seniors and boosting industry revenue."
+  },
+  {
+    "id": "shock-patent-cliff-2012",
+    "year": 2012,
+    "type": "shock",
+    "title": "Patent cliff era",
+    "description": "Blockbuster drugs lose patent protection: Lipitor (2011), Plavix (2012), Singulair (2012). Over $50B in branded sales exposed to generics."
+  },
+  {
+    "id": "regulation-aca-2010",
+    "year": 2010,
+    "type": "regulation",
+    "title": "Affordable Care Act signed",
+    "description": "ACA expands insurance coverage to millions. Pharma industry negotiated limited pricing concessions in exchange for a larger insured customer base."
+  },
+  {
+    "id": "shock-covid-vaccines-2020",
+    "year": 2020,
+    "type": "shock",
+    "title": "COVID-19 vaccine race",
+    "description": "COVID-19 pandemic triggers unprecedented vaccine development. Pfizer/BioNTech and Moderna produce mRNA vaccines under Operation Warp Speed."
+  },
+  {
+    "id": "regulation-ira-drug-pricing-2022",
+    "year": 2022,
+    "type": "regulation",
+    "title": "IRA drug price negotiation",
+    "description": "Inflation Reduction Act allows Medicare to negotiate prices on select high-spend drugs for the first time, starting with 10 drugs in 2026."
+  }
+]

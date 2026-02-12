@@ -1,0 +1,172 @@
+[
+  {
+    "event_id": "merger-chemical-chase-1996",
+    "year": 1996,
+    "acquirer_id": "chase",
+    "target_id": "chemical",
+    "acquirer_name": "Chase Manhattan",
+    "target_name": "Chemical Bank",
+    "price": "$10B",
+    "notes": "Chemical was technically the acquirer but the combined bank adopted the Chase Manhattan name."
+  },
+  {
+    "event_id": "merger-nationsbank-bofa-1998",
+    "year": 1998,
+    "acquirer_id": "bofa",
+    "target_id": "nationsbank",
+    "acquirer_name": "Bank of America",
+    "target_name": "NationsBank",
+    "price": "$62B",
+    "notes": "NationsBank was technically the acquirer but the combined entity kept the Bank of America name."
+  },
+  {
+    "event_id": "merger-citicorp-travelers-1998",
+    "year": 1998,
+    "acquirer_id": "citigroup",
+    "target_id": "citicorp",
+    "acquirer_name": "Citigroup",
+    "target_name": "Citicorp",
+    "price": "$70B",
+    "notes": "Merger of equals between Citicorp and Travelers Group. Initially challenged Glass-Steagall restrictions before repeal in 1999."
+  },
+  {
+    "event_id": "merger-norwest-wellsfargo-1998",
+    "year": 1998,
+    "acquirer_id": "wells_fargo",
+    "target_id": "wells_fargo",
+    "acquirer_name": "Wells Fargo",
+    "target_name": "Norwest Corporation",
+    "price": "$34B",
+    "notes": "Norwest Corporation acquired Wells Fargo but kept the Wells Fargo name due to stronger brand recognition. Norwest is not tracked as a separate entity."
+  },
+  {
+    "event_id": "merger-jpmorgan-chase-2000",
+    "year": 2000,
+    "acquirer_id": "jpmorgan",
+    "target_id": "chase",
+    "acquirer_name": "JPMorgan Chase",
+    "target_name": "Chase Manhattan",
+    "price": "$30B",
+    "notes": "J.P. Morgan & Co. merged with Chase Manhattan to form JPMorgan Chase & Co."
+  },
+  {
+    "event_id": "merger-firstunion-wachovia-2001",
+    "year": 2001,
+    "acquirer_id": "wachovia",
+    "target_id": "first_union",
+    "acquirer_name": "Wachovia",
+    "target_name": "First Union",
+    "price": "$13B",
+    "notes": "First Union was technically the acquirer but the combined bank adopted the Wachovia name."
+  },
+  {
+    "event_id": "merger-bofa-fleetboston-2004",
+    "year": 2004,
+    "acquirer_id": "bofa",
+    "target_id": "bofa",
+    "acquirer_name": "Bank of America",
+    "target_name": "FleetBoston Financial",
+    "price": "$47B",
+    "notes": "FleetBoston is not tracked as a separate entity. Gave Bank of America a dominant presence in the Northeast."
+  },
+  {
+    "event_id": "merger-jpmorgan-bankone-2004",
+    "year": 2004,
+    "acquirer_id": "jpmorgan",
+    "target_id": "jpmorgan",
+    "acquirer_name": "JPMorgan Chase",
+    "target_name": "Bank One",
+    "price": "$58B",
+    "notes": "Bank One is not tracked as a separate entity. Jamie Dimon, Bank One's CEO, became president and later CEO."
+  },
+  {
+    "event_id": "merger-bny-mellon-2007",
+    "year": 2007,
+    "acquirer_id": "bny_mellon",
+    "target_id": "bny_mellon",
+    "acquirer_name": "BNY Mellon",
+    "target_name": "Mellon Financial",
+    "price": "$16.5B",
+    "notes": "Mellon Financial is not tracked as a separate entity. The Bank of New York Company merged with Mellon Financial Corporation to form BNY Mellon."
+  },
+  {
+    "event_id": "merger-jpmorgan-bear-2008",
+    "year": 2008,
+    "acquirer_id": "jpmorgan",
+    "target_id": "jpmorgan",
+    "acquirer_name": "JPMorgan Chase",
+    "target_name": "Bear Stearns",
+    "price": "$1.2B",
+    "notes": "Bear Stearns is not tracked as a separate entity. Emergency acquisition brokered by the Federal Reserve."
+  },
+  {
+    "event_id": "merger-jpmorgan-wamu-2008",
+    "year": 2008,
+    "acquirer_id": "jpmorgan",
+    "target_id": "wamu",
+    "acquirer_name": "JPMorgan Chase",
+    "target_name": "Washington Mutual",
+    "price": "$1.9B",
+    "notes": "Largest bank failure in U.S. history. FDIC seized WaMu on September 25, 2008 and sold banking operations to JPMorgan."
+  },
+  {
+    "event_id": "merger-wellsfargo-wachovia-2008",
+    "year": 2008,
+    "acquirer_id": "wells_fargo",
+    "target_id": "wachovia",
+    "acquirer_name": "Wells Fargo",
+    "target_name": "Wachovia",
+    "price": "$15.1B",
+    "notes": "Wells Fargo outbid Citigroup, which had an earlier FDIC-assisted deal. Completed December 31, 2008."
+  },
+  {
+    "event_id": "merger-bofa-countrywide-2008",
+    "year": 2008,
+    "acquirer_id": "bofa",
+    "target_id": "bofa",
+    "acquirer_name": "Bank of America",
+    "target_name": "Countrywide Financial",
+    "price": "$4B",
+    "notes": "Countrywide is not tracked as a separate entity. The acquisition brought massive mortgage-related legal liabilities."
+  },
+  {
+    "event_id": "merger-bofa-merrill-2008",
+    "year": 2008,
+    "acquirer_id": "bofa",
+    "target_id": "bofa",
+    "acquirer_name": "Bank of America",
+    "target_name": "Merrill Lynch",
+    "price": "$50B",
+    "notes": "Merrill Lynch is not tracked as a separate entity. Announced September 14, 2008, same weekend as Lehman Brothers' bankruptcy."
+  },
+  {
+    "event_id": "merger-bbt-suntrust-2019",
+    "year": 2019,
+    "acquirer_id": "truist",
+    "target_id": "bbt",
+    "acquirer_name": "Truist Financial",
+    "target_name": "BB&T",
+    "price": "$66B",
+    "notes": "BB&T Corporation and SunTrust Banks merged in a deal of equals to form Truist Financial Corporation."
+  },
+  {
+    "event_id": "merger-bbt-suntrust-2019",
+    "year": 2019,
+    "acquirer_id": "truist",
+    "target_id": "suntrust",
+    "acquirer_name": "Truist Financial",
+    "target_name": "SunTrust",
+    "price": "$66B",
+    "notes": "BB&T Corporation and SunTrust Banks merged in a deal of equals to form Truist Financial Corporation."
+  },
+  {
+    "event_id": "merger-pnc-bbva-2021",
+    "year": 2021,
+    "acquirer_id": "pnc",
+    "target_id": "pnc",
+    "acquirer_name": "PNC Financial",
+    "target_name": "BBVA USA",
+    "price": "$11.6B",
+    "notes": "BBVA USA is not tracked as a separate entity. The acquisition made PNC the fifth-largest U.S. bank by assets."
+  }
+]

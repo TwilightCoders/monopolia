@@ -1,0 +1,1202 @@
+[
+  {
+    "entity_id": "att",
+    "year": 2000,
+    "value": 20,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att_wireless",
+    "year": 2000,
+    "value": 13.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2000,
+    "value": 22.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2000,
+    "value": 6.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2000,
+    "value": 14,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "nextel",
+    "year": 2000,
+    "value": 6.1,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2000,
+    "value": 0.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2000,
+    "value": 1.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2000,
+    "value": 3.6,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2000,
+    "value": 11.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2001,
+    "value": 19.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att_wireless",
+    "year": 2001,
+    "value": 14,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2001,
+    "value": 23,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2001,
+    "value": 7.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2001,
+    "value": 13.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "nextel",
+    "year": 2001,
+    "value": 6.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2001,
+    "value": 0.6,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2001,
+    "value": 2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2001,
+    "value": 3.4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2001,
+    "value": 10,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2002,
+    "value": 18.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att_wireless",
+    "year": 2002,
+    "value": 14.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2002,
+    "value": 23,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2002,
+    "value": 8.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2002,
+    "value": 13,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "nextel",
+    "year": 2002,
+    "value": 7.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2002,
+    "value": 0.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2002,
+    "value": 0.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2002,
+    "value": 2.3,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2002,
+    "value": 3.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2002,
+    "value": 8.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2003,
+    "value": 17.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att_wireless",
+    "year": 2003,
+    "value": 13.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2003,
+    "value": 23.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2003,
+    "value": 9,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2003,
+    "value": 13,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "nextel",
+    "year": 2003,
+    "value": 8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2003,
+    "value": 0.4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2003,
+    "value": 1,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2003,
+    "value": 2.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2003,
+    "value": 3.1,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2003,
+    "value": 8.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2004,
+    "value": 30.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2004,
+    "value": 24,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2004,
+    "value": 9.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2004,
+    "value": 13.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "nextel",
+    "year": 2004,
+    "value": 9,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2004,
+    "value": 0.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2004,
+    "value": 1.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2004,
+    "value": 2.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2004,
+    "value": 2.9,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2004,
+    "value": 5.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2005,
+    "value": 28,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2005,
+    "value": 24.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2005,
+    "value": 10.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2005,
+    "value": 22,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2005,
+    "value": 0.7,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2005,
+    "value": 1.4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2005,
+    "value": 3.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2005,
+    "value": 2.7,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2005,
+    "value": 7,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2006,
+    "value": 27.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2006,
+    "value": 25,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2006,
+    "value": 11.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2006,
+    "value": 22.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2006,
+    "value": 1,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2006,
+    "value": 1.6,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2006,
+    "value": 3.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2006,
+    "value": 2.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2006,
+    "value": 5.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2007,
+    "value": 27.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2007,
+    "value": 25.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2007,
+    "value": 11.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2007,
+    "value": 21.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2007,
+    "value": 1.4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2007,
+    "value": 1.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2007,
+    "value": 3.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2007,
+    "value": 2.3,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2007,
+    "value": 4.1,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2008,
+    "value": 28,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2008,
+    "value": 26.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2008,
+    "value": 12,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2008,
+    "value": 19.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2008,
+    "value": 2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2008,
+    "value": 2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2008,
+    "value": 4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2008,
+    "value": 2.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2008,
+    "value": 3.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2009,
+    "value": 28.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2009,
+    "value": 27.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2009,
+    "value": 12.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2009,
+    "value": 17.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2009,
+    "value": 2.4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2009,
+    "value": 2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2009,
+    "value": 4.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2009,
+    "value": 2.1,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2009,
+    "value": 3.3,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2010,
+    "value": 29,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2010,
+    "value": 28.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2010,
+    "value": 11.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2010,
+    "value": 16.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2010,
+    "value": 2.6,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2010,
+    "value": 1.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2010,
+    "value": 4.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2010,
+    "value": 2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2010,
+    "value": 3.3,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2011,
+    "value": 30,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2011,
+    "value": 29.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2011,
+    "value": 10.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2011,
+    "value": 16,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2011,
+    "value": 2.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2011,
+    "value": 1.7,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2011,
+    "value": 4.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2011,
+    "value": 1.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2011,
+    "value": 3.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2012,
+    "value": 31,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2012,
+    "value": 30,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2012,
+    "value": 10,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2012,
+    "value": 16,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "metropcs",
+    "year": 2012,
+    "value": 2.9,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2012,
+    "value": 1.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2012,
+    "value": 4.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2012,
+    "value": 1.7,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2012,
+    "value": 2.7,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2013,
+    "value": 32,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2013,
+    "value": 30.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2013,
+    "value": 12.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2013,
+    "value": 15.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "cricket",
+    "year": 2013,
+    "value": 1.4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2013,
+    "value": 4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2013,
+    "value": 1.6,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2013,
+    "value": 2.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2014,
+    "value": 33.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2014,
+    "value": 30,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2014,
+    "value": 14.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2014,
+    "value": 15,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2014,
+    "value": 3.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2014,
+    "value": 1.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2014,
+    "value": 1.7,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2015,
+    "value": 33.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2015,
+    "value": 29.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2015,
+    "value": 16,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2015,
+    "value": 14.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2015,
+    "value": 3.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2015,
+    "value": 1.4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2015,
+    "value": 1.3,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2016,
+    "value": 33,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2016,
+    "value": 29,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2016,
+    "value": 17.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2016,
+    "value": 14,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2016,
+    "value": 3.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2016,
+    "value": 1.3,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2016,
+    "value": 1.4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2017,
+    "value": 32.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2017,
+    "value": 28.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2017,
+    "value": 18.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2017,
+    "value": 13.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2017,
+    "value": 4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2017,
+    "value": 1.3,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2017,
+    "value": 1.7,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2018,
+    "value": 32,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2018,
+    "value": 28,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2018,
+    "value": 19.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2018,
+    "value": 13.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2018,
+    "value": 4.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2018,
+    "value": 1.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2018,
+    "value": 1.6,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2019,
+    "value": 31.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2019,
+    "value": 27.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2019,
+    "value": 20.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "sprint",
+    "year": 2019,
+    "value": 13,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2019,
+    "value": 4.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2019,
+    "value": 1.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2019,
+    "value": 1.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2020,
+    "value": 29,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2020,
+    "value": 27,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2020,
+    "value": 33.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tracfone",
+    "year": 2020,
+    "value": 4.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2020,
+    "value": 1.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2020,
+    "value": 4.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2021,
+    "value": 28.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2021,
+    "value": 31.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2021,
+    "value": 33,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2021,
+    "value": 1.2,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2021,
+    "value": 5.8,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2022,
+    "value": 28,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2022,
+    "value": 33,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2022,
+    "value": 33.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2022,
+    "value": 1.1,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2022,
+    "value": 4.4,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2023,
+    "value": 27.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2023,
+    "value": 34,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2023,
+    "value": 34,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2023,
+    "value": 1,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2023,
+    "value": 3.5,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "att",
+    "year": 2024,
+    "value": 27,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "verizon",
+    "year": 2024,
+    "value": 34,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "tmobile",
+    "year": 2024,
+    "value": 35,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "uscellular",
+    "year": 2024,
+    "value": 1,
+    "metric": "subscriber_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2024,
+    "value": 3,
+    "metric": "subscriber_share"
+  }
+]

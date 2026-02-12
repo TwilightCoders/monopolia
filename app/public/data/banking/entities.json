@@ -1,0 +1,294 @@
+[
+  {
+    "id": "jpmorgan",
+    "name": "JPMorgan Chase",
+    "aliases": [
+      "JPM",
+      "JPMorgan Chase & Co.",
+      "J.P. Morgan Chase"
+    ],
+    "active_range": [
+      2000,
+      2024
+    ],
+    "color": "#1a5276"
+  },
+  {
+    "id": "bofa",
+    "name": "Bank of America",
+    "aliases": [
+      "BAC",
+      "Bank of America Corp.",
+      "BofA"
+    ],
+    "active_range": [
+      1998,
+      2024
+    ],
+    "color": "#c0392b"
+  },
+  {
+    "id": "citigroup",
+    "name": "Citigroup",
+    "aliases": [
+      "C",
+      "Citigroup Inc.",
+      "Citi"
+    ],
+    "active_range": [
+      1998,
+      2024
+    ],
+    "color": "#2980b9"
+  },
+  {
+    "id": "wells_fargo",
+    "name": "Wells Fargo",
+    "aliases": [
+      "WFC",
+      "Wells Fargo & Co."
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#d4ac0d"
+  },
+  {
+    "id": "wachovia",
+    "name": "Wachovia",
+    "aliases": [
+      "Wachovia Corp.",
+      "Wachovia Corporation"
+    ],
+    "active_range": [
+      2001,
+      2008
+    ],
+    "color": "#1abc9c"
+  },
+  {
+    "id": "wamu",
+    "name": "Washington Mutual",
+    "aliases": [
+      "WaMu",
+      "Washington Mutual Inc."
+    ],
+    "active_range": [
+      1990,
+      2008
+    ],
+    "color": "#8e44ad"
+  },
+  {
+    "id": "chemical",
+    "name": "Chemical Bank",
+    "aliases": [
+      "Chemical Banking Corp.",
+      "Chemical Banking Corporation"
+    ],
+    "active_range": [
+      1990,
+      1996
+    ],
+    "color": "#5dade2"
+  },
+  {
+    "id": "chase",
+    "name": "Chase Manhattan",
+    "aliases": [
+      "Chase Manhattan Corp.",
+      "Chase Manhattan Bank"
+    ],
+    "active_range": [
+      1990,
+      2000
+    ],
+    "color": "#2c3e50"
+  },
+  {
+    "id": "nationsbank",
+    "name": "NationsBank",
+    "aliases": [
+      "NationsBank Corp.",
+      "NationsBank Corporation"
+    ],
+    "active_range": [
+      1990,
+      1998
+    ],
+    "color": "#e74c3c"
+  },
+  {
+    "id": "first_union",
+    "name": "First Union",
+    "aliases": [
+      "First Union Corp.",
+      "First Union Corporation"
+    ],
+    "active_range": [
+      1990,
+      2001
+    ],
+    "color": "#27ae60"
+  },
+  {
+    "id": "citicorp",
+    "name": "Citicorp",
+    "aliases": [
+      "Citicorp Inc.",
+      "Citibank"
+    ],
+    "active_range": [
+      1990,
+      1998
+    ],
+    "color": "#3498db"
+  },
+  {
+    "id": "goldman_sachs",
+    "name": "Goldman Sachs",
+    "aliases": [
+      "GS",
+      "Goldman Sachs Group Inc.",
+      "The Goldman Sachs Group"
+    ],
+    "active_range": [
+      2008,
+      2024
+    ],
+    "color": "#e67e22"
+  },
+  {
+    "id": "morgan_stanley",
+    "name": "Morgan Stanley",
+    "aliases": [
+      "MS",
+      "Morgan Stanley & Co."
+    ],
+    "active_range": [
+      2008,
+      2024
+    ],
+    "color": "#f39c12"
+  },
+  {
+    "id": "us_bancorp",
+    "name": "US Bancorp",
+    "aliases": [
+      "USB",
+      "U.S. Bancorp",
+      "US Bank"
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#16a085"
+  },
+  {
+    "id": "pnc",
+    "name": "PNC Financial",
+    "aliases": [
+      "PNC",
+      "PNC Financial Services Group",
+      "PNC Bank"
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#e84393"
+  },
+  {
+    "id": "capital_one",
+    "name": "Capital One",
+    "aliases": [
+      "COF",
+      "Capital One Financial Corp."
+    ],
+    "active_range": [
+      1995,
+      2024
+    ],
+    "color": "#6c5ce7"
+  },
+  {
+    "id": "bbt",
+    "name": "BB&T",
+    "aliases": [
+      "BBT",
+      "BB&T Corporation",
+      "Branch Banking and Trust"
+    ],
+    "active_range": [
+      1990,
+      2019
+    ],
+    "color": "#fd79a8"
+  },
+  {
+    "id": "suntrust",
+    "name": "SunTrust",
+    "aliases": [
+      "STI",
+      "SunTrust Banks Inc."
+    ],
+    "active_range": [
+      1990,
+      2019
+    ],
+    "color": "#00b894"
+  },
+  {
+    "id": "truist",
+    "name": "Truist Financial",
+    "aliases": [
+      "TFC",
+      "Truist Financial Corporation"
+    ],
+    "active_range": [
+      2019,
+      2024
+    ],
+    "color": "#0984e3"
+  },
+  {
+    "id": "td_bank",
+    "name": "TD Bank",
+    "aliases": [
+      "TD",
+      "TD Bank N.A.",
+      "Toronto-Dominion Bank (US)"
+    ],
+    "active_range": [
+      2005,
+      2024
+    ],
+    "color": "#636e72"
+  },
+  {
+    "id": "bny_mellon",
+    "name": "BNY Mellon",
+    "aliases": [
+      "BK",
+      "Bank of New York Mellon",
+      "The Bank of New York Mellon"
+    ],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#b53471"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [
+      1990,
+      2024
+    ],
+    "color": "#7f8c8d"
+  }
+]

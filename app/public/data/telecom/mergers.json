@@ -1,0 +1,62 @@
+[
+  {
+    "event_id": "merger-cingular-att-wireless-2004",
+    "year": 2004,
+    "acquirer_id": "att",
+    "target_id": "att_wireless",
+    "acquirer_name": "Cingular Wireless (later AT&T Mobility)",
+    "target_name": "AT&T Wireless Services",
+    "price": "$41B",
+    "notes": "Cingular (SBC/BellSouth JV) acquires AT&T Wireless. Combined entity had 46M subscribers."
+  },
+  {
+    "event_id": "merger-sprint-nextel-2005",
+    "year": 2005,
+    "acquirer_id": "sprint",
+    "target_id": "nextel",
+    "acquirer_name": "Sprint Corporation",
+    "target_name": "Nextel Communications",
+    "price": "$35B",
+    "notes": "Created Sprint Nextel. Nextel's iDEN network eventually shut down in 2013."
+  },
+  {
+    "event_id": "merger-tmobile-metropcs-2013",
+    "year": 2013,
+    "acquirer_id": "tmobile",
+    "target_id": "metropcs",
+    "acquirer_name": "T-Mobile USA",
+    "target_name": "MetroPCS Communications",
+    "price": "$1.5B",
+    "notes": "Reverse merger structure. MetroPCS rebranded as Metro by T-Mobile in 2018."
+  },
+  {
+    "event_id": "merger-att-cricket-2014",
+    "year": 2014,
+    "acquirer_id": "att",
+    "target_id": "cricket",
+    "acquirer_name": "AT&T Mobility",
+    "target_name": "Leap Wireless (Cricket)",
+    "price": "$1.2B",
+    "notes": "AT&T merged Cricket with its existing prepaid brand Aio Wireless under the Cricket name."
+  },
+  {
+    "event_id": "merger-tmobile-sprint-2020",
+    "year": 2020,
+    "acquirer_id": "tmobile",
+    "target_id": "sprint",
+    "acquirer_name": "T-Mobile US",
+    "target_name": "Sprint Corporation",
+    "price": "$26B",
+    "notes": "Reduced national carriers from four to three. Sprint brand discontinued August 2020."
+  },
+  {
+    "event_id": "merger-verizon-tracfone-2021",
+    "year": 2021,
+    "acquirer_id": "verizon",
+    "target_id": "tracfone",
+    "acquirer_name": "Verizon Wireless",
+    "target_name": "TracFone Wireless",
+    "price": "$6.9B",
+    "notes": "Added ~20M prepaid subscribers. TracFone brands include Straight Talk, Total Wireless, and others."
+  }
+]

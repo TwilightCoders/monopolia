@@ -1,0 +1,79 @@
+[
+  {
+    "id": "att",
+    "name": "AT&T Mobility",
+    "aliases": ["Cingular Wireless", "AT&T Wireless", "SBC Wireless"],
+    "active_range": [2000, 2024],
+    "color": "#3498db"
+  },
+  {
+    "id": "att_wireless",
+    "name": "AT&T Wireless Services",
+    "aliases": ["AT&T Wireless"],
+    "active_range": [2000, 2004],
+    "color": "#85c1e9"
+  },
+  {
+    "id": "verizon",
+    "name": "Verizon Wireless",
+    "aliases": ["Verizon", "Verizon Communications"],
+    "active_range": [2000, 2024],
+    "color": "#e74c3c"
+  },
+  {
+    "id": "tmobile",
+    "name": "T-Mobile USA",
+    "aliases": ["T-Mobile US", "T-Mobile", "VoiceStream Wireless"],
+    "active_range": [2000, 2024],
+    "color": "#e91e8c"
+  },
+  {
+    "id": "sprint",
+    "name": "Sprint",
+    "aliases": ["Sprint PCS", "Sprint Nextel", "Sprint Corporation"],
+    "active_range": [2000, 2020],
+    "color": "#f1c40f"
+  },
+  {
+    "id": "nextel",
+    "name": "Nextel Communications",
+    "aliases": ["Nextel"],
+    "active_range": [2000, 2005],
+    "color": "#f39c12"
+  },
+  {
+    "id": "metropcs",
+    "name": "MetroPCS",
+    "aliases": ["Metro PCS", "Metro by T-Mobile"],
+    "active_range": [2002, 2013],
+    "color": "#8e44ad"
+  },
+  {
+    "id": "cricket",
+    "name": "Cricket Wireless",
+    "aliases": ["Leap Wireless", "Cricket Communications"],
+    "active_range": [2000, 2014],
+    "color": "#1abc9c"
+  },
+  {
+    "id": "tracfone",
+    "name": "TracFone Wireless",
+    "aliases": ["TracFone", "Verizon Value"],
+    "active_range": [2000, 2021],
+    "color": "#2ecc71"
+  },
+  {
+    "id": "uscellular",
+    "name": "US Cellular",
+    "aliases": ["United States Cellular Corporation", "UScellular"],
+    "active_range": [2000, 2024],
+    "color": "#34495e"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [2000, 2024],
+    "color": "#7f8c8d"
+  }
+]

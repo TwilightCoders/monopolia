@@ -4,11 +4,43 @@
       "id": "airlines",
       "name": "Airlines",
       "description": "U.S. domestic airline passenger market share, 1990-present. Source: BTS T-100 Domestic Market.",
-      "time_range": [
-        1990,
-        2024
-      ],
+      "time_range": [1990, 2024],
       "entity_count": 15
+    },
+    {
+      "id": "telecom",
+      "name": "Telecom",
+      "description": "U.S. wireless subscriber market share, 2000-2024. Sources: FCC, CTIA, company filings.",
+      "time_range": [2000, 2024],
+      "entity_count": 11
+    },
+    {
+      "id": "banking",
+      "name": "Banking",
+      "description": "U.S. commercial banking asset share, 1990-2024. Sources: FDIC, Federal Reserve H.8, FFIEC.",
+      "time_range": [1990, 2024],
+      "entity_count": 22
+    },
+    {
+      "id": "tech",
+      "name": "Tech / Social Media",
+      "description": "U.S. social media time-spent share, 2004-2024. Sources: eMarketer, Comscore, company reports.",
+      "time_range": [2004, 2024],
+      "entity_count": 12
+    },
+    {
+      "id": "pharma",
+      "name": "Pharmaceuticals",
+      "description": "U.S. pharmaceutical revenue market share, 2000-2024. Sources: FiercePharma, IQVIA, company annual reports.",
+      "time_range": [2000, 2024],
+      "entity_count": 15
+    },
+    {
+      "id": "grocery",
+      "name": "Grocery",
+      "description": "U.S. grocery sales market share, 1995-2024. Sources: USDA ERS, FMI, company annual reports.",
+      "time_range": [1995, 2024],
+      "entity_count": 14
     }
   ]
 }

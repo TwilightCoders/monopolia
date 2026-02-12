@@ -1,0 +1,58 @@
+[
+  {
+    "id": "shock-walmart-supercenter-1998",
+    "year": 1998,
+    "type": "shock",
+    "title": "Walmart Supercenter expansion",
+    "description": "Walmart aggressively expands its Supercenter format, combining discount stores with full grocery departments. Transforms the U.S. grocery landscape as Walmart rapidly becomes the nation's largest food retailer."
+  },
+  {
+    "id": "merger-kroger-fred-meyer-1999",
+    "year": 1999,
+    "type": "merger",
+    "title": "Kroger acquires Fred Meyer",
+    "description": "Kroger merges with Fred Meyer and its subsidiaries (Ralphs, QFC, Smith's) in a $13B deal, creating the largest supermarket chain in the United States with over 2,200 stores in 31 states."
+  },
+  {
+    "id": "merger-albertsons-safeway-2015",
+    "year": 2015,
+    "type": "merger",
+    "title": "Albertsons acquires Safeway",
+    "description": "Albertsons completes acquisition of Safeway Inc. for $9.4B, creating the second-largest traditional supermarket chain in the U.S. with over 2,200 stores across 35 states."
+  },
+  {
+    "id": "other-online-grocery-2015",
+    "year": 2015,
+    "type": "other",
+    "title": "Online grocery emergence",
+    "description": "Online grocery ordering and delivery services gain traction as Instacart, FreshDirect, and retailer-owned platforms expand, beginning to reshape how Americans shop for food."
+  },
+  {
+    "id": "merger-ahold-delhaize-2016",
+    "year": 2016,
+    "type": "merger",
+    "title": "Ahold and Delhaize Group merge",
+    "description": "Royal Ahold and Delhaize Group complete their merger to form Ahold Delhaize, creating the largest grocery retail group on the U.S. East Coast operating Stop & Shop, Food Lion, Giant, and Hannaford banners."
+  },
+  {
+    "id": "merger-amazon-whole-foods-2017",
+    "year": 2017,
+    "type": "shock",
+    "title": "Amazon acquires Whole Foods",
+    "description": "Amazon acquires Whole Foods Market for $13.7B, sending shockwaves through the grocery industry. The deal signals tech giants' entry into physical grocery retail and accelerates the industry's digital transformation."
+  },
+  {
+    "id": "shock-covid-grocery-2020",
+    "year": 2020,
+    "type": "shock",
+    "title": "COVID-19 grocery boom",
+    "description": "The COVID-19 pandemic triggers unprecedented grocery demand as consumers stockpile essentials and shift to eating at home. Online grocery adoption surges from 3% to over 10% of total grocery sales within months."
+  },
+  {
+    "id": "regulation-ftc-kroger-albertsons-2024",
+    "year": 2024,
+    "type": "regulation",
+    "title": "FTC blocks Kroger-Albertsons merger",
+    "description": "The FTC sues to block the proposed $24.6B merger of Kroger and Albertsons, arguing it would eliminate competition and raise prices. A federal judge grants a preliminary injunction in December 2024, and the companies abandon the deal."
+  }
+]

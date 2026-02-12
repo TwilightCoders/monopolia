@@ -1,0 +1,86 @@
+[
+  {
+    "id": "other-3g-rollout",
+    "year": 2003,
+    "type": "other",
+    "title": "3G network rollout begins",
+    "description": "Major U.S. carriers begin deploying 3G networks, enabling mobile data services and driving subscriber growth."
+  },
+  {
+    "id": "merger-cingular-att-wireless-2004",
+    "year": 2004,
+    "type": "merger",
+    "title": "Cingular acquires AT&T Wireless",
+    "description": "Cingular Wireless acquires AT&T Wireless Services for $41B, creating the largest U.S. wireless carrier with 46 million subscribers."
+  },
+  {
+    "id": "merger-sprint-nextel-2005",
+    "year": 2005,
+    "type": "merger",
+    "title": "Sprint merges with Nextel",
+    "description": "Sprint Corporation and Nextel Communications merge in a $35B deal, forming Sprint Nextel with over 45 million subscribers."
+  },
+  {
+    "id": "merger-att-bellsouth-2007",
+    "year": 2007,
+    "type": "merger",
+    "title": "AT&T acquires BellSouth / Cingular rebrand",
+    "description": "SBC (now AT&T Inc.) completes acquisition of BellSouth, gaining full ownership of Cingular. Cingular rebrands to AT&T Mobility."
+  },
+  {
+    "id": "shock-iphone-2007",
+    "year": 2007,
+    "type": "shock",
+    "title": "iPhone launches exclusively on AT&T",
+    "description": "Apple launches the iPhone as an AT&T exclusive, transforming the wireless industry and accelerating smartphone adoption."
+  },
+  {
+    "id": "other-4g-lte-rollout",
+    "year": 2011,
+    "type": "other",
+    "title": "4G LTE rollout begins",
+    "description": "Verizon and AT&T launch 4G LTE networks, dramatically increasing mobile data speeds and enabling new applications."
+  },
+  {
+    "id": "merger-tmobile-metropcs-2013",
+    "year": 2013,
+    "type": "merger",
+    "title": "T-Mobile acquires MetroPCS",
+    "description": "T-Mobile US merges with MetroPCS Communications in a $1.5B deal, adding approximately 9 million prepaid subscribers."
+  },
+  {
+    "id": "regulation-uncarrier-2013",
+    "year": 2013,
+    "type": "regulation",
+    "title": "T-Mobile Un-carrier revolution",
+    "description": "T-Mobile CEO John Legere launches the Un-carrier strategy, eliminating contracts and subsidized pricing, disrupting industry norms."
+  },
+  {
+    "id": "merger-att-cricket-2014",
+    "year": 2014,
+    "type": "merger",
+    "title": "AT&T acquires Leap Wireless / Cricket",
+    "description": "AT&T completes acquisition of Leap Wireless (Cricket) for $1.2B, absorbing approximately 5 million prepaid subscribers."
+  },
+  {
+    "id": "other-5g-rollout",
+    "year": 2019,
+    "type": "other",
+    "title": "5G network rollout begins",
+    "description": "U.S. carriers begin deploying 5G networks, promising faster speeds and lower latency for the next generation of mobile services."
+  },
+  {
+    "id": "merger-tmobile-sprint-2020",
+    "year": 2020,
+    "type": "merger",
+    "title": "T-Mobile acquires Sprint",
+    "description": "T-Mobile completes $26B merger with Sprint, reducing U.S. national carriers from four to three and creating a stronger 5G competitor."
+  },
+  {
+    "id": "merger-verizon-tracfone-2021",
+    "year": 2021,
+    "type": "merger",
+    "title": "Verizon acquires TracFone",
+    "description": "Verizon completes $6.9B acquisition of TracFone Wireless, adding approximately 20 million prepaid subscribers."
+  }
+]

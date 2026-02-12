@@ -1,0 +1,79 @@
+[
+  {
+    "id": "other-fb-public-2006",
+    "year": 2006,
+    "type": "other",
+    "title": "Facebook opens to the public",
+    "description": "Facebook drops its college-only requirement and opens registration to anyone aged 13 and older, fueling explosive growth."
+  },
+  {
+    "id": "merger-google-youtube-2006",
+    "year": 2006,
+    "type": "merger",
+    "title": "Google acquires YouTube",
+    "description": "Google acquires the video-sharing platform YouTube for $1.65B in stock, cementing its dominance in online video."
+  },
+  {
+    "id": "shock-iphone-2007",
+    "year": 2007,
+    "type": "shock",
+    "title": "iPhone launches",
+    "description": "Apple releases the iPhone, ushering in the smartphone era and transforming social media into a mobile-first experience."
+  },
+  {
+    "id": "merger-fb-instagram-2012",
+    "year": 2012,
+    "type": "merger",
+    "title": "Facebook acquires Instagram",
+    "description": "Facebook acquires photo-sharing app Instagram for approximately $1B, its largest acquisition at the time."
+  },
+  {
+    "id": "merger-yahoo-tumblr-2013",
+    "year": 2013,
+    "type": "merger",
+    "title": "Yahoo acquires Tumblr",
+    "description": "Yahoo acquires microblogging platform Tumblr for $1.1B. CEO Marissa Mayer promises not to screw it up."
+  },
+  {
+    "id": "merger-fb-whatsapp-2014",
+    "year": 2014,
+    "type": "merger",
+    "title": "Facebook acquires WhatsApp",
+    "description": "Facebook acquires messaging giant WhatsApp for $19B, the largest tech acquisition of a venture-backed company at the time."
+  },
+  {
+    "id": "merger-msft-linkedin-2016",
+    "year": 2016,
+    "type": "merger",
+    "title": "Microsoft acquires LinkedIn",
+    "description": "Microsoft acquires professional networking platform LinkedIn for $26.2B in cash, its largest acquisition ever."
+  },
+  {
+    "id": "shock-cambridge-analytica-2018",
+    "year": 2018,
+    "type": "shock",
+    "title": "Cambridge Analytica scandal",
+    "description": "Revelations that Cambridge Analytica harvested data from millions of Facebook profiles spark a global privacy reckoning and congressional hearings."
+  },
+  {
+    "id": "regulation-tiktok-ban-2020",
+    "year": 2020,
+    "type": "regulation",
+    "title": "TikTok U.S. ban attempts",
+    "description": "The Trump administration issues executive orders attempting to ban TikTok over national security concerns. Courts block enforcement."
+  },
+  {
+    "id": "regulation-eu-dsa-2022",
+    "year": 2022,
+    "type": "regulation",
+    "title": "EU Digital Services Act",
+    "description": "The European Union enacts the Digital Services Act, imposing sweeping content moderation and transparency obligations on large platforms."
+  },
+  {
+    "id": "merger-musk-twitter-2022",
+    "year": 2022,
+    "type": "merger",
+    "title": "Elon Musk acquires Twitter",
+    "description": "Elon Musk completes his $44B acquisition of Twitter and rebrands the platform to X, triggering mass layoffs and advertiser exodus."
+  }
+]

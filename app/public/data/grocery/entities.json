@@ -1,0 +1,100 @@
+[
+  {
+    "id": "walmart",
+    "name": "Walmart",
+    "aliases": ["Walmart Inc.", "Wal-Mart"],
+    "active_range": [1995, 2024],
+    "color": "#0071CE"
+  },
+  {
+    "id": "kroger",
+    "name": "The Kroger Co.",
+    "aliases": ["Kroger"],
+    "active_range": [1995, 2024],
+    "color": "#E31937"
+  },
+  {
+    "id": "albertsons",
+    "name": "Albertsons Companies",
+    "aliases": ["Albertsons", "Albertson's"],
+    "active_range": [1995, 2024],
+    "color": "#0B5ED7"
+  },
+  {
+    "id": "costco",
+    "name": "Costco Wholesale",
+    "aliases": ["Costco"],
+    "active_range": [1995, 2024],
+    "color": "#8B1A4A"
+  },
+  {
+    "id": "ahold_delhaize",
+    "name": "Ahold Delhaize",
+    "aliases": ["Ahold Delhaize USA", "Royal Ahold", "Ahold", "Delhaize"],
+    "active_range": [1995, 2024],
+    "color": "#EE2A23"
+  },
+  {
+    "id": "publix",
+    "name": "Publix Super Markets",
+    "aliases": ["Publix"],
+    "active_range": [1995, 2024],
+    "color": "#3D8B37"
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon (Whole Foods)",
+    "aliases": ["Amazon Fresh", "Amazon Grocery"],
+    "active_range": [2017, 2024],
+    "color": "#FF9900"
+  },
+  {
+    "id": "safeway",
+    "name": "Safeway Inc.",
+    "aliases": ["Safeway"],
+    "active_range": [1995, 2015],
+    "color": "#E8700A"
+  },
+  {
+    "id": "whole_foods",
+    "name": "Whole Foods Market",
+    "aliases": ["Whole Foods"],
+    "active_range": [1995, 2017],
+    "color": "#00674B"
+  },
+  {
+    "id": "heb",
+    "name": "H-E-B",
+    "aliases": ["H-E-B Grocery"],
+    "active_range": [1995, 2024],
+    "color": "#CC5500"
+  },
+  {
+    "id": "aldi",
+    "name": "Aldi",
+    "aliases": ["Aldi US", "Aldi Sud"],
+    "active_range": [1995, 2024],
+    "color": "#00447C"
+  },
+  {
+    "id": "trader_joes",
+    "name": "Trader Joe's",
+    "aliases": ["Trader Joes", "TJ's"],
+    "active_range": [1995, 2024],
+    "color": "#9B59B6"
+  },
+  {
+    "id": "fred_meyer",
+    "name": "Fred Meyer",
+    "aliases": ["Fred Meyer Inc."],
+    "active_range": [1995, 1999],
+    "color": "#2E8540"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [1995, 2024],
+    "color": "#808090"
+  }
+]

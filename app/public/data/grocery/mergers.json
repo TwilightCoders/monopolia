@@ -1,0 +1,42 @@
+[
+  {
+    "event_id": "merger-kroger-fred-meyer-1999",
+    "year": 1999,
+    "acquirer_id": "kroger",
+    "target_id": "fred_meyer",
+    "acquirer_name": "The Kroger Co.",
+    "target_name": "Fred Meyer",
+    "price": "$13B",
+    "notes": "Deal included Fred Meyer subsidiaries Ralphs, QFC, and Smith's. Made Kroger the largest U.S. supermarket chain."
+  },
+  {
+    "event_id": "merger-albertsons-safeway-2015",
+    "year": 2015,
+    "acquirer_id": "albertsons",
+    "target_id": "safeway",
+    "acquirer_name": "Albertsons Companies",
+    "target_name": "Safeway Inc.",
+    "price": "$9.4B",
+    "notes": "Cerberus Capital Management orchestrated the merger. Safeway banners continued operating under the Albertsons umbrella."
+  },
+  {
+    "event_id": "merger-ahold-delhaize-2016",
+    "year": 2016,
+    "acquirer_id": "ahold_delhaize",
+    "target_id": "ahold_delhaize",
+    "acquirer_name": "Royal Ahold",
+    "target_name": "Delhaize Group",
+    "price": null,
+    "notes": "Merger of equals. Combined U.S. banners include Stop & Shop, Food Lion, Giant Food, The GIANT Company, and Hannaford."
+  },
+  {
+    "event_id": "merger-amazon-whole-foods-2017",
+    "year": 2017,
+    "acquirer_id": "amazon",
+    "target_id": "whole_foods",
+    "acquirer_name": "Amazon",
+    "target_name": "Whole Foods Market",
+    "price": "$13.7B",
+    "notes": "Amazon's largest acquisition at the time. Immediately cut prices at Whole Foods stores and integrated Prime membership benefits."
+  }
+]

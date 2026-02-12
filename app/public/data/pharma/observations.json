@@ -1,0 +1,1916 @@
+[
+  {
+    "entity_id": "pfizer",
+    "year": 2000,
+    "value": 10.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2000,
+    "value": 7.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2000,
+    "value": 4.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2000,
+    "value": 8.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2000,
+    "value": 6.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2000,
+    "value": 5.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2000,
+    "value": 5.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2000,
+    "value": 4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2000,
+    "value": 7.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2000,
+    "value": 1.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "wyeth",
+    "year": 2000,
+    "value": 5.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "schering_plough",
+    "year": 2000,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2000,
+    "value": 0.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2000,
+    "value": 28.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2001,
+    "value": 12.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2001,
+    "value": 7.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2001,
+    "value": 4.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2001,
+    "value": 8.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2001,
+    "value": 6.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2001,
+    "value": 5.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2001,
+    "value": 5.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2001,
+    "value": 4.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2001,
+    "value": 7.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2001,
+    "value": 1.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "wyeth",
+    "year": 2001,
+    "value": 5.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "schering_plough",
+    "year": 2001,
+    "value": 4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2001,
+    "value": 0.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2001,
+    "value": 27.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2002,
+    "value": 12.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2002,
+    "value": 7.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2002,
+    "value": 4.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2002,
+    "value": 8.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2002,
+    "value": 5.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2002,
+    "value": 5.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2002,
+    "value": 5.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2002,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2002,
+    "value": 7.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2002,
+    "value": 1.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "wyeth",
+    "year": 2002,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "schering_plough",
+    "year": 2002,
+    "value": 3.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2002,
+    "value": 0.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2002,
+    "value": 27.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2003,
+    "value": 13.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2003,
+    "value": 8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2003,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2003,
+    "value": 7.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2003,
+    "value": 5.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2003,
+    "value": 5.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2003,
+    "value": 5.9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2003,
+    "value": 4.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2003,
+    "value": 7.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2003,
+    "value": 1.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "wyeth",
+    "year": 2003,
+    "value": 4.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "schering_plough",
+    "year": 2003,
+    "value": 3.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2003,
+    "value": 0.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2003,
+    "value": 27,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2004,
+    "value": 14.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2004,
+    "value": 8.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2004,
+    "value": 5.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2004,
+    "value": 7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2004,
+    "value": 5.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2004,
+    "value": 5.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2004,
+    "value": 6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2004,
+    "value": 4.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2004,
+    "value": 7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2004,
+    "value": 1.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "wyeth",
+    "year": 2004,
+    "value": 4.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "schering_plough",
+    "year": 2004,
+    "value": 3.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2004,
+    "value": 0.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2004,
+    "value": 27.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2005,
+    "value": 13.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2005,
+    "value": 8.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2005,
+    "value": 5.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2005,
+    "value": 6.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2005,
+    "value": 5.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2005,
+    "value": 5.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2005,
+    "value": 6.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2005,
+    "value": 4.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2005,
+    "value": 6.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2005,
+    "value": 1.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "wyeth",
+    "year": 2005,
+    "value": 4.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "schering_plough",
+    "year": 2005,
+    "value": 3.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2005,
+    "value": 0.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2005,
+    "value": 27.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2006,
+    "value": 13.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2006,
+    "value": 8.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2006,
+    "value": 5.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2006,
+    "value": 6.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2006,
+    "value": 4.9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2006,
+    "value": 5.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2006,
+    "value": 6.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2006,
+    "value": 4.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2006,
+    "value": 6.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2006,
+    "value": 1.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "wyeth",
+    "year": 2006,
+    "value": 4.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "schering_plough",
+    "year": 2006,
+    "value": 3.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2006,
+    "value": 0.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2006,
+    "value": 28.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2007,
+    "value": 12.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2007,
+    "value": 8.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2007,
+    "value": 5.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2007,
+    "value": 6.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2007,
+    "value": 4.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2007,
+    "value": 5.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2007,
+    "value": 6.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2007,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2007,
+    "value": 6.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2007,
+    "value": 1.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "wyeth",
+    "year": 2007,
+    "value": 4.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "schering_plough",
+    "year": 2007,
+    "value": 3.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2007,
+    "value": 0.9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2007,
+    "value": 28.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2008,
+    "value": 12.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2008,
+    "value": 8.9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2008,
+    "value": 6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2008,
+    "value": 6.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2008,
+    "value": 4.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2008,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2008,
+    "value": 6.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2008,
+    "value": 5.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2008,
+    "value": 6.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2008,
+    "value": 1.9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "wyeth",
+    "year": 2008,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "schering_plough",
+    "year": 2008,
+    "value": 3.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2008,
+    "value": 1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2008,
+    "value": 28.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2009,
+    "value": 16.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2009,
+    "value": 8.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2009,
+    "value": 8.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2009,
+    "value": 9.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2009,
+    "value": 4.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2009,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2009,
+    "value": 6.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2009,
+    "value": 5.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2009,
+    "value": 5.9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2009,
+    "value": 2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2009,
+    "value": 1.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2009,
+    "value": 27.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2010,
+    "value": 15.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2010,
+    "value": 8.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2010,
+    "value": 8.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2010,
+    "value": 9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2010,
+    "value": 4.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2010,
+    "value": 5.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2010,
+    "value": 6.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2010,
+    "value": 5.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2010,
+    "value": 5.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2010,
+    "value": 2.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2010,
+    "value": 1.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2010,
+    "value": 28.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2011,
+    "value": 14.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2011,
+    "value": 8.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2011,
+    "value": 7.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2011,
+    "value": 8.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2011,
+    "value": 4.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2011,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2011,
+    "value": 6.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2011,
+    "value": 5.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2011,
+    "value": 5.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2011,
+    "value": 2.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2011,
+    "value": 1.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2011,
+    "value": 30.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2012,
+    "value": 12.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2012,
+    "value": 8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2012,
+    "value": 7.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2012,
+    "value": 8.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2012,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2012,
+    "value": 4.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2012,
+    "value": 5.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2012,
+    "value": 5.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2012,
+    "value": 5.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2012,
+    "value": 2.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2012,
+    "value": 1.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2012,
+    "value": 34,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2013,
+    "value": 11.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2013,
+    "value": 8.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2013,
+    "value": 7.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2013,
+    "value": 7.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2013,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2013,
+    "value": 4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2013,
+    "value": 4.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2013,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2013,
+    "value": 5.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2013,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2013,
+    "value": 2.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2013,
+    "value": 2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2013,
+    "value": 32.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2014,
+    "value": 10.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2014,
+    "value": 8.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2014,
+    "value": 7.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2014,
+    "value": 7.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2014,
+    "value": 4.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2014,
+    "value": 3.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2014,
+    "value": 4.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2014,
+    "value": 4.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2014,
+    "value": 5.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2014,
+    "value": 4.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2014,
+    "value": 2.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2014,
+    "value": 2.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2014,
+    "value": 33.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2015,
+    "value": 10.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2015,
+    "value": 8.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2015,
+    "value": 7.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2015,
+    "value": 6.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2015,
+    "value": 5.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2015,
+    "value": 3.9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2015,
+    "value": 4.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2015,
+    "value": 4.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2015,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2015,
+    "value": 4.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2015,
+    "value": 3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2015,
+    "value": 2.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2015,
+    "value": 33.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2016,
+    "value": 10.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2016,
+    "value": 9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2016,
+    "value": 7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2016,
+    "value": 6.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2016,
+    "value": 5.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2016,
+    "value": 4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2016,
+    "value": 4.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2016,
+    "value": 4.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2016,
+    "value": 4.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2016,
+    "value": 4.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2016,
+    "value": 3.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2016,
+    "value": 2.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2016,
+    "value": 34,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2017,
+    "value": 9.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2017,
+    "value": 9.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2017,
+    "value": 6.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2017,
+    "value": 6.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2017,
+    "value": 5.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2017,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2017,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2017,
+    "value": 3.9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2017,
+    "value": 4.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2017,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2017,
+    "value": 3.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2017,
+    "value": 3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2017,
+    "value": 34.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2018,
+    "value": 9.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2018,
+    "value": 9.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2018,
+    "value": 6.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2018,
+    "value": 6.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2018,
+    "value": 6.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2018,
+    "value": 4.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2018,
+    "value": 4.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2018,
+    "value": 3.7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2018,
+    "value": 4.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2018,
+    "value": 4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2018,
+    "value": 3.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "celgene",
+    "year": 2018,
+    "value": 3.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2018,
+    "value": 34.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2019,
+    "value": 9,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2019,
+    "value": 9.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2019,
+    "value": 6.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2019,
+    "value": 7,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2019,
+    "value": 6.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2019,
+    "value": 7.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2019,
+    "value": 4.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2019,
+    "value": 3.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2019,
+    "value": 4.3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2019,
+    "value": 3.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "allergan",
+    "year": 2019,
+    "value": 3.1,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2019,
+    "value": 35.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2020,
+    "value": 8.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2020,
+    "value": 9.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2020,
+    "value": 6.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2020,
+    "value": 6.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2020,
+    "value": 9.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2020,
+    "value": 7.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2020,
+    "value": 4.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2020,
+    "value": 3.5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2020,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2020,
+    "value": 3.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2020,
+    "value": 36.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2021,
+    "value": 14.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2021,
+    "value": 8.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2021,
+    "value": 5.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2021,
+    "value": 6.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2021,
+    "value": 8.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2021,
+    "value": 6.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2021,
+    "value": 4.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2021,
+    "value": 3.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2021,
+    "value": 3.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2021,
+    "value": 3.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2021,
+    "value": 34.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2022,
+    "value": 16.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2022,
+    "value": 8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2022,
+    "value": 5.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2022,
+    "value": 6.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2022,
+    "value": 8.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2022,
+    "value": 6.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2022,
+    "value": 4.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2022,
+    "value": 3.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2022,
+    "value": 3.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2022,
+    "value": 3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2022,
+    "value": 33.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2023,
+    "value": 10.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2023,
+    "value": 8.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2023,
+    "value": 5.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2023,
+    "value": 7.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2023,
+    "value": 8.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2023,
+    "value": 6.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2023,
+    "value": 5.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2023,
+    "value": 3.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2023,
+    "value": 3.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2023,
+    "value": 3,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2023,
+    "value": 37.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "pfizer",
+    "year": 2024,
+    "value": 10,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "jnj",
+    "year": 2024,
+    "value": 8.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "roche",
+    "year": 2024,
+    "value": 5,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "merck",
+    "year": 2024,
+    "value": 7.6,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "abbvie",
+    "year": 2024,
+    "value": 7.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "bms",
+    "year": 2024,
+    "value": 5.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "lilly",
+    "year": 2024,
+    "value": 7.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "astrazeneca",
+    "year": 2024,
+    "value": 4.2,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "novartis",
+    "year": 2024,
+    "value": 3.4,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "gsk",
+    "year": 2024,
+    "value": 2.8,
+    "metric": "revenue_share"
+  },
+  {
+    "entity_id": "others",
+    "year": 2024,
+    "value": 37.4,
+    "metric": "revenue_share"
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "facebook",
+    "name": "Facebook",
+    "aliases": [
+      "Meta",
+      "FB"
+    ],
+    "active_range": [
+      2004,
+      2024
+    ],
+    "color": "#1877F2"
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "aliases": [
+      "YT"
+    ],
+    "active_range": [
+      2005,
+      2024
+    ],
+    "color": "#FF0000"
+  },
+  {
+    "id": "twitter",
+    "name": "Twitter",
+    "aliases": [
+      "X",
+      "Twitter/X"
+    ],
+    "active_range": [
+      2006,
+      2024
+    ],
+    "color": "#1DA1F2"
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "aliases": [
+      "IG",
+      "Insta"
+    ],
+    "active_range": [
+      2010,
+      2024
+    ],
+    "color": "#E4405F"
+  },
+  {
+    "id": "snapchat",
+    "name": "Snapchat",
+    "aliases": [
+      "Snap"
+    ],
+    "active_range": [
+      2011,
+      2024
+    ],
+    "color": "#C8A800"
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "aliases": [
+      "ByteDance"
+    ],
+    "active_range": [
+      2018,
+      2024
+    ],
+    "color": "#EE1D52"
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "aliases": [
+      "LI"
+    ],
+    "active_range": [
+      2004,
+      2024
+    ],
+    "color": "#0A66C2"
+  },
+  {
+    "id": "pinterest",
+    "name": "Pinterest",
+    "aliases": [
+      "Pin"
+    ],
+    "active_range": [
+      2010,
+      2024
+    ],
+    "color": "#E60023"
+  },
+  {
+    "id": "tumblr",
+    "name": "Tumblr",
+    "aliases": [],
+    "active_range": [
+      2007,
+      2024
+    ],
+    "color": "#36465D"
+  },
+  {
+    "id": "myspace",
+    "name": "MySpace",
+    "aliases": [],
+    "active_range": [
+      2004,
+      2011
+    ],
+    "color": "#003399"
+  },
+  {
+    "id": "vine",
+    "name": "Vine",
+    "aliases": [],
+    "active_range": [
+      2013,
+      2016
+    ],
+    "color": "#00B488"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [
+      2004,
+      2024
+    ],
+    "color": "#606080"
+  }
+]

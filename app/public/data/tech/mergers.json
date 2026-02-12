@@ -1,0 +1,62 @@
+[
+  {
+    "event_id": "merger-google-youtube-2006",
+    "year": 2006,
+    "acquirer_id": "others",
+    "target_id": "youtube",
+    "acquirer_name": "Google",
+    "target_name": "YouTube",
+    "price": "$1.65B",
+    "notes": "Google is not a separate social media entity in this dataset. YouTube continues operating as a distinct platform."
+  },
+  {
+    "event_id": "merger-fb-instagram-2012",
+    "year": 2012,
+    "acquirer_id": "facebook",
+    "target_id": "instagram",
+    "acquirer_name": "Facebook",
+    "target_name": "Instagram",
+    "price": "$1B",
+    "notes": "Instagram continues operating as a separate app under Facebook/Meta ownership."
+  },
+  {
+    "event_id": "merger-yahoo-tumblr-2013",
+    "year": 2013,
+    "acquirer_id": "others",
+    "target_id": "tumblr",
+    "acquirer_name": "Yahoo",
+    "target_name": "Tumblr",
+    "price": "$1.1B",
+    "notes": "Yahoo is not a separate social media entity in this dataset. Tumblr's value later written down to virtually zero."
+  },
+  {
+    "event_id": "merger-fb-whatsapp-2014",
+    "year": 2014,
+    "acquirer_id": "facebook",
+    "target_id": "others",
+    "acquirer_name": "Facebook",
+    "target_name": "WhatsApp",
+    "price": "$19B",
+    "notes": "WhatsApp is included in Others. It continues operating as a separate messaging app under Meta ownership."
+  },
+  {
+    "event_id": "merger-msft-linkedin-2016",
+    "year": 2016,
+    "acquirer_id": "others",
+    "target_id": "linkedin",
+    "acquirer_name": "Microsoft",
+    "target_name": "LinkedIn",
+    "price": "$26.2B",
+    "notes": "Microsoft is not a separate social media entity in this dataset. LinkedIn continues operating independently."
+  },
+  {
+    "event_id": "merger-musk-twitter-2022",
+    "year": 2022,
+    "acquirer_id": "others",
+    "target_id": "twitter",
+    "acquirer_name": "Elon Musk / X Corp",
+    "target_name": "Twitter",
+    "price": "$44B",
+    "notes": "Musk takes Twitter private and rebrands it to X. The platform continues operating but loses significant advertiser revenue."
+  }
+]

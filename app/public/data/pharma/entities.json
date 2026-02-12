@@ -1,0 +1,107 @@
+[
+  {
+    "id": "pfizer",
+    "name": "Pfizer",
+    "aliases": ["PFE", "Pfizer Inc."],
+    "active_range": [2000, 2024],
+    "color": "#2563eb"
+  },
+  {
+    "id": "jnj",
+    "name": "Johnson & Johnson",
+    "aliases": ["JNJ", "J&J"],
+    "active_range": [2000, 2024],
+    "color": "#dc2626"
+  },
+  {
+    "id": "roche",
+    "name": "Roche / Genentech",
+    "aliases": ["Roche", "Genentech", "Roche Holding AG"],
+    "active_range": [2000, 2024],
+    "color": "#0891b2"
+  },
+  {
+    "id": "merck",
+    "name": "Merck & Co.",
+    "aliases": ["MRK", "Merck Sharp & Dohme", "MSD"],
+    "active_range": [2000, 2024],
+    "color": "#16a34a"
+  },
+  {
+    "id": "abbvie",
+    "name": "AbbVie",
+    "aliases": ["ABBV", "AbbVie Inc."],
+    "active_range": [2013, 2024],
+    "color": "#7c3aed"
+  },
+  {
+    "id": "bms",
+    "name": "Bristol-Myers Squibb",
+    "aliases": ["BMY", "BMS"],
+    "active_range": [2000, 2024],
+    "color": "#e11d48"
+  },
+  {
+    "id": "lilly",
+    "name": "Eli Lilly",
+    "aliases": ["LLY", "Eli Lilly and Company"],
+    "active_range": [2000, 2024],
+    "color": "#ea580c"
+  },
+  {
+    "id": "astrazeneca",
+    "name": "AstraZeneca",
+    "aliases": ["AZN", "AstraZeneca PLC"],
+    "active_range": [2000, 2024],
+    "color": "#9333ea"
+  },
+  {
+    "id": "novartis",
+    "name": "Novartis",
+    "aliases": ["NVS", "Novartis AG"],
+    "active_range": [2000, 2024],
+    "color": "#0d9488"
+  },
+  {
+    "id": "gsk",
+    "name": "GlaxoSmithKline",
+    "aliases": ["GSK", "Glaxo", "SmithKline Beecham"],
+    "active_range": [2000, 2024],
+    "color": "#d97706"
+  },
+  {
+    "id": "allergan",
+    "name": "Allergan",
+    "aliases": ["AGN", "Allergan PLC"],
+    "active_range": [2000, 2020],
+    "color": "#65a30d"
+  },
+  {
+    "id": "wyeth",
+    "name": "Wyeth",
+    "aliases": ["WYE", "Wyeth Pharmaceuticals", "American Home Products"],
+    "active_range": [2000, 2009],
+    "color": "#b45309"
+  },
+  {
+    "id": "schering_plough",
+    "name": "Schering-Plough",
+    "aliases": ["SGP", "Schering-Plough Corporation"],
+    "active_range": [2000, 2009],
+    "color": "#a21caf"
+  },
+  {
+    "id": "celgene",
+    "name": "Celgene",
+    "aliases": ["CELG", "Celgene Corporation"],
+    "active_range": [2000, 2019],
+    "color": "#0369a1"
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "aliases": [],
+    "active_range": [2000, 2024],
+    "color": "#6b7280"
+  }
+]
