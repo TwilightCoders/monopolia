@@ -7,7 +7,7 @@ import type {
   IndustryData,
 } from "@/types/data";
 
-const BASE = "/data";
+const BASE = `${import.meta.env.BASE_URL}data`;
 
 async function fetchJson<T>(path: string): Promise<T> {
   const res = await fetch(`${BASE}/${path}`);
