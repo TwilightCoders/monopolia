@@ -51,19 +51,6 @@ a:hover {
   position: relative;
 }
 
-.shell__sidebar {
-  width: 0;
-  overflow: hidden;
-  background: var(--bg-secondary);
-  border-right: 1px solid var(--border);
-  transition: width 0.25s ease;
-  flex-shrink: 0;
-}
-
-.shell__sidebar.open {
-  width: 260px;
-}
-
 .shell__main {
   flex: 1;
   min-width: 0;
@@ -86,21 +73,6 @@ a:hover {
   gap: var(--space-md);
 }
 
-.header__menu-btn {
-  background: none;
-  border: none;
-  color: var(--text-secondary);
-  cursor: pointer;
-  padding: var(--space-xs);
-  display: flex;
-  align-items: center;
-  transition: color 0.15s ease;
-}
-
-.header__menu-btn:hover {
-  color: var(--text-primary);
-}
-
 .header__title {
   font-size: 1.2rem;
   font-weight: 700;
@@ -113,65 +85,35 @@ a:hover {
   gap: var(--space-lg);
 }
 
-.header__industry-name {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-}
-
-/* Sidebar */
-.sidebar {
-  height: 100%;
-  overflow-y: auto;
-}
-
-.sidebar__content {
-  padding: var(--space-lg) var(--space-md);
-}
-
-/* Industry selector */
-.industry-selector__title {
-  font-size: 0.7rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
-  margin-bottom: var(--space-sm);
-}
-
-.industry-selector__list {
-  list-style: none;
-}
-
-.industry-selector__item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  padding: var(--space-sm) var(--space-sm);
-  background: none;
-  border: none;
+/* Industry selector (inline dropdown) */
+.industry-select {
+  appearance: none;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
   border-radius: 4px;
-  color: var(--text-secondary);
-  cursor: pointer;
+  padding: var(--space-xs) var(--space-lg) var(--space-xs) var(--space-sm);
   font-size: 0.85rem;
   font-family: var(--font-body);
-  transition: background 0.12s ease, color 0.12s ease;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%239898a8' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
 }
 
-.industry-selector__item:hover {
-  background: var(--bg-surface);
+.industry-select:hover {
+  border-color: var(--border-hover);
+}
+
+.industry-select:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+}
+
+.industry-select option {
+  background: var(--bg-secondary);
   color: var(--text-primary);
-}
-
-.industry-selector__item.active {
-  background: var(--bg-surface);
-  color: var(--text-primary);
-  font-weight: 500;
-}
-
-.industry-selector__range {
-  font-size: 0.7rem;
-  color: var(--text-muted);
 }
 
 /* Metric switcher */

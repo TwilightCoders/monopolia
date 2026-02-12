@@ -2,7 +2,6 @@ import { useState, useRef, useCallback, useMemo } from "react";
 import { useIndustryData } from "@/hooks/useIndustryData";
 import Shell from "@/components/layout/Shell";
 import Header from "@/components/layout/Header";
-import Sidebar from "@/components/layout/Sidebar";
 import ConsolidationChart, {
   type ChartHandle,
 } from "@/components/chart/ConsolidationChart";
@@ -15,7 +14,6 @@ import MetricSwitcher, {
 
 export default function App() {
   const [industryId, setIndustryId] = useState("airlines");
-  const [sidebarOpen, setSidebarOpen] = useState(false);
   const [metricView, setMetricView] = useState<MetricView>("company");
   const [playing, setPlaying] = useState(false);
 
@@ -42,9 +40,6 @@ export default function App() {
     setPlaying((p) => !p);
   }, []);
 
-  const industryName =
-    index?.industries.find((i) => i.id === industryId)?.name ?? industryId;
-
   if (error) {
     return (
       <div className="app-loading">
@@ -66,26 +61,17 @@ export default function App() {
   return (
     <Shell
       header={
-        <Header onToggleSidebar={() => setSidebarOpen((o) => !o)}>
-          <span className="header__industry-name">{industryName}</span>
-          <MetricSwitcher value={metricView} onChange={setMetricView} />
-        </Header>
-      }
-      sidebar={
-        <Sidebar>
+        <Header>
           {index && (
             <IndustrySelector
               industries={index.industries}
               selected={industryId}
-              onSelect={(id) => {
-                setIndustryId(id);
-                setSidebarOpen(false);
-              }}
+              onSelect={setIndustryId}
             />
           )}
-        </Sidebar>
+          <MetricSwitcher value={metricView} onChange={setMetricView} />
+        </Header>
       }
-      sidebarOpen={sidebarOpen}
       footer={
         <footer className="app-footer">
           <TimeSlider

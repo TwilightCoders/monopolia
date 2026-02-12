@@ -12,25 +12,17 @@ export default function IndustrySelector({
   onSelect,
 }: Props) {
   return (
-    <div className="industry-selector">
-      <h3 className="industry-selector__title">Industries</h3>
-      <ul className="industry-selector__list">
-        {industries.map((ind) => (
-          <li key={ind.id}>
-            <button
-              className={`industry-selector__item ${
-                ind.id === selected ? "active" : ""
-              }`}
-              onClick={() => onSelect(ind.id)}
-            >
-              <span className="industry-selector__name">{ind.name}</span>
-              <span className="industry-selector__range">
-                {ind.time_range[0]}–{ind.time_range[1]}
-              </span>
-            </button>
-          </li>
-        ))}
-      </ul>
-    </div>
+    <select
+      className="industry-select"
+      value={selected}
+      onChange={(e) => onSelect(e.target.value)}
+      aria-label="Select industry"
+    >
+      {industries.map((ind) => (
+        <option key={ind.id} value={ind.id}>
+          {ind.name}
+        </option>
+      ))}
+    </select>
   );
 }
